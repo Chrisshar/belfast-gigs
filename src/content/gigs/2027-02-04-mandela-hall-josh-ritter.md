@@ -25,7 +25,7 @@ sources:
   key: "mandelaweb:josh-ritter"
   url: "https://www.mandelahall.com/events/josh-ritter"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-11-28T18:08:32Z"
+updated_at: "2026-11-28T22:47:24Z"
 backfill: true
 classification:
   is_music: true

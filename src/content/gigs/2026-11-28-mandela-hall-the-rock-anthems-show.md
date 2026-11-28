@@ -6,7 +6,7 @@ venue: "mandela-hall"
 date: "2026-11-28"
 start_time: "19:00"
 price_min: 25
-status: "on_sale"
+status: "sold_out"
 age_restriction: "18+"
 genres:
 - "Tribute/Covers"
@@ -25,7 +25,7 @@ sources:
   key: "mandelaweb:nothing-but-a-good-time"
   url: "https://www.mandelahall.com/events/nothing-but-a-good-time"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-11-28T18:08:32Z"
+updated_at: "2026-11-28T22:47:24Z"
 backfill: true
 classification:
   is_music: true
