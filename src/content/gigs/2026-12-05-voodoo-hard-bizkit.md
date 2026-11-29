@@ -19,7 +19,7 @@ sources:
   key: "voodoo:hard-bizkit"
   url: "https://www.voodoobelfast.com/events/hard-bizkit"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-11-29T07:08:26Z"
+updated_at: "2026-11-29T15:30:45Z"
 backfill: true
 classification:
   is_music: true
