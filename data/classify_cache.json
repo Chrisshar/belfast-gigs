@@ -350,6 +350,20 @@
    "David Holmes DJ SET"
   ]
  },
+ "06d9753e85236a02": {
+  "confidence": 0.9,
+  "genres": [
+   "Folk/Trad",
+   "Rock"
+  ],
+  "headliner": "Madra Salach",
+  "is_music": true,
+  "last_seen": "2026-11-29",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "Gorta"
+  ]
+ },
  "06e6b89c40d3df2e": {
   "confidence": 0.97,
   "genres": [

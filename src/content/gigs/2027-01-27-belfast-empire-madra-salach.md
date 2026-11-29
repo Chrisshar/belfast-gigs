@@ -1,6 +1,6 @@
 ---
 id: "021f5fb9-90ac-4673-878a-c9ef57ebf58c"
-title: "Madra Salach – Gorta"
+title: "Madra Salach - Gorta"
 headliner: "Madra Salach"
 support:
 - "Gorta"
@@ -16,7 +16,7 @@ sources:
   key: "empire:madra-salach-gorta-live-album-launch-show"
   url: "https://www.thebelfastempire.com/music-hall/madra-salach-gorta-live-album-launch-show/"
 first_seen: "2026-11-04T18:08:36Z"
-updated_at: "2026-11-06T14:15:06Z"
+updated_at: "2026-11-29T23:07:41Z"
 classification:
   is_music: true
   confidence: 0.9

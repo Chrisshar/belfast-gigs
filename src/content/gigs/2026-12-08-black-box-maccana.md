@@ -18,7 +18,7 @@ sources:
   key: "blackbox:maccana-the-unseen-growth-of-winter"
   url: "https://www.blackboxbelfast.com/event/maccana-the-unseen-growth-of-winter/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-11-29T18:08:32Z"
+updated_at: "2026-11-29T23:07:41Z"
 backfill: true
 classification:
   is_music: true

@@ -19,7 +19,7 @@ sources:
   key: "blackbox:mauvey-real-life-no-digital-tour"
   url: "https://www.blackboxbelfast.com/event/mauvey-real-life-no-digital-tour/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-11-29T18:08:32Z"
+updated_at: "2026-11-29T23:07:41Z"
 backfill: true
 classification:
   is_music: true
