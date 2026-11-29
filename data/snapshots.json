@@ -32,40 +32,6 @@
   "title": "Black Moon",
   "venue": "black-box"
  },
- "000a3c44-d6cf-4c28-8e1c-503f7a24e50f": {
-  "age_restriction": null,
-  "date": "2026-11-28",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Rock"
-  ],
-  "headliner": "Dom Martin - Spirit of Gallagher '72",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:the-legacy-sessions",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/the-legacy-sessions/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/the-legacy-sessions/"
-   }
-  ],
-  "title": "Dom Martin - Spirit of Gallagher '72",
-  "venue": "ulster-hall"
- },
  "009a43fb-5e1b-4d39-af07-2844ee97e701": {
   "age_restriction": "18+",
   "date": "2027-03-25",
@@ -1349,40 +1315,6 @@
   ],
   "title": "Blue Room Sessions: Joe Krown",
   "venue": "the-harrison"
- },
- "10def1b4-1e73-4695-a154-d4070c8e7906": {
-  "age_restriction": null,
-  "date": "2026-11-28",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Contemporary/New Music"
-  ],
-  "headliner": "A Little Winter Herbal Hymnal",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": 40.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "blackbox:a-little-winter-herbal-hymnal",
-    "name": "blackbox",
-    "url": "https://www.blackboxbelfast.com/event/a-little-winter-herbal-hymnal/"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Black Box",
-    "url": "https://www.blackboxbelfast.com/event/a-little-winter-herbal-hymnal/"
-   }
-  ],
-  "title": "A Little Winter Herbal Hymnal",
-  "venue": "black-box"
  },
  "1202907b-a712-431d-b58d-b95a8635e6ad": {
   "age_restriction": null,
@@ -3213,40 +3145,6 @@
   "title": "Man in the Mirror",
   "venue": "waterfront-hall"
  },
- "35cbf29a-a00e-4657-9add-c4c5d42786d0": {
-  "age_restriction": "18+",
-  "date": "2026-11-28",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Singer-Songwriter"
-  ],
-  "headliner": "John Spillane",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "duncairn:john-spillane-26",
-    "name": "duncairn",
-    "url": "https://www.theduncairn.com/events/john-spillane-26"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Ticketsolve",
-    "url": "https://theduncairn.ticketsolve.com/ticketbooth/shows/1173650591"
-   }
-  ],
-  "title": "John Spillane",
-  "venue": "the-duncairn"
- },
  "360bc197-dd26-4a51-9a72-dbeaa90453c5": {
   "age_restriction": null,
   "date": "2026-12-22",
@@ -4286,39 +4184,6 @@
   "title": "Anthony Gomes",
   "venue": "limelight"
  },
- "43d369c6-4746-41c1-9edb-eb647092713a": {
-  "age_restriction": null,
-  "date": "2026-11-28",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Indie/Alternative"
-  ],
-  "headliner": "The Whileaways",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 22.5,
-  "room": null,
-  "sources": [
-   {
-    "key": "crescent:the-whileaways",
-    "name": "crescent",
-    "url": "https://www.crescentarts.org/events/music-and-drama/gig/the-whileaways"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Crescent Arts Centre",
-    "url": "https://www.crescentarts.org/events/music-and-drama/gig/the-whileaways"
-   }
-  ],
-  "title": "The Whileaways",
-  "venue": "crescent-arts-centre"
- },
  "4448ca05-92de-4f48-9fc9-412b347720ad": {
   "age_restriction": null,
   "date": "2026-12-05",
@@ -4580,50 +4445,6 @@
    }
   ],
   "title": "Beyond the Music: U2 REIMAGINED",
-  "venue": "mandela-hall"
- },
- "49d7b487-162f-4b4c-b994-06b1822b2363": {
-  "age_restriction": "18+",
-  "date": "2026-11-28",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Rock",
-   "Pop"
-  ],
-  "headliner": "The Rock Anthems Show - Nothing But a Good Time",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 25.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "mandela:105596402",
-    "name": "mandela",
-    "url": "https://www.glistrr.com/events/e/the-rock-anthems-show-nothing-but-a-good-time-32-337"
-   },
-   {
-    "key": "mandelaweb:nothing-but-a-good-time",
-    "name": "mandelaweb",
-    "url": "https://www.mandelahall.com/events/nothing-but-a-good-time"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "sold_out",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Glistrr",
-    "url": "https://www.glistrr.com/events/e/the-rock-anthems-show-nothing-but-a-good-time-32-337"
-   },
-   {
-    "source": "Mandela Hall",
-    "url": "https://www.mandelahall.com/events/nothing-but-a-good-time"
-   }
-  ],
-  "title": "The Rock Anthems Show - Nothing But a Good Time",
   "venue": "mandela-hall"
  },
  "49f3d8ca-a424-445e-918f-345369b9c57b": {
@@ -6229,40 +6050,6 @@
   "title": "Enter Shikari",
   "venue": "telegraph-building"
  },
- "65aa34aa-28e5-4a27-8602-8960a6990f8d": {
-  "age_restriction": null,
-  "date": "2026-11-28",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Jazz/Blues",
-   "Rock"
-  ],
-  "headliner": "Black Rose",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 15.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "deershead:guinness-blues-cafe-black-rose",
-    "name": "deershead",
-    "url": "https://www.thedeersheadbelfast.com/whats-on/guinness-blues-cafe-black-rose/"
-   }
-  ],
-  "start_time": "14:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "TicketSource",
-    "url": "https://www.ticketsource.com/BelfastCityBluesFestival"
-   }
-  ],
-  "title": "Guinness Blues Cafe – Black Rose",
-  "venue": "deers-head"
- },
  "660ee11b-adde-468a-b120-010499bfb2a1": {
   "age_restriction": null,
   "date": "2027-01-20",
@@ -6608,38 +6395,6 @@
   ],
   "title": "Hannah Grace",
   "venue": "the-duncairn"
- },
- "6ba205ee-f641-4b06-87dc-cf4af2bf3eed": {
-  "age_restriction": null,
-  "date": "2026-11-28",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Hip-Hop/Rap"
-  ],
-  "headliner": "SexyTadhg",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "usc:event_TVUwSnPxLQExrsgN0bXw2",
-    "name": "usc"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/sexytadhg-belfast-28-11-2026/event/38006494EACA2495"
-   }
-  ],
-  "title": "SexyTadhg",
-  "venue": "ulster-sports-club"
  },
  "6ba22fbc-641d-4aa9-b602-635178e86bde": {
   "age_restriction": "18+",
@@ -9329,16 +9084,17 @@
   "venue": "ulster-sports-club"
  },
  "a1be448e-268a-483a-9baa-eca66028e776": {
-  "age_restriction": null,
+  "age_restriction": "18+",
   "date": "2027-11-18",
   "doors_time": null,
   "end_date": null,
   "free": null,
   "genres": [
    "Rock",
-   "Indie/Alternative"
+   "Indie/Alternative",
+   "Tribute/Covers"
   ],
-  "headliner": "Michael Shannon & Jason Narducy & Friends",
+  "headliner": "Michael Shannon, Jason Narducy and Friends",
   "needs_review": null,
   "price_max": null,
   "price_min": 35.0,
@@ -9348,6 +9104,11 @@
     "key": "mandelaweb:michael-shannon-jason-narducy-friends",
     "name": "mandelaweb",
     "url": "https://www.mandelahall.com/events/michael-shannon-jason-narducy-friends"
+   },
+   {
+    "key": "mandela:140248384",
+    "name": "mandela",
+    "url": "https://www.glistrr.com/events/e/michael-shannon-jason-narducy-and-friends-perform-r-e-m-s-document-32-381"
    }
   ],
   "start_time": "19:00",
@@ -9357,9 +9118,13 @@
    {
     "source": "Mandela Hall",
     "url": "https://www.mandelahall.com/events/michael-shannon-jason-narducy-friends"
+   },
+   {
+    "source": "Glistrr",
+    "url": "https://www.glistrr.com/events/e/michael-shannon-jason-narducy-and-friends-perform-r-e-m-s-document-32-381"
    }
   ],
-  "title": "Michael Shannon & Jason Narducy & Friends",
+  "title": "Michael Shannon, Jason Narducy and Friends perform R.E.M.'s Document",
   "venue": "mandela-hall"
  },
  "a21db514-cdee-42b0-82c8-b95bc0a03332": {
@@ -13180,35 +12945,6 @@
   "title": "Supervoid Live with Winter and Special Guests Quiet Neighbours",
   "venue": "oh-yeah"
  },
- "e0918558-c711-4d4d-a9a1-14203c737c34": {
-  "age_restriction": null,
-  "date": "2026-11-28",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Rock"
-  ],
-  "headliner": "The Bon Jovi Experience",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 20.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "empire:the-bon-jovi-experience-3",
-    "name": "empire",
-    "url": "https://www.thebelfastempire.com/music-hall/the-bon-jovi-experience-3/"
-   }
-  ],
-  "start_time": "20:30",
-  "status": "sold_out",
-  "support": null,
-  "tickets": null,
-  "title": "The Bon Jovi Experience",
-  "venue": "belfast-empire"
- },
  "e1e10693-55c4-48d3-b41f-6373d28b8feb": {
   "age_restriction": null,
   "date": "2027-01-16",
@@ -14221,13 +13957,14 @@
   "venue": "telegraph-building"
  },
  "efd9c207-ba0f-4e98-918f-867d1564d586": {
-  "age_restriction": null,
+  "age_restriction": "18+",
   "date": "2027-08-05",
   "doors_time": null,
   "end_date": null,
   "free": null,
   "genres": [
    "Rock",
+   "Indie/Alternative",
    "Folk/Trad"
   ],
   "headliner": "Hothouse Flowers",
@@ -14470,40 +14207,6 @@
   ],
   "title": "Orbital",
   "venue": "limelight"
- },
- "f4030b51-a26a-43c5-9b5e-c2548362155c": {
-  "age_restriction": null,
-  "date": "2026-11-28",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Rock"
-  ],
-  "headliner": "Romeopathy",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ohyeah:281126",
-    "name": "ohyeah",
-    "url": "https://www.ohyeahbelfast.com/events/281126"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Oh Yeah",
-    "url": "https://www.ohyeahbelfast.com/events/281126"
-   }
-  ],
-  "title": "Romeopathy: Celebrating 10 Years of Riffs",
-  "venue": "oh-yeah"
  },
  "f433097b-0cde-4399-952e-97fd9e539c32": {
   "age_restriction": null,

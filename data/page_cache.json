@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "7620",
    "7692",
    "6391",
    "7459",
@@ -878,41 +877,6 @@
      ]
     ],
     "title": "RIOT! Presents: Paramór",
-    "venue_name": "Mandela Hall"
-   },
-   "lastmod": "2026-11-11"
-  },
-  "https://www.mandelahall.com/events/nothing-but-a-good-time": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-11-28",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 25.0,
-    "room": null,
-    "source": "mandelaweb",
-    "source_key": "mandelaweb:nothing-but-a-good-time",
-    "source_url": "https://www.mandelahall.com/events/nothing-but-a-good-time",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Mandela Hall",
-      "https://www.mandelahall.com/events/nothing-but-a-good-time"
-     ]
-    ],
-    "title": "Nothing But a Good Time",
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-11"
