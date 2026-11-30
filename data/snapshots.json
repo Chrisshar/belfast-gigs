@@ -7893,6 +7893,40 @@
   "title": "The Jazz Room",
   "venue": "belfast-empire"
  },
+ "8badc24b-8ebb-4e99-9e4a-cc7358a506d7": {
+  "age_restriction": null,
+  "date": "2027-08-07",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Folk/Trad",
+   "World"
+  ],
+  "headliner": "Kila & Brass",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 32.5,
+  "room": null,
+  "sources": [
+   {
+    "key": "mandelaweb:kila-brass",
+    "name": "mandelaweb",
+    "url": "https://www.mandelahall.com/events/kila-brass"
+   }
+  ],
+  "start_time": "19:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Mandela Hall",
+    "url": "https://www.mandelahall.com/events/kila-brass"
+   }
+  ],
+  "title": "Kila & Brass",
+  "venue": "mandela-hall"
+ },
  "8c10524e-52ed-4807-99b9-7529c6ff33bf": {
   "age_restriction": null,
   "date": "2026-12-18",
@@ -12695,6 +12729,43 @@
   "title": "Thistle",
   "venue": "oh-yeah"
  },
+ "df3b7964-1b9b-4163-8602-7ddb8ec9c675": {
+  "age_restriction": null,
+  "date": "2027-08-12",
+  "doors_time": "18:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "Kaiser Chiefs",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "limelight:12002",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": [
+   "The Twang",
+   "Weston Loney"
+  ],
+  "tickets": [
+   {
+    "source": "signup.belsonic.com",
+    "url": "https://signup.belsonic.com/presale-kaiser-chiefs"
+   }
+  ],
+  "title": "CHSQ 2027 - Kaiser Chiefs",
+  "venue": "custom-house-square"
+ },
  "df48e5ac-b9de-46d9-bf73-b5015b283b4a": {
   "age_restriction": null,
   "date": "2027-08-21",
@@ -13134,7 +13205,9 @@
   ],
   "start_time": null,
   "status": "on_sale",
-  "support": null,
+  "support": [
+   "Split Dogs"
+  ],
   "tickets": [
    {
     "source": "Ticketmaster",
@@ -14764,5 +14837,39 @@
   ],
   "title": "KOJAQUE",
   "venue": "limelight"
+ },
+ "fe15820d-3e93-42cd-9548-f62ff3da3b59": {
+  "age_restriction": null,
+  "date": "2027-06-05",
+  "doors_time": "18:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "The Smashing Pumpkins",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "limelight:12000",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "signup.belsonic.com",
+    "url": "https://signup.belsonic.com/presale-the-smashing-pumpkins"
+   }
+  ],
+  "title": "Belsonic 2027 - The Smashing Pumpkins",
+  "venue": "ormeau-park"
  }
 }

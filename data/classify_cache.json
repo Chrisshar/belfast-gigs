@@ -5612,6 +5612,21 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "902daa8430cf079b": {
+  "confidence": 0.97,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "Kaiser Chiefs",
+  "is_music": true,
+  "last_seen": "2026-11-30",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "The Twang",
+   "Weston Loney"
+  ]
+ },
  "908515d73457be5f": {
   "confidence": 0.95,
   "genres": [],
@@ -5845,6 +5860,18 @@
    "Arankai",
    "Call Me Amour"
   ]
+ },
+ "977540de743fee0f": {
+  "confidence": 0.98,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "The Smashing Pumpkins",
+  "is_music": true,
+  "last_seen": "2026-11-30",
+  "model": "claude-haiku-5-5",
+  "support": []
  },
  "978378fb58bfc6a6": {
   "confidence": 0.97,
@@ -7518,6 +7545,15 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "c0861b7a499296e9": {
+  "confidence": 0.85,
+  "genres": [],
+  "headliner": "Theatre Industry Christmas Party!",
+  "is_music": false,
+  "last_seen": "2026-11-30",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "c0acf77ab3401665": {
   "confidence": 0.8,
   "genres": [
@@ -8484,6 +8520,18 @@
    "Singer-Songwriter"
   ],
   "headliner": "Anthony Gomes",
+  "is_music": true,
+  "last_seen": "2026-11-30",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "dbb3c4a8ebd702ab": {
+  "confidence": 0.8,
+  "genres": [
+   "Folk/Trad",
+   "World"
+  ],
+  "headliner": "Kila & Brass",
   "is_music": true,
   "last_seen": "2026-11-30",
   "model": "claude-haiku-5-5",

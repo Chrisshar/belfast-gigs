@@ -2,6 +2,8 @@
 id: "e63e74aa-0a79-430a-a440-26856d292758"
 title: "Clutch"
 headliner: "Clutch"
+support:
+- "Split Dogs"
 venue: "limelight"
 room: "Limelight 1"
 date: "2027-06-16"
@@ -19,7 +21,7 @@ sources:
   key: "limelight:11999"
   url: "https://www.limelightbelfast.com/"
 first_seen: "2026-11-28T00:32:55Z"
-updated_at: "2026-11-28T00:32:55Z"
+updated_at: "2026-11-30T18:08:37Z"
 classification:
   is_music: true
   confidence: 0.97
