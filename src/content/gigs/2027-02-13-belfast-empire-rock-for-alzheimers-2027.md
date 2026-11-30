@@ -17,7 +17,7 @@ sources:
   key: "empire:rock-for-alzheimers"
   url: "https://www.thebelfastempire.com/music-hall/rock-for-alzheimers/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-11-29T23:07:41Z"
+updated_at: "2026-11-30T07:08:42Z"
 classification:
   is_music: true
   confidence: 0.9

@@ -19,7 +19,7 @@ sources:
   key: "empire:hayseed-dixie-3"
   url: "https://www.thebelfastempire.com/music-hall/hayseed-dixie-3/"
 first_seen: "2026-11-13T14:32:56Z"
-updated_at: "2026-11-29T23:07:41Z"
+updated_at: "2026-11-30T07:08:42Z"
 classification:
   is_music: true
   confidence: 0.95

@@ -571,39 +571,6 @@
   "title": "Nxbodies",
   "venue": "voodoo"
  },
- "074d3ac3-fbaf-4dd5-8bef-246cd37ff5de": {
-  "age_restriction": null,
-  "date": "2026-11-29",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Jazz/Blues"
-  ],
-  "headliner": "Tom Remon",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 14.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "citizenticket:dock-street-jazz-club/dock-street-jazz-club-tom-remon-uk",
-    "name": "citizenticket",
-    "url": "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-tom-remon-uk/"
-   }
-  ],
-  "start_time": "20:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Citizen Ticket",
-    "url": "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-tom-remon-uk/"
-   }
-  ],
-  "title": "Dock Street Jazz Club: Tom Remon (UK)",
-  "venue": "american-bar"
- },
  "08632647-4c36-4cd9-b52c-e8ed53031f55": {
   "age_restriction": null,
   "date": "2026-12-03",
@@ -4757,42 +4724,6 @@
   "title": "Discharge",
   "venue": "ulster-sports-club"
  },
- "4cc17cb3-1217-4ba7-ab66-0da50d72c85b": {
-  "age_restriction": "18+",
-  "date": "2026-11-29",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter",
-   "Pop"
-  ],
-  "headliner": "Aaron Rowe",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 1",
-  "sources": [
-   {
-    "key": "limelight:11236",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "sold_out",
-  "support": [
-   "Scarlett Loran"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/artist/5545499?venueId=459772"
-   }
-  ],
-  "title": "Aaron Rowe",
-  "venue": "limelight"
- },
  "4cf3a06f-a69c-4619-8b8e-ad525fe5dc8f": {
   "age_restriction": null,
   "date": "2026-12-04",
@@ -4921,39 +4852,6 @@
   ],
   "title": "All the Best: A John Prine Christmas",
   "venue": "crescent-arts-centre"
- },
- "4fd63b4f-89eb-46c5-89d3-4accd230eac3": {
-  "age_restriction": null,
-  "date": "2026-11-29",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Pop"
-  ],
-  "headliner": "Cancer Fund For Children",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:cancer-fund-for-children",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/cancer-fund-for-children/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/cancer-fund-for-children/"
-   }
-  ],
-  "title": "Cancer Fund For Children",
-  "venue": "ulster-hall"
  },
  "52e3f27b-9729-4df4-9ae6-8b5413c7f7e6": {
   "age_restriction": null,
@@ -10907,40 +10805,6 @@
   "title": "Dubliner The Legend of Luke Kelly Story",
   "venue": "ulster-hall"
  },
- "bcc1deee-8a63-4c12-a400-7232e65745c2": {
-  "age_restriction": null,
-  "date": "2026-11-29",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Rock"
-  ],
-  "headliner": "The Unholy Gospel Band",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 13.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "blackbox:the-unholy-gospel-band-autumn-sessions-2",
-    "name": "blackbox",
-    "url": "https://www.blackboxbelfast.com/event/the-unholy-gospel-band-autumn-sessions-2/"
-   }
-  ],
-  "start_time": "13:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Black Box",
-    "url": "https://www.blackboxbelfast.com/event/the-unholy-gospel-band-autumn-sessions-2/"
-   }
-  ],
-  "title": "The Unholy Gospel Band: Autumn Sessions",
-  "venue": "black-box"
- },
  "bddbb6f0-5f11-4938-9174-74e014fe35b4": {
   "age_restriction": "18+",
   "date": "2026-12-18",
@@ -11958,40 +11822,6 @@
    }
   ],
   "title": "David Graham Live",
-  "venue": "black-box"
- },
- "caad5561-c841-4af0-83f2-6ea93147ba0b": {
-  "age_restriction": null,
-  "date": "2026-11-29",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Indie/Alternative",
-   "Pop"
-  ],
-  "headliner": "Mauvey",
-  "needs_review": null,
-  "price_max": 14.0,
-  "price_min": 12.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "blackbox:mauvey-real-life-no-digital-tour",
-    "name": "blackbox",
-    "url": "https://www.blackboxbelfast.com/event/mauvey-real-life-no-digital-tour/"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Black Box",
-    "url": "https://www.blackboxbelfast.com/event/mauvey-real-life-no-digital-tour/"
-   }
-  ],
-  "title": "Mauvey: Real Life No Digital Tour",
   "venue": "black-box"
  },
  "cb8c0484-8cd8-45ba-a23b-e365df87d12b": {
@@ -14626,40 +14456,6 @@
    }
   ],
   "title": "Goldie Lookin Chain",
-  "venue": "oh-yeah"
- },
- "f8ee2bf0-eae2-4659-a6f0-c5ed88060295": {
-  "age_restriction": null,
-  "date": "2026-11-29",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Rock"
-  ],
-  "headliner": "The Songs of Noel Gallagher",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ohyeah:291126",
-    "name": "ohyeah",
-    "url": "https://www.ohyeahbelfast.com/events/291126"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Oh Yeah",
-    "url": "https://www.ohyeahbelfast.com/events/291126"
-   }
-  ],
-  "title": "The Songs of Noel Gallagher",
   "venue": "oh-yeah"
  },
  "f90f99b3-c01d-4d46-8fdd-2e30e359e084": {
