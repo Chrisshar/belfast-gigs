@@ -15,7 +15,7 @@ sources:
   key: "empire:the-illegals-tribute-to-eagles-fleetwood-mac"
   url: "https://www.thebelfastempire.com/music-hall/the-illegals-tribute-to-eagles-fleetwood-mac/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-11-30T19:08:02Z"
+updated_at: "2026-12-01T07:08:40Z"
 classification:
   is_music: true
   confidence: 0.95

@@ -139,17 +139,6 @@
   "reason": "reclassified"
  },
  {
-  "id": "16c20672-a6fa-4a0c-ab99-a893b6141c2c",
-  "keys": [
-   "usc:event_7Wgo6hByB89T2XPkPeRxT"
-  ],
-  "fingerprint": "ulster-sports-club|2026-11-30|milo korbenski",
-  "date": "2026-11-30",
-  "first_seen": "2026-10-26T16:14:13Z",
-  "backfill": true,
-  "reason": "vanished"
- },
- {
   "id": "a768e39d-5e96-47fb-a62e-8ee7b7862e0b",
   "keys": [
    "o2belfast:314526:2027-04-18"

@@ -19,7 +19,7 @@ sources:
   key: "voodoo:linkin-cork!"
   url: "https://www.voodoobelfast.com/events/linkin-cork!"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-11-30T19:08:02Z"
+updated_at: "2026-12-01T07:08:40Z"
 backfill: true
 classification:
   is_music: true

@@ -18,7 +18,7 @@ sources:
   key: "empire:bjorn-identity-abba-tribute"
   url: "https://www.thebelfastempire.com/music-hall/bjorn-identity-abba-tribute/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-11-30T19:08:02Z"
+updated_at: "2026-12-01T07:08:40Z"
 backfill: true
 classification:
   is_music: true

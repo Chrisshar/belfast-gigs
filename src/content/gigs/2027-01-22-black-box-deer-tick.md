@@ -20,7 +20,7 @@ sources:
   key: "blackbox:otl-deer-tick"
   url: "https://www.blackboxbelfast.com/event/otl-deer-tick/"
 first_seen: "2026-11-04T14:29:37Z"
-updated_at: "2026-11-30T19:08:02Z"
+updated_at: "2026-12-01T07:08:40Z"
 classification:
   is_music: true
   confidence: 0.9
