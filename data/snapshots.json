@@ -5346,7 +5346,7 @@
    }
   ],
   "start_time": "19:00",
-  "status": "on_sale",
+  "status": "sold_out",
   "support": null,
   "tickets": [
    {
@@ -7347,6 +7347,40 @@
   "title": "Andrew Strong",
   "venue": "mandela-hall"
  },
+ "847f7600-fe5a-4907-a731-c5302ae218d4": {
+  "age_restriction": "18+",
+  "date": "2027-04-14",
+  "doors_time": "19:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "The Brian Jonestown Massacre",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 1",
+  "sources": [
+   {
+    "key": "limelight:12010",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "signup.shine.net",
+    "url": "https://signup.shine.net/presale-brian-jonestown-massacre"
+   }
+  ],
+  "title": "The Brian Jonestown Massacre",
+  "venue": "limelight"
+ },
  "84c11a95-cb18-4744-89d5-30763f2ea25d": {
   "age_restriction": null,
   "date": "2026-12-14",
@@ -7476,6 +7510,40 @@
   ],
   "title": "Springsteen Spectacular",
   "venue": "ulster-hall"
+ },
+ "87530af6-3033-4a9e-8da3-52e41a80aa0f": {
+  "age_restriction": null,
+  "date": "2027-06-29",
+  "doors_time": "18:30",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Soul/R&B/Funk",
+   "Pop"
+  ],
+  "headliner": "Ne-Yo",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "o2belfast:320513:2027-06-29",
+    "name": "o2belfast",
+    "url": "https://theo2belfast.com/events/ne-yo"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/ne-yo-tickets/artist/1051624?camefrom=CFC_IE_CLI_THEO2BELFAST_NE-YOWeb&brand=ie_theo2belfast"
+   }
+  ],
+  "title": "Ne-Yo",
+  "venue": "the-o2-belfast"
  },
  "87548151-0b9a-4f91-83aa-92bcf29d5527": {
   "age_restriction": "18+",
@@ -8847,6 +8915,40 @@
   ],
   "title": "Delta Goodrem",
   "venue": "limelight"
+ },
+ "9f71d62e-98eb-4c58-b46e-0a7d0259e4a9": {
+  "age_restriction": null,
+  "date": "2027-01-09",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Metal"
+  ],
+  "headliner": "Crypt of the Riff",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": 15.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "voodoo:crypt-of-the-riff",
+    "name": "voodoo",
+    "url": "https://www.voodoobelfast.com/events/crypt-of-the-riff"
+   }
+  ],
+  "start_time": "20:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Eventbrite",
+    "url": "https://www.eventbrite.co.uk/e/crypt-of-the-riff-xiv-tickets-1996758672942?aff=ebdssbdestsearch&dsrp_sid=6d56d3a4-d0f9-426c-8820-2ba88873bb58&dsrp_item_id=1996759071133"
+   }
+  ],
+  "title": "Crypt of the Riff",
+  "venue": "voodoo"
  },
  "a0672a9c-efc1-4ceb-a4ac-62fc16cf1f57": {
   "age_restriction": null,
@@ -11811,7 +11913,7 @@
    }
   ],
   "start_time": null,
-  "status": "sold_out",
+  "status": "on_sale",
   "support": [
    "The Marra"
   ],
@@ -12302,6 +12404,40 @@
   ],
   "title": "The Fillers",
   "venue": "limelight"
+ },
+ "d6cd18e7-5aea-44b5-92b8-7efc0979e5ac": {
+  "age_restriction": null,
+  "date": "2027-03-31",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Country/Americana",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Brett Young",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Main Auditorium",
+  "sources": [
+   {
+    "key": "ulsterhall:brett-young-world-tour-2027",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/brett-young-world-tour-2027/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/brett-young-world-tour-2027/"
+   }
+  ],
+  "title": "Brett Young",
+  "venue": "waterfront-hall"
  },
  "d74edfe2-f5c6-491d-80d6-e31a2cdcbaa0": {
   "age_restriction": "18+",
@@ -12960,7 +13096,7 @@
    }
   ],
   "start_time": null,
-  "status": "sold_out",
+  "status": "on_sale",
   "support": null,
   "tickets": [
    {
@@ -14564,6 +14700,71 @@
   ],
   "title": "Velvet Moon",
   "venue": "voodoo"
+ },
+ "fab5839e-c5aa-4030-8206-15a2f629254a": {
+  "age_restriction": null,
+  "date": "2027-11-11",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Tribute/Covers",
+   "Rock",
+   "Pop"
+  ],
+  "headliner": "The ELO Show",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Main Auditorium",
+  "sources": [
+   {
+    "key": "ulsterhall:the-elo-show-3",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/the-elo-show-3/"
+   },
+   {
+    "key": "ulsterhall:the-elo-show-3",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/the-elo-show-3/"
+   },
+   {
+    "key": "ulsterhall:the-elo-show-3",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/the-elo-show-3/"
+   },
+   {
+    "key": "ulsterhall:the-elo-show-3",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/the-elo-show-3/"
+   },
+   {
+    "key": "ulsterhall:the-elo-show-3",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/the-elo-show-3/"
+   },
+   {
+    "key": "ulsterhall:the-elo-show-3",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/the-elo-show-3/"
+   },
+   {
+    "key": "ulsterhall:the-elo-show-3",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/the-elo-show-3/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/the-elo-show-3/"
+   }
+  ],
+  "title": "The ELO Show",
+  "venue": "waterfront-hall"
  },
  "faeeb4b8-743a-4fc3-acc1-e8d32786bacb": {
   "age_restriction": "18+",

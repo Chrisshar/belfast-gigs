@@ -1535,8 +1535,39 @@
    "lastmod": "2026-09-22"
   },
   "https://www.voodoobelfast.com/events/crypt-of-the-riff": {
-   "event": null,
-   "lastmod": "2026-04-14"
+   "event": {
+    "address": null,
+    "age_restriction": null,
+    "attraction_key": null,
+    "backfill": false,
+    "categories": [],
+    "date": "2027-01-09",
+    "doors_time": null,
+    "end_date": null,
+    "free": false,
+    "headliner": null,
+    "is_music_hint": null,
+    "lat": null,
+    "lng": null,
+    "price_max": null,
+    "price_min": 15.0,
+    "room": null,
+    "source": "voodoo",
+    "source_key": "voodoo:crypt-of-the-riff",
+    "source_url": "https://www.voodoobelfast.com/events/crypt-of-the-riff",
+    "start_time": "20:00",
+    "status": "on_sale",
+    "support": [],
+    "tickets": [
+     [
+      "Eventbrite",
+      "https://www.eventbrite.co.uk/e/crypt-of-the-riff-xiv-tickets-1996758672942?aff=ebdssbdestsearch&dsrp_sid=6d56d3a4-d0f9-426c-8820-2ba88873bb58&dsrp_item_id=1996759071133"
+     ]
+    ],
+    "title": "Crypt of the Riff",
+    "venue_name": "Voodoo"
+   },
+   "lastmod": "2026-12-01"
   },
   "https://www.voodoobelfast.com/events/cursed-sun": {
    "event": null,

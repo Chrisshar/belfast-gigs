@@ -1739,6 +1739,19 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "23231210215de04b": {
+  "confidence": 0.85,
+  "genres": [
+   "Tribute/Covers",
+   "Rock",
+   "Pop"
+  ],
+  "headliner": "The ELO Show",
+  "is_music": true,
+  "last_seen": "2026-12-01",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "236699f2337925e3": {
   "confidence": 0.9,
   "genres": [
@@ -4400,6 +4413,18 @@
    "Pop"
   ],
   "headliner": "Playback Presents: 'Station To Station' Turns 50",
+  "is_music": true,
+  "last_seen": "2026-12-01",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "6eef9f744de7e696": {
+  "confidence": 0.96,
+  "genres": [
+   "Soul/R&B/Funk",
+   "Pop"
+  ],
+  "headliner": "Ne-Yo",
   "is_music": true,
   "last_seen": "2026-12-01",
   "model": "claude-haiku-5-5",
@@ -8081,6 +8106,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "cfa59a84d60055e4": {
+  "confidence": 0.97,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "The Brian Jonestown Massacre",
+  "is_music": true,
+  "last_seen": "2026-12-01",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "cfb7537d56a6ffa5": {
   "confidence": 0.5,
   "genres": [
@@ -8744,6 +8781,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "e27435cc9d463638": {
+  "confidence": 0.95,
+  "genres": [
+   "Country/Americana",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Brett Young",
+  "is_music": true,
+  "last_seen": "2026-12-01",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "e31617de9de2d9a2": {
   "confidence": 0.8,
   "genres": [
@@ -9326,6 +9375,18 @@
   "support": [
    "Hard Bizkit"
   ]
+ },
+ "f623a6a1873fb2b6": {
+  "confidence": 0.4,
+  "genres": [
+   "Rock",
+   "Metal"
+  ],
+  "headliner": "Crypt of the Riff",
+  "is_music": true,
+  "last_seen": "2026-12-01",
+  "model": "claude-haiku-5-5",
+  "support": []
  },
  "f629828cceb4dbb8": {
   "confidence": 0.85,

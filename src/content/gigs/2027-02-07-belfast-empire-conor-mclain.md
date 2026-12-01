@@ -6,7 +6,7 @@ venue: "belfast-empire"
 date: "2027-02-07"
 start_time: "19:00"
 price_min: 23.5
-status: "on_sale"
+status: "sold_out"
 genres:
 - "Singer-Songwriter"
 tickets:
@@ -17,7 +17,7 @@ sources:
   key: "empire:conor-mclain"
   url: "https://www.thebelfastempire.com/music-hall/conor-mclain/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-10-26T21:39:04Z"
+updated_at: "2026-12-01T18:08:31Z"
 classification:
   is_music: true
   confidence: 0.9
