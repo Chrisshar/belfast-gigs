@@ -1,37 +1,4 @@
 {
- "0008161e-413f-4e24-8a7b-820e1c929f03": {
-  "age_restriction": null,
-  "date": "2026-12-01",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Hip-Hop/Rap"
-  ],
-  "headliner": "Black Moon",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": 5.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "blackbox:black-moon-48",
-    "name": "blackbox",
-    "url": "https://www.blackboxbelfast.com/event/black-moon-48/"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Black Box",
-    "url": "https://www.blackboxbelfast.com/event/black-moon-48/"
-   }
-  ],
-  "title": "Black Moon",
-  "venue": "black-box"
- },
  "009a43fb-5e1b-4d39-af07-2844ee97e701": {
   "age_restriction": "18+",
   "date": "2027-03-25",
@@ -7521,7 +7488,7 @@
    "Soul/R&B/Funk",
    "Pop"
   ],
-  "headliner": "Ne-Yo",
+  "headliner": "NE-YO",
   "needs_review": null,
   "price_max": null,
   "price_min": null,
@@ -7542,7 +7509,7 @@
     "url": "https://www.ticketmaster.ie/ne-yo-tickets/artist/1051624?camefrom=CFC_IE_CLI_THEO2BELFAST_NE-YOWeb&brand=ie_theo2belfast"
    }
   ],
-  "title": "Ne-Yo",
+  "title": "NE-YO",
   "venue": "the-o2-belfast"
  },
  "87548151-0b9a-4f91-83aa-92bcf29d5527": {
@@ -8607,43 +8574,6 @@
   "title": "Blue Room Sessions: Lee Hedley Trio",
   "venue": "the-harrison"
  },
- "9ad813b6-9d03-4f07-95a4-4a0000c20090": {
-  "age_restriction": "18+",
-  "date": "2026-12-01",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter",
-   "Pop"
-  ],
-  "headliner": "Dylan John Thomas",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 1",
-  "sources": [
-   {
-    "key": "limelight:11147",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": [
-   "Murdo Mitchell",
-   "Byro"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/artist/5266536?venueId=459772"
-   }
-  ],
-  "title": "Dylan John Thomas",
-  "venue": "limelight"
- },
  "9be9ef01-2827-4950-b44c-d1c20f9063a6": {
   "age_restriction": "18+",
   "date": "2027-04-17",
@@ -9404,40 +9334,6 @@
   ],
   "title": "Miabella: The Electric Age",
   "venue": "oh-yeah"
- },
- "a8fe124f-de30-4a9d-b8de-26e0ff148857": {
-  "age_restriction": null,
-  "date": "2026-12-01",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Indie/Alternative"
-  ],
-  "headliner": "Esmeralda Road",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "voodoo:esmeralda-road",
-    "name": "voodoo",
-    "url": "https://www.voodoobelfast.com/events/esmeralda-road"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/artist/5499604?venueId=461372"
-   }
-  ],
-  "title": "Esmeralda Road",
-  "venue": "voodoo"
  },
  "a93a4d5e-a815-4adb-a1a5-ae477976b983": {
   "age_restriction": null,
@@ -11187,10 +11083,10 @@
   "end_date": null,
   "free": null,
   "genres": [
-   "Folk/Trad",
-   "Singer-Songwriter"
+   "Singer-Songwriter",
+   "Folk/Trad"
   ],
-  "headliner": "Brian Finnegan",
+  "headliner": "Brian Finnegan - Yama",
   "needs_review": null,
   "price_max": null,
   "price_min": 22.5,
@@ -11206,7 +11102,7 @@
   "status": "sold_out",
   "support": null,
   "tickets": null,
-  "title": "Brian Finnegan – Yama",
+  "title": "Brian Finnegan - Yama",
   "venue": "belfast-empire"
  },
  "c4582a4a-a8e1-4f45-b14e-9c8e7d03b7cb": {
@@ -13855,41 +13751,6 @@
   ],
   "title": "Tommy Fleming",
   "venue": "ulster-hall"
- },
- "efbde0cf-b3c7-4dfc-96da-bac65e2736c5": {
-  "age_restriction": "18+",
-  "date": "2026-12-01",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock"
-  ],
-  "headliner": "The Darkness",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "limelight:11439",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": [
-   "Florentenes"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/the-darkness-belfast-01-12-2026/event/380064F7D6F917CA"
-   }
-  ],
-  "title": "The Darkness",
-  "venue": "telegraph-building"
  },
  "efd9c207-ba0f-4e98-918f-867d1564d586": {
   "age_restriction": "18+",

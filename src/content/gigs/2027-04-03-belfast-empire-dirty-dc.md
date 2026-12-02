@@ -15,7 +15,7 @@ sources:
   key: "empire:dirty-dc-4"
   url: "https://www.thebelfastempire.com/music-hall/dirty-dc-4/"
 first_seen: "2026-11-20T15:26:02Z"
-updated_at: "2026-12-01T18:08:31Z"
+updated_at: "2026-12-02T02:21:47Z"
 classification:
   is_music: true
   confidence: 0.9

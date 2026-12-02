@@ -1,7 +1,7 @@
 ---
 id: "87530af6-3033-4a9e-8da3-52e41a80aa0f"
-title: "Ne-Yo"
-headliner: "Ne-Yo"
+title: "NE-YO"
+headliner: "NE-YO"
 venue: "the-o2-belfast"
 date: "2027-06-29"
 doors_time: "18:30"
@@ -17,9 +17,9 @@ sources:
   key: "o2belfast:320513:2027-06-29"
   url: "https://theo2belfast.com/events/ne-yo"
 first_seen: "2026-12-01T18:08:31Z"
-updated_at: "2026-12-01T18:08:31Z"
+updated_at: "2026-12-02T02:21:47Z"
 classification:
   is_music: true
-  confidence: 0.96
+  confidence: 0.97
   method: "llm"
 ---

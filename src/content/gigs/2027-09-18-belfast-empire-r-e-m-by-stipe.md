@@ -15,7 +15,7 @@ sources:
   key: "empire:rem-by-stipe"
   url: "https://www.thebelfastempire.com/music-hall/rem-by-stipe/"
 first_seen: "2026-11-27T16:37:57Z"
-updated_at: "2026-12-01T18:08:31Z"
+updated_at: "2026-12-02T02:21:47Z"
 classification:
   is_music: true
   confidence: 0.9

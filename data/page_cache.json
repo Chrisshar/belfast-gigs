@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "6391",
    "7459",
    "7512",
    "7530",
@@ -1645,38 +1644,7 @@
    "lastmod": "2026-05-28"
   },
   "https://www.voodoobelfast.com/events/esmeralda-road": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-01",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": null,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:esmeralda-road",
-    "source_url": "https://www.voodoobelfast.com/events/esmeralda-road",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Ticketmaster",
-      "https://www.ticketmaster.ie/artist/5499604?venueId=461372"
-     ]
-    ],
-    "title": "Esmeralda Road",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-09-10"
   },
   "https://www.voodoobelfast.com/events/ethan-regan": {
