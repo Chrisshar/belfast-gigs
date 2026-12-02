@@ -101,6 +101,40 @@
   "title": "High Kings",
   "venue": "waterfront-hall"
  },
+ "01b10ec2-7ea2-41e7-a189-8ed2a5aa0f59": {
+  "age_restriction": null,
+  "date": "2026-12-15",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Hip-Hop/Rap",
+   "World"
+  ],
+  "headliner": "Múlú x Myles",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": 10.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "blackbox:mulu-x-myles",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/mulu-x-myles/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/mulu-x-myles/"
+   }
+  ],
+  "title": "Múlú x Myles",
+  "venue": "black-box"
+ },
  "02144a1e-b854-42e4-900a-8799bfeef79c": {
   "age_restriction": null,
   "date": "2027-05-22",
@@ -2463,6 +2497,40 @@
   ],
   "title": "COWBOY HUNTERS plus guests, GANS",
   "venue": "mandela-hall"
+ },
+ "263515a9-f4bc-414c-82cb-5cef59788b1c": {
+  "age_restriction": "18+",
+  "date": "2027-07-14",
+  "doors_time": "19:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Metal",
+   "Punk/Hardcore"
+  ],
+  "headliner": "Six Feet Under",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 2",
+  "sources": [
+   {
+    "key": "limelight:12019",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/artist/782615?venueId=461484"
+   }
+  ],
+  "title": "Six Feet Under",
+  "venue": "limelight"
  },
  "26600d82-8bfa-450a-9d34-b997e19d1ead": {
   "age_restriction": null,
@@ -6453,7 +6521,9 @@
   ],
   "start_time": null,
   "status": "on_sale",
-  "support": null,
+  "support": [
+   "Kylie Morgan"
+  ],
   "tickets": [
    {
     "source": "Ticketmaster",
@@ -8264,7 +8334,9 @@
   ],
   "start_time": null,
   "status": "on_sale",
-  "support": null,
+  "support": [
+   "Tom Hingley (ex-inspiral carpets singer)"
+  ],
   "tickets": [
    {
     "source": "Ticketmaster",
@@ -9462,6 +9534,40 @@
    }
   ],
   "title": "Kíla: Christmas Concert",
+  "venue": "black-box"
+ },
+ "ab3481ab-63b8-4d9e-833a-9b975a96edd5": {
+  "age_restriction": null,
+  "date": "2026-12-20",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Folk/Trad"
+  ],
+  "headliner": "The Unholy Gospel Band",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 13.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "blackbox:the-unholy-gospel-band-28",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/the-unholy-gospel-band-28/"
+   }
+  ],
+  "start_time": "13:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/the-unholy-gospel-band-28/"
+   }
+  ],
+  "title": "The Unholy Gospel Band",
   "venue": "black-box"
  },
  "ab3a9ffb-2e75-4269-abba-48564e6fb09f": {
@@ -10867,6 +10973,39 @@
   "title": "OTL: The Henry Girls",
   "venue": "black-box"
  },
+ "c053bb8e-754e-4dd1-9ea7-71de5abf0ae6": {
+  "age_restriction": "18+",
+  "date": "2027-01-16",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "First Fortnight - Therapy Sessions Belfast",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "duncairn:firstfortnight-2027",
+    "name": "duncairn",
+    "url": "https://www.theduncairn.com/events/firstfortnight-2027"
+   }
+  ],
+  "start_time": "19:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketsolve",
+    "url": "https://theduncairn.ticketsolve.com/ticketbooth/shows/1173696660"
+   }
+  ],
+  "title": "First Fortnight - Therapy Sessions Belfast",
+  "venue": "the-duncairn"
+ },
  "c11033c9-c42e-485f-b4ea-3562a9e92876": {
   "age_restriction": null,
   "date": "2026-12-06",
@@ -12199,6 +12338,39 @@
   "title": "World News",
   "venue": "voodoo"
  },
+ "d593a0cc-95e8-49dd-bdeb-3c7afe2b4fe0": {
+  "age_restriction": "18+",
+  "date": "2027-01-23",
+  "doors_time": "22:30",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Electronic"
+  ],
+  "headliner": "TELETECH x SHINE - ANDREW CAIRNS [ALL NIGHT LONG]",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 1",
+  "sources": [
+   {
+    "key": "limelight:12020",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "drop.cobrand.com",
+    "url": "https://drop.cobrand.com/d/SHINE/AndrewCairnsANL"
+   }
+  ],
+  "title": "TELETECH x SHINE - ANDREW CAIRNS [ALL NIGHT LONG]",
+  "venue": "limelight"
+ },
  "d646aee9-cd88-434c-979f-bf62a6f78d4a": {
   "age_restriction": null,
   "date": "2027-01-06",
@@ -12992,7 +13164,7 @@
    }
   ],
   "start_time": null,
-  "status": "on_sale",
+  "status": "sold_out",
   "support": null,
   "tickets": [
    {
@@ -14531,12 +14703,13 @@
  },
  "fa85ced5-6e99-4a67-b4b6-37394c3a7bb6": {
   "age_restriction": null,
-  "date": "2026-12-11",
+  "date": "2026-12-18",
   "doors_time": null,
   "end_date": null,
   "free": null,
   "genres": [
-   "Indie/Alternative"
+   "Indie/Alternative",
+   "Pop"
   ],
   "headliner": "Velvet Moon",
   "needs_review": true,
@@ -14694,6 +14867,70 @@
   ],
   "title": "OTL: Andy White: ‘Rave on Andy White’ at 40 (Full Band Show)",
   "venue": "black-box"
+ },
+ "fce72c3e-0c10-4653-87db-a957818ff857": {
+  "age_restriction": null,
+  "date": "2027-11-20",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Country/Americana",
+   "Rock"
+  ],
+  "headliner": "Treaty Oak Revival",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ulsterhall:treaty-oak-revival",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/treaty-oak-revival/"
+   },
+   {
+    "key": "ulsterhall:treaty-oak-revival",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/treaty-oak-revival/"
+   },
+   {
+    "key": "ulsterhall:treaty-oak-revival",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/treaty-oak-revival/"
+   },
+   {
+    "key": "ulsterhall:treaty-oak-revival",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/treaty-oak-revival/"
+   },
+   {
+    "key": "ulsterhall:treaty-oak-revival",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/treaty-oak-revival/"
+   },
+   {
+    "key": "ulsterhall:treaty-oak-revival",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/treaty-oak-revival/"
+   },
+   {
+    "key": "ulsterhall:treaty-oak-revival",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/treaty-oak-revival/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/treaty-oak-revival/"
+   }
+  ],
+  "title": "Treaty Oak Revival",
+  "venue": "ulster-hall"
  },
  "fd591b94-e4b4-4271-b5b6-7cfb36b9f567": {
   "age_restriction": null,

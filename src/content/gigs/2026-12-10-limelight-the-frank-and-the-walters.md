@@ -2,6 +2,8 @@
 id: "9491b792-4514-4602-88f7-b3f698fcefbc"
 title: "The Frank & The Walters"
 headliner: "The Frank & The Walters"
+support:
+- "Tom Hingley (ex-inspiral carpets singer)"
 venue: "limelight"
 room: "Limelight 2"
 date: "2026-12-10"
@@ -19,7 +21,7 @@ sources:
   key: "limelight:10513"
   url: "https://www.limelightbelfast.com/"
 first_seen: "2026-10-25T17:32:54Z"
-updated_at: "2026-10-25T22:11:16Z"
+updated_at: "2026-12-02T18:08:38Z"
 backfill: true
 classification:
   is_music: true

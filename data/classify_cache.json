@@ -264,7 +264,7 @@
   "genres": [],
   "headliner": "OTL: ‘Glorious Monsters’ In Conversation: Martina Devlin & Paul McVeigh",
   "is_music": false,
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -613,6 +613,18 @@
    "Jazz/Blues"
   ],
   "headliner": "Grand Camaros",
+  "is_music": true,
+  "last_seen": "2026-12-02",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "0b98baddfc68aed3": {
+  "confidence": 0.8,
+  "genres": [
+   "Metal",
+   "Punk/Hardcore"
+  ],
+  "headliner": "Six Feet Under",
   "is_music": true,
   "last_seen": "2026-12-02",
   "model": "claude-haiku-5-5",
@@ -1534,7 +1546,7 @@
   ],
   "headliner": "OTL: Tales from Dubliners",
   "is_music": false,
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1589,6 +1601,18 @@
   "genres": [],
   "headliner": "Midweek Magic Club",
   "is_music": false,
+  "last_seen": "2026-12-02",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "2042cc36f588f05f": {
+  "confidence": 0.5,
+  "genres": [
+   "Indie/Alternative",
+   "Pop"
+  ],
+  "headliner": "Velvet Moon",
+  "is_music": true,
   "last_seen": "2026-12-02",
   "model": "claude-haiku-5-5",
   "support": []
@@ -2306,7 +2330,7 @@
   ],
   "headliner": "The Boondocks",
   "is_music": true,
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3419,6 +3443,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "4e2b9f054ef85b36": {
+  "confidence": 0.85,
+  "genres": [
+   "Electronic"
+  ],
+  "headliner": "TELETECH x SHINE - ANDREW CAIRNS [ALL NIGHT LONG]",
+  "is_music": false,
+  "last_seen": "2026-12-02",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "4e32cf6984cb7a97": {
   "confidence": 0.8,
   "genres": [
@@ -3498,6 +3533,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "5092f1ed46ce743a": {
+  "confidence": 0.9,
+  "genres": [
+   "Country/Americana",
+   "Rock"
+  ],
+  "headliner": "Treaty Oak Revival",
+  "is_music": true,
+  "last_seen": "2026-12-02",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "510d476d69c0fcaf": {
   "confidence": 0.8,
   "genres": [
@@ -3518,6 +3565,18 @@
   "headliner": "Glory Days: Bruce Springsteen Tribute",
   "is_music": true,
   "last_seen": "2026-11-19",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "51734c1589e54d23": {
+  "confidence": 0.7,
+  "genres": [
+   "Rock",
+   "Folk/Trad"
+  ],
+  "headliner": "The Unholy Gospel Band",
+  "is_music": true,
+  "last_seen": "2026-12-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8347,6 +8406,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "d6bb9a11d4c5f32f": {
+  "confidence": 0.6,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "First Fortnight - Therapy Sessions Belfast",
+  "is_music": false,
+  "last_seen": "2026-12-02",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "d6d1460731677ab4": {
   "confidence": 0.85,
   "genres": [
@@ -9568,6 +9638,18 @@
   "headliner": "Black Rose",
   "is_music": true,
   "last_seen": "2026-11-28",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "fabe50bd38a5088c": {
+  "confidence": 0.6,
+  "genres": [
+   "Hip-Hop/Rap",
+   "World"
+  ],
+  "headliner": "Múlú x Myles",
+  "is_music": true,
+  "last_seen": "2026-12-02",
   "model": "claude-haiku-5-5",
   "support": []
  },

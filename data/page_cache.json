@@ -597,7 +597,7 @@
     "title": "Just Mustard",
     "venue_name": "Mandela Hall"
    },
-   "lastmod": "2026-11-11"
+   "lastmod": "2026-12-02"
   },
   "https://www.mandelahall.com/events/kate-nash": {
    "event": {
@@ -1228,6 +1228,10 @@
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-11"
+  },
+  "https://www.mandelahall.com/events/the-dazzling-diamonds": {
+   "event": null,
+   "lastmod": "2026-12-02"
   },
   "https://www.mandelahall.com/events/the-john-martyn-project": {
    "event": {
@@ -2752,7 +2756,7 @@
     "attraction_key": null,
     "backfill": false,
     "categories": [],
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "doors_time": null,
     "end_date": null,
     "free": false,
@@ -2778,7 +2782,7 @@
     "title": "Velvet Moon",
     "venue_name": "Voodoo"
    },
-   "lastmod": "2026-11-26"
+   "lastmod": "2026-12-02"
   },
   "https://www.voodoobelfast.com/events/vnvnation": {
    "event": null,
