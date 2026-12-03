@@ -18,7 +18,7 @@ sources:
   key: "empire:soak"
   url: "https://www.thebelfastempire.com/music-hall/soak/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-12-03T07:08:38Z"
+updated_at: "2026-12-03T07:14:36Z"
 classification:
   is_music: true
   confidence: 0.95
