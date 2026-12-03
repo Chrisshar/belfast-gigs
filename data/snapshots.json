@@ -1257,9 +1257,8 @@
   "end_date": null,
   "free": null,
   "genres": [
-   "Singer-Songwriter",
-   "Pop",
-   "Jazz/Blues"
+   "Jazz/Blues",
+   "Singer-Songwriter"
   ],
   "headliner": "Ruth McGinley",
   "needs_review": null,
@@ -1284,9 +1283,13 @@
    {
     "source": "Eventbrite",
     "url": "https://www.eventbrite.com/e/a-timeless-christmas-from-judy-garland-to-joni-mitchell-7pm-show-tickets-2004386132880"
+   },
+   {
+    "source": "Eventbrite",
+    "url": "https://www.eventbrite.com/e/a-timeless-christmas-from-judy-garland-to-joni-mitchell-tickets-2003742794638?aff=ebdsshcopyurl"
    }
   ],
-  "title": "Ruth McGinley - A Timeless Christmas: From Judy Garland to Joni Mitchell",
+  "title": "Ruth McGinley - A Timeless Christmas: From Judy Garland to Joni Mitchell 3PM SHOW",
   "venue": "the-harrison"
  },
  "12d2096f-37c2-47b6-bb9a-5340eff4f85a": {
@@ -1737,39 +1740,6 @@
   "title": "For the Love of Shane MacGowan",
   "venue": "ulster-hall"
  },
- "18a638cd-89d3-47cb-9a02-109051942916": {
-  "age_restriction": null,
-  "date": "2026-12-06",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Jazz/Blues"
-  ],
-  "headliner": "Jean Toussaint",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "citizenticket:dock-street-jazz-club/dock-street-jazz-club-jean-toussaint-us",
-    "name": "citizenticket",
-    "url": "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-jean-toussaint-us/"
-   }
-  ],
-  "start_time": "20:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Citizen Ticket",
-    "url": "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-jean-toussaint-us/"
-   }
-  ],
-  "title": "Dock Street Jazz Club: Jean Toussaint (US)",
-  "venue": "american-bar"
- },
  "19ef00b4-7eb3-4e29-b804-fd455347e467": {
   "age_restriction": null,
   "date": "2026-12-17",
@@ -2148,6 +2118,40 @@
   "tickets": null,
   "title": "Sounds of Ni",
   "venue": "belfast-empire"
+ },
+ "21ca3d09-cb0b-4103-b868-67b526081cf1": {
+  "age_restriction": null,
+  "date": "2026-12-20",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Jazz/Blues",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Ruth McGinley & Patrick Smyth",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "harrison:let-it-snow-from-bing-to-bubl-with-ruth-mcginley-patrick-smyth-5s835",
+    "name": "harrison",
+    "url": "https://www.chambersofdistinction.com/unified-calendar/let-it-snow-from-bing-to-bubl-with-ruth-mcginley-patrick-smyth-5s835"
+   }
+  ],
+  "start_time": "19:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Eventbrite",
+    "url": "https://www.eventbrite.com/e/let-it-snow-from-bing-to-buble-ruth-mcginley-patrick-smyth-7pm-show-tickets-2004395535002"
+   }
+  ],
+  "title": "Let It Snow: From Bing to Bublé with Ruth McGinley & Patrick Smyth 7PM Show",
+  "venue": "the-harrison"
  },
  "229dd130-1a48-4882-bc63-810fa11b4712": {
   "age_restriction": null,
@@ -2735,6 +2739,37 @@
   ],
   "title": "Alison Cotton",
   "venue": "the-harrison"
+ },
+ "2bf10c83-702d-4e21-a9ed-28c72e9a5608": {
+  "age_restriction": null,
+  "date": "2027-01-17",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": null,
+  "headliner": "Waterfront Hall 30th Anniversary Variety Show",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": "Main Auditorium",
+  "sources": [
+   {
+    "key": "ulsterhall:waterfront-hall-30th-anniversa",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/waterfront-hall-30th-anniversa/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/waterfront-hall-30th-anniversa/"
+   }
+  ],
+  "title": "Waterfront Hall 30th Anniversary Variety Show",
+  "venue": "waterfront-hall"
  },
  "2d4f1ba9-a2d2-4679-bff3-f6d0ae8b6fe1": {
   "age_restriction": null,
@@ -3666,6 +3701,34 @@
   ],
   "title": "The Stunning",
   "venue": "black-box"
+ },
+ "3f23a234-f368-4133-a2ec-d5aee44263c2": {
+  "age_restriction": null,
+  "date": "2027-01-12",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Jazz/Blues"
+  ],
+  "headliner": "Jazzlife Jam",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "harrison:jazz-lift-jam-hzgg2",
+    "name": "harrison",
+    "url": "https://www.chambersofdistinction.com/unified-calendar/jazz-lift-jam-hzgg2"
+   }
+  ],
+  "start_time": "14:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": null,
+  "title": "Jazzlife Jam",
+  "venue": "the-harrison"
  },
  "40870599-2972-4dda-a002-e0f6476b666e": {
   "age_restriction": null,
@@ -7344,6 +7407,10 @@
    {
     "source": "signup.shine.net",
     "url": "https://signup.shine.net/presale-brian-jonestown-massacre"
+   },
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/artist/1399622?venueId=459772"
    }
   ],
   "title": "The Brian Jonestown Massacre",
@@ -7559,9 +7626,9 @@
   "free": null,
   "genres": [
    "Jazz/Blues",
-   "Pop"
+   "Singer-Songwriter"
   ],
-  "headliner": "Let It Snow: From Bing to Bublé with Ruth McGinley",
+  "headliner": "Ruth McGinley & Patrick Smyth",
   "needs_review": null,
   "price_max": null,
   "price_min": null,
@@ -7575,9 +7642,7 @@
   ],
   "start_time": "15:00",
   "status": "on_sale",
-  "support": [
-   "Patrick Smyth"
-  ],
+  "support": null,
   "tickets": [
    {
     "source": "Eventbrite",
@@ -7588,7 +7653,7 @@
     "url": "https://www.eventbrite.com/e/let-it-snow-from-bing-to-buble-ruth-mcginley-patrick-smyth-7pm-show-tickets-2004395535002"
    }
   ],
-  "title": "Let It Snow: From Bing to Bublé with Ruth McGinley & Patrick Smyth",
+  "title": "Let It Snow: From Bing to Bublé with Ruth McGinley & Patrick Smyth 3PM Show",
   "venue": "the-harrison"
  },
  "88505a86-7d86-4774-bc0f-7888cd0db8b7": {
@@ -11450,6 +11515,34 @@
   ],
   "title": "Stone Foundation",
   "venue": "oh-yeah"
+ },
+ "c7cca850-01d3-48f4-b57b-248b9477a652": {
+  "age_restriction": null,
+  "date": "2026-12-05",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Jazz/Blues"
+  ],
+  "headliner": "Jazzlife Jam",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "harrison:jazz-lift-jam",
+    "name": "harrison",
+    "url": "https://www.chambersofdistinction.com/unified-calendar/jazz-lift-jam"
+   }
+  ],
+  "start_time": "14:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": null,
+  "title": "Jazzlife Jam",
+  "venue": "the-harrison"
  },
  "c80e48a6-2b1a-417e-95de-6b2f8968ae9f": {
   "age_restriction": null,

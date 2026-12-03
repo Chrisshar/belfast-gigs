@@ -148,5 +148,16 @@
   "first_seen": "2026-10-25T17:32:54Z",
   "backfill": true,
   "reason": "vanished"
+ },
+ {
+  "id": "18a638cd-89d3-47cb-9a02-109051942916",
+  "keys": [
+   "citizenticket:dock-street-jazz-club/dock-street-jazz-club-jean-toussaint-us"
+  ],
+  "fingerprint": "american-bar|2026-12-06|jean toussaint",
+  "date": "2026-12-06",
+  "first_seen": "2026-10-25T22:50:12Z",
+  "backfill": true,
+  "reason": "vanished"
  }
 ]

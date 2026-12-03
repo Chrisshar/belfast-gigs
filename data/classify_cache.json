@@ -297,7 +297,7 @@
   "genres": [],
   "headliner": "Mel Giedroyc in conversation",
   "is_music": false,
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2540,6 +2540,15 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "35ab2a513ef879f4": {
+  "confidence": 0.8,
+  "genres": [],
+  "headliner": "Cóisir Mhór Nollag na nGael / The Gaels’ Big Christmas Party",
+  "is_music": false,
+  "last_seen": "2026-12-03",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "35bbf975c45b5fe4": {
   "confidence": 0.97,
   "genres": [
@@ -2753,6 +2762,17 @@
    "Singer-Songwriter"
   ],
   "headliner": "Chris Kent",
+  "is_music": true,
+  "last_seen": "2026-12-03",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "3bfa64611072e683": {
+  "confidence": 0.85,
+  "genres": [
+   "Jazz/Blues"
+  ],
+  "headliner": "Jazzlife Jam",
   "is_music": true,
   "last_seen": "2026-12-03",
   "model": "claude-haiku-5-5",
@@ -5629,7 +5649,7 @@
   "genres": [],
   "headliner": "Midweek Magic Club",
   "is_music": false,
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5939,6 +5959,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "96d0e62441cbda23": {
+  "confidence": 0.85,
+  "genres": [
+   "Jazz/Blues",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Ruth McGinley & Patrick Smyth",
+  "is_music": true,
+  "last_seen": "2026-12-03",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "9747548ecd0202ba": {
   "confidence": 0.95,
   "genres": [
@@ -6056,7 +6088,7 @@
   ],
   "headliner": "The First Slip",
   "is_music": true,
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6935,6 +6967,15 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "ae83b43cd6b01086": {
+  "confidence": 0.97,
+  "genres": [],
+  "headliner": "The Mostly Annual Black Box Review of the Year Quiz 2026",
+  "is_music": false,
+  "last_seen": "2026-12-03",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "aefa2135cfe1d897": {
   "confidence": 0.97,
   "genres": [
@@ -7771,6 +7812,29 @@
   "headliner": "Battle of the Bands",
   "is_music": true,
   "last_seen": "2026-11-16",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "c3bdb2d5fc20ed4d": {
+  "confidence": 0.85,
+  "genres": [
+   "Jazz/Blues",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Ruth McGinley",
+  "is_music": true,
+  "last_seen": "2026-12-03",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "c4616cf858415914": {
+  "confidence": 0.85,
+  "genres": [
+   "Jazz/Blues"
+  ],
+  "headliner": "Jazzlife Jam",
+  "is_music": true,
+  "last_seen": "2026-12-03",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8887,6 +8951,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "e2972e30fa946944": {
+  "confidence": 0.85,
+  "genres": [
+   "Jazz/Blues",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Ruth McGinley & Patrick Smyth",
+  "is_music": true,
+  "last_seen": "2026-12-03",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "e31617de9de2d9a2": {
   "confidence": 0.8,
   "genres": [
@@ -9230,6 +9306,15 @@
   ],
   "headliner": "Jim “the King” Brown",
   "is_music": true,
+  "last_seen": "2026-12-03",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "ec363d2c804f763f": {
+  "confidence": 0.8,
+  "genres": [],
+  "headliner": "Waterfront Hall 30th Anniversary Variety Show",
+  "is_music": false,
   "last_seen": "2026-12-03",
   "model": "claude-haiku-5-5",
   "support": []
