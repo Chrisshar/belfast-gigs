@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "7459",
    "7512",
    "7530",
    "3667",
@@ -70,41 +69,6 @@
      ]
     ],
     "title": "Andrew Strong",
-    "venue_name": "Mandela Hall"
-   },
-   "lastmod": "2026-11-11"
-  },
-  "https://www.mandelahall.com/events/andy-fairweather-low": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-02",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 32.5,
-    "room": null,
-    "source": "mandelaweb",
-    "source_key": "mandelaweb:andy-fairweather-low",
-    "source_url": "https://www.mandelahall.com/events/andy-fairweather-low",
-    "start_time": "18:45",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Mandela Hall",
-      "https://www.mandelahall.com/events/andy-fairweather-low"
-     ]
-    ],
-    "title": "Andy Fairweather Low",
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-11"
@@ -2222,10 +2186,6 @@
   "https://www.voodoobelfast.com/events/mortal-backlash": {
    "event": null,
    "lastmod": "2026-08-26"
-  },
-  "https://www.voodoobelfast.com/events/mot%C3%B6rwrecked": {
-   "event": null,
-   "lastmod": "2025-12-02"
   },
   "https://www.voodoobelfast.com/events/motorwrecked": {
    "event": {
