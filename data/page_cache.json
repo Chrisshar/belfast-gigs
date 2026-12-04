@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "7512",
    "7530",
    "3667",
    "6785",
@@ -247,41 +246,6 @@
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-16"
-  },
-  "https://www.mandelahall.com/events/conleth-mcgeary": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-03",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 27.5,
-    "room": null,
-    "source": "mandelaweb",
-    "source_key": "mandelaweb:conleth-mcgeary",
-    "source_url": "https://www.mandelahall.com/events/conleth-mcgeary",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Mandela Hall",
-      "https://www.mandelahall.com/events/conleth-mcgeary"
-     ]
-    ],
-    "title": "Conleth McGeary",
-    "venue_name": "Mandela Hall"
-   },
-   "lastmod": "2026-11-11"
   },
   "https://www.mandelahall.com/events/cowboy-hunters": {
    "event": {

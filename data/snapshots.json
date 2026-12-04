@@ -536,69 +536,6 @@
   "title": "Nxbodies",
   "venue": "voodoo"
  },
- "08632647-4c36-4cd9-b52c-e8ed53031f55": {
-  "age_restriction": null,
-  "date": "2026-12-03",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Tribute/Covers"
-  ],
-  "headliner": "London Symphonic Rock Orchestra",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:london-symphonic-rock-orchestr",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/london-symphonic-rock-orchestr/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/london-symphonic-rock-orchestr/"
-   }
-  ],
-  "title": "London Symphonic Rock Orchestra",
-  "venue": "ulster-hall"
- },
- "08920716-1712-4a38-9ad1-e771d7191951": {
-  "age_restriction": null,
-  "date": "2026-12-03",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter",
-   "Pop"
-  ],
-  "headliner": "Ruth McGinley",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "harrison:ruth-mcginley-a-charlie-brown-christmas-reimagined-1",
-    "name": "harrison",
-    "url": "https://www.chambersofdistinction.com/unified-calendar/ruth-mcginley-a-charlie-brown-christmas-reimagined-1"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": null,
-  "title": "Ruth McGinley - A Charlie Brown Christmas: Reimagined",
-  "venue": "the-harrison"
- },
  "090d5c6c-f3a6-4a04-b99a-373e8dd91f2b": {
   "age_restriction": null,
   "date": "2026-12-20",
@@ -700,40 +637,6 @@
   ],
   "title": "Alexandra Kay",
   "venue": "ulster-hall"
- },
- "0b5b2709-efed-45f7-a624-5ea5e5b545ff": {
-  "age_restriction": null,
-  "date": "2026-12-03",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter",
-   "Folk/Trad"
-  ],
-  "headliner": "Conleth McGeary",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": 27.5,
-  "room": null,
-  "sources": [
-   {
-    "key": "mandelaweb:conleth-mcgeary",
-    "name": "mandelaweb",
-    "url": "https://www.mandelahall.com/events/conleth-mcgeary"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Mandela Hall",
-    "url": "https://www.mandelahall.com/events/conleth-mcgeary"
-   }
-  ],
-  "title": "Conleth McGeary",
-  "venue": "mandela-hall"
  },
  "0bae8aca-32d0-41d0-a0ed-58c202eb641c": {
   "age_restriction": "18+",
@@ -6987,7 +6890,7 @@
    "Tribute/Covers",
    "Rock"
   ],
-  "headliner": "The Illegals – Tribute to Eagles & Fleetwood Mac",
+  "headliner": "The Illegals - Tribute to Eagles & Fleetwood Mac",
   "needs_review": null,
   "price_max": null,
   "price_min": 20.0,
@@ -7003,7 +6906,7 @@
   "status": "sold_out",
   "support": null,
   "tickets": null,
-  "title": "The Illegals – Tribute to Eagles & Fleetwood Mac",
+  "title": "The Illegals - Tribute to Eagles & Fleetwood Mac",
   "venue": "belfast-empire"
  },
  "7f50a05f-46c4-4708-b518-f3e8e093dd4f": {
@@ -11170,34 +11073,6 @@
   "support": null,
   "tickets": null,
   "title": "Brian Finnegan - Yama",
-  "venue": "belfast-empire"
- },
- "c4582a4a-a8e1-4f45-b14e-9c8e7d03b7cb": {
-  "age_restriction": null,
-  "date": "2026-12-03",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Jazz/Blues"
-  ],
-  "headliner": "The Jazz Room",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 24.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "empire:the-jazz-room-2-2-2-2",
-    "name": "empire",
-    "url": "https://www.thebelfastempire.com/music-hall/the-jazz-room-2-2-2-2/"
-   }
-  ],
-  "start_time": "18:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": null,
-  "title": "The Jazz Room",
   "venue": "belfast-empire"
  },
  "c521c43a-e6fc-4b17-b9f1-a92b2e959fe1": {

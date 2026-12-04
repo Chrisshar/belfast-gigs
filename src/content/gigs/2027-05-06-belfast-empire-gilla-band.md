@@ -19,7 +19,7 @@ sources:
   key: "empire:gilla-band-2"
   url: "https://www.thebelfastempire.com/music-hall/gilla-band-2/"
 first_seen: "2026-11-04T14:29:37Z"
-updated_at: "2026-12-03T18:08:33Z"
+updated_at: "2026-12-04T07:08:44Z"
 classification:
   is_music: true
   confidence: 0.95
