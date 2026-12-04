@@ -19,7 +19,7 @@ sources:
   key: "blackbox:christmas-with-frank-and-dean-ratpack-revisited"
   url: "https://www.blackboxbelfast.com/event/christmas-with-frank-and-dean-ratpack-revisited/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-04T07:08:44Z"
+updated_at: "2026-12-04T09:10:05Z"
 backfill: true
 classification:
   is_music: true

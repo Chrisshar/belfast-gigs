@@ -17,7 +17,7 @@ sources:
   key: "citizenticket:dock-street-jazz-club/dock-street-jazz-jam-1"
   url: "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-jam-1/"
 first_seen: "2026-10-25T22:50:12Z"
-updated_at: "2026-12-04T07:08:44Z"
+updated_at: "2026-12-04T09:10:05Z"
 backfill: true
 classification:
   is_music: true
