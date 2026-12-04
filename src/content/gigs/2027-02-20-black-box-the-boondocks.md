@@ -18,7 +18,7 @@ sources:
   key: "blackbox:the-boondocks-2"
   url: "https://www.blackboxbelfast.com/event/the-boondocks-2/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-04T09:10:05Z"
+updated_at: "2026-12-04T18:08:24Z"
 backfill: true
 classification:
   is_music: true

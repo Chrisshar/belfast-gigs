@@ -13,7 +13,7 @@ sources:
   key: "empire:the-jazz-room-5"
   url: "https://www.thebelfastempire.com/music-hall/the-jazz-room-5/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-12-04T09:10:05Z"
+updated_at: "2026-12-04T18:08:24Z"
 classification:
   is_music: true
   confidence: 0.9

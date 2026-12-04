@@ -638,6 +638,40 @@
   "title": "Alexandra Kay",
   "venue": "ulster-hall"
  },
+ "0b6fd978-a537-43f8-bd14-f6e6e4cfba64": {
+  "age_restriction": null,
+  "date": "2027-02-20",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Metal",
+   "Rock"
+  ],
+  "headliner": "Tempest",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 18.5,
+  "room": null,
+  "sources": [
+   {
+    "key": "empire:tempest",
+    "name": "empire",
+    "url": "https://www.thebelfastempire.com/music-hall/tempest/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticket Tailor",
+    "url": "https://www.tickettailor.com/events/tempestceol/2565507"
+   }
+  ],
+  "title": "Tempest",
+  "venue": "belfast-empire"
+ },
  "0bae8aca-32d0-41d0-a0ed-58c202eb641c": {
   "age_restriction": "18+",
   "date": "2027-01-22",
@@ -4716,6 +4750,42 @@
   "title": "All the Best: A John Prine Christmas",
   "venue": "crescent-arts-centre"
  },
+ "50e00f93-918f-41fa-9fa0-8c5fa84d3357": {
+  "age_restriction": null,
+  "date": "2027-01-27",
+  "doors_time": null,
+  "end_date": null,
+  "free": true,
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "headliner": "Tenx9",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "blackbox:tenx9-thran",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/tenx9-thran/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": [
+   "Thran"
+  ],
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/tenx9-thran/"
+   }
+  ],
+  "title": "Tenx9 – Thran",
+  "venue": "black-box"
+ },
  "52e3f27b-9729-4df4-9ae6-8b5413c7f7e6": {
   "age_restriction": null,
   "date": "2026-12-11",
@@ -6199,6 +6269,40 @@
   "title": "CQAF: Neil Cowley Trio",
   "venue": "black-box"
  },
+ "6c7182ab-a6d8-4b56-b991-9f9e245fea02": {
+  "age_restriction": null,
+  "date": "2027-03-19",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "The Bonnevilles",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 20.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "empire:the-bonnevilles",
+    "name": "empire",
+    "url": "https://www.thebelfastempire.com/music-hall/the-bonnevilles/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Eventbrite",
+    "url": "https://www.eventbrite.co.uk/e/the-bonnevilles-20th-anniversary-tour-tickets-2005630560998?aff=oddtdtcreator"
+   }
+  ],
+  "title": "The Bonnevilles",
+  "venue": "belfast-empire"
+ },
  "6c77faec-c013-4c48-802b-94eb951d57b7": {
   "age_restriction": null,
   "date": "2027-03-13",
@@ -7478,6 +7582,10 @@
    {
     "source": "Ticketmaster",
     "url": "https://www.ticketmaster.ie/ne-yo-tickets/artist/1051624?camefrom=CFC_IE_CLI_THEO2BELFAST_NE-YOWeb&brand=ie_theo2belfast"
+   },
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/neyo-belfast-29-06-2027/event/3800657AA2FC2B3F?camefrom=CFC_IE_CLI_THEO2Belfast_NE-YOWeb&brand=ie_theo2belfast"
    }
   ],
   "title": "NE-YO",
@@ -13620,6 +13728,40 @@
   "title": "BCGC Christmas Concert",
   "venue": "waterfront-hall"
  },
+ "eed7ab1b-0a33-49be-8532-1e71efbd0ea8": {
+  "age_restriction": null,
+  "date": "2027-01-30",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Punk/Hardcore"
+  ],
+  "headliner": "Motion Sickness Festival",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ohyeah:300127",
+    "name": "ohyeah",
+    "url": "https://www.ohyeahbelfast.com/events/300127"
+   }
+  ],
+  "start_time": "13:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Oh Yeah",
+    "url": "https://www.ohyeahbelfast.com/events/300127"
+   }
+  ],
+  "title": "Motion Sickness Festival",
+  "venue": "oh-yeah"
+ },
  "ef190cf8-8b35-45ba-814b-b4bb1bec4f31": {
   "age_restriction": null,
   "date": "2027-06-21",
@@ -14247,6 +14389,40 @@
   "support": null,
   "tickets": null,
   "title": "DAVID KITT and THE BIG ROMANCE BAND",
+  "venue": "belfast-empire"
+ },
+ "f6f74c6c-0baf-47f2-a171-650ad6921f63": {
+  "age_restriction": null,
+  "date": "2027-10-09",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "The Stunning",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 35.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "empire:the-stunning",
+    "name": "empire",
+    "url": "https://www.thebelfastempire.com/music-hall/the-stunning/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/the-stunning-tickets/artist/32355"
+   }
+  ],
+  "title": "The Stunning",
   "venue": "belfast-empire"
  },
  "f7238efd-0e19-41b7-8991-52bdf372b251": {

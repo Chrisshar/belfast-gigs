@@ -4708,6 +4708,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "753e32e5e3dd2330": {
+  "confidence": 0.9,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "The Bonnevilles",
+  "is_music": true,
+  "last_seen": "2026-12-04",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "75634a8668933727": {
   "confidence": 0.97,
   "genres": [
@@ -7350,6 +7362,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "b9cf037423e4668f": {
+  "confidence": 0.4,
+  "genres": [
+   "Rock",
+   "Punk/Hardcore"
+  ],
+  "headliner": "Motion Sickness Festival",
+  "is_music": true,
+  "last_seen": "2026-12-04",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "ba5bc625e542098e": {
   "confidence": 0.95,
   "genres": [
@@ -8114,6 +8138,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "ccc640ef81b75238": {
+  "confidence": 0.8,
+  "genres": [
+   "Metal",
+   "Rock"
+  ],
+  "headliner": "Tempest",
+  "is_music": true,
+  "last_seen": "2026-12-04",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "ccd157a2fa1aee2f": {
   "confidence": 0.7,
   "genres": [
@@ -8788,6 +8824,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "ddacf951ddd2d92b": {
+  "confidence": 0.9,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "The Stunning",
+  "is_music": true,
+  "last_seen": "2026-12-04",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "ddd1fb17df098c6b": {
   "confidence": 0.8,
   "genres": [
@@ -9147,6 +9195,20 @@
   "last_seen": "2026-12-04",
   "model": "claude-haiku-5-5",
   "support": []
+ },
+ "e67f5619c8564990": {
+  "confidence": 0.6,
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "headliner": "Tenx9",
+  "is_music": true,
+  "last_seen": "2026-12-04",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "Thran"
+  ]
  },
  "e680632331c5be33": {
   "confidence": 0.95,
