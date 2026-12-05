@@ -18,7 +18,7 @@ sources:
   key: "blackbox:the-unholy-gospel-band-28"
   url: "https://www.blackboxbelfast.com/event/the-unholy-gospel-band-28/"
 first_seen: "2026-12-02T18:08:38Z"
-updated_at: "2026-12-05T18:08:25Z"
+updated_at: "2026-12-05T23:15:56Z"
 classification:
   is_music: true
   confidence: 0.9

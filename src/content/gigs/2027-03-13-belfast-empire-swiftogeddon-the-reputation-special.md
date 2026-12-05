@@ -18,7 +18,7 @@ sources:
   key: "empire:swiftogeddon-3"
   url: "https://www.thebelfastempire.com/music-hall/swiftogeddon-3/"
 first_seen: "2026-10-29T12:58:50Z"
-updated_at: "2026-12-05T18:08:25Z"
+updated_at: "2026-12-05T23:15:56Z"
 classification:
   is_music: true
   confidence: 0.9
