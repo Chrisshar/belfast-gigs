@@ -18,7 +18,7 @@ sources:
   key: "voodoo:motorwrecked"
   url: "https://www.voodoobelfast.com/events/motorwrecked"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-12-04T23:55:02Z"
+updated_at: "2026-12-05T07:08:32Z"
 backfill: true
 classification:
   is_music: true

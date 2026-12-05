@@ -18,7 +18,7 @@ sources:
   key: "blackbox:ryan-sheridan-paper-sails-tour"
   url: "https://www.blackboxbelfast.com/event/ryan-sheridan-paper-sails-tour/"
 first_seen: "2026-10-27T21:18:21Z"
-updated_at: "2026-12-04T23:55:02Z"
+updated_at: "2026-12-05T07:08:32Z"
 classification:
   is_music: true
   confidence: 0.95

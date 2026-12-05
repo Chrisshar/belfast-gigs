@@ -1582,38 +1582,7 @@
    "lastmod": "2026-09-10"
   },
   "https://www.voodoobelfast.com/events/ethan-regan": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-04",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 20.25,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:ethan-regan",
-    "source_url": "https://www.voodoobelfast.com/events/ethan-regan",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Ticketmaster",
-      "https://www.ticketmaster.ie/ethan-regan-04-12-2026/event/380064BBDC812912"
-     ]
-    ],
-    "title": "Ethan Regan",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-11-26"
   },
   "https://www.voodoobelfast.com/events/ez%2Fdc": {

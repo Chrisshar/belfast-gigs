@@ -338,41 +338,6 @@
   "title": "Dock Street Jazz Jam",
   "venue": "american-bar"
  },
- "0558cad4-e464-4e4c-9e34-3c2a3fc13ba9": {
-  "age_restriction": "18+",
-  "date": "2026-12-04",
-  "doors_time": "19:30",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Pop",
-   "Soul/R&B/Funk",
-   "Tribute/Covers"
-  ],
-  "headliner": "The Style Councillors",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 2",
-  "sources": [
-   {
-    "key": "limelight:10428",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "See Tickets",
-    "url": "https://www.seetickets.com/event/the-style-councillors/limelight/3387367"
-   }
-  ],
-  "title": "The Style Councillors",
-  "venue": "limelight"
- },
  "055e6ef5-0bfc-4301-b5a1-2f54a5f72c44": {
   "age_restriction": null,
   "date": "2027-04-02",
@@ -1955,44 +1920,6 @@
   "title": "Eoghan Ó Ceannabháin & Niamh Keady-Tabbal",
   "venue": "the-duncairn"
  },
- "1f140d57-61ec-43fc-8bcc-4bd7e9ed6af0": {
-  "age_restriction": null,
-  "date": "2026-12-04",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Electronic",
-   "Indie/Alternative"
-  ],
-  "headliner": "Okus",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ohyeah:041226",
-    "name": "ohyeah",
-    "url": "https://www.ohyeahbelfast.com/events/041226"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": [
-   "Acid Age",
-   "Nomadic Rituals",
-   "Indominus"
-  ],
-  "tickets": [
-   {
-    "source": "Oh Yeah",
-    "url": "https://www.ohyeahbelfast.com/events/041226"
-   }
-  ],
-  "title": "Okus, Acid Age, Nomadic Rituals, Indominus",
-  "venue": "oh-yeah"
- },
  "1f57c2b9-2f83-4779-ab99-1d996187494b": {
   "age_restriction": null,
   "date": "2026-12-05",
@@ -2707,6 +2634,40 @@
   ],
   "title": "Waterfront Hall 30th Anniversary Variety Show",
   "venue": "waterfront-hall"
+ },
+ "2d288b13-72cb-4af0-a946-04f7891ca36c": {
+  "age_restriction": null,
+  "date": "2027-01-09",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Singer-Songwriter",
+   "Folk/Trad"
+  ],
+  "headliner": "Niall McCabe",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 16.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "blackbox:otl-niall-mccabe",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/otl-niall-mccabe/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/otl-niall-mccabe/"
+   }
+  ],
+  "title": "OTL: Niall McCabe",
+  "venue": "black-box"
  },
  "2d4f1ba9-a2d2-4679-bff3-f6d0ae8b6fe1": {
   "age_restriction": null,
@@ -3769,40 +3730,6 @@
   "title": "Takers and Users Last Stand",
   "venue": "oh-yeah"
  },
- "40fdbe65-9555-476c-a6f9-40fac3d69461": {
-  "age_restriction": null,
-  "date": "2026-12-04",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter",
-   "Pop"
-  ],
-  "headliner": "Ethan Regan",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 20.25,
-  "room": null,
-  "sources": [
-   {
-    "key": "voodoo:ethan-regan",
-    "name": "voodoo",
-    "url": "https://www.voodoobelfast.com/events/ethan-regan"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/ethan-regan-04-12-2026/event/380064BBDC812912"
-   }
-  ],
-  "title": "Ethan Regan",
-  "venue": "voodoo"
- },
  "416083dd-312d-4920-be07-dad0e6a55771": {
   "age_restriction": null,
   "date": "2027-03-07",
@@ -4215,6 +4142,42 @@
   "title": "SEVENDUST",
   "venue": "limelight"
  },
+ "471e4130-7f9a-4e42-ab08-0a70cc6d647b": {
+  "age_restriction": null,
+  "date": "2027-07-18",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Jazz/Blues",
+   "Rock"
+  ],
+  "headliner": "The Blues Odyssey",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 5.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "blackbox:the-blues-odyssey-special-guests",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/the-blues-odyssey-special-guests/"
+   }
+  ],
+  "start_time": "18:30",
+  "status": "on_sale",
+  "support": [
+   "Special Guests"
+  ],
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/the-blues-odyssey-special-guests/"
+   }
+  ],
+  "title": "The Blues Odyssey & Special Guests",
+  "venue": "black-box"
+ },
  "48d0f388-07ed-4e08-87d2-ffa76f804747": {
   "age_restriction": null,
   "date": "2027-04-03",
@@ -4620,35 +4583,6 @@
   ],
   "title": "Discharge",
   "venue": "ulster-sports-club"
- },
- "4cf3a06f-a69c-4619-8b8e-ad525fe5dc8f": {
-  "age_restriction": null,
-  "date": "2026-12-04",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "World"
-  ],
-  "headliner": "Beoga",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 33.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "empire:beoga-with-friends-2",
-    "name": "empire",
-    "url": "https://www.thebelfastempire.com/music-hall/beoga-with-friends-2/"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "sold_out",
-  "support": null,
-  "tickets": null,
-  "title": "Beoga",
-  "venue": "belfast-empire"
  },
  "4e19d1fb-3068-485a-ba5d-6cb8e4641952": {
   "age_restriction": null,
@@ -6566,6 +6500,40 @@
   ],
   "title": "Absolute Amy",
   "venue": "belfast-empire"
+ },
+ "7203c537-ea2f-48ac-be74-550163c72ba0": {
+  "age_restriction": null,
+  "date": "2027-01-20",
+  "doors_time": null,
+  "end_date": null,
+  "free": true,
+  "genres": [
+   "Singer-Songwriter",
+   "Indie/Alternative"
+  ],
+  "headliner": "Black Box Open Mic",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Green Room",
+  "sources": [
+   {
+    "key": "blackbox:black-box-open-mic-33",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/black-box-open-mic-33/"
+   }
+  ],
+  "start_time": "20:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/black-box-open-mic-33/"
+   }
+  ],
+  "title": "Black Box Open Mic",
+  "venue": "black-box"
  },
  "73d1c340-58db-42dd-be9f-62a6de727e09": {
   "age_restriction": "18+",
