@@ -21,7 +21,7 @@ sources:
 - name: "usc"
   key: "usc:event_6CSk5uZMc4r9PJEMbt7yK"
 first_seen: "2026-11-03T14:10:57Z"
-updated_at: "2026-12-05T15:35:10Z"
+updated_at: "2026-12-05T18:08:25Z"
 classification:
   is_music: true
   confidence: 0.9
