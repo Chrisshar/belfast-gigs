@@ -4,7 +4,7 @@ title: "Trá Pháidín"
 headliner: "Trá Pháidín"
 venue: "ulster-sports-club"
 date: "2026-12-05"
-start_time: "19:30"
+start_time: "19:00"
 price_min: 10
 price_max: 15
 status: "on_sale"
@@ -21,7 +21,7 @@ sources:
 - name: "usc"
   key: "usc:event_6CSk5uZMc4r9PJEMbt7yK"
 first_seen: "2026-11-03T14:10:57Z"
-updated_at: "2026-12-05T07:08:32Z"
+updated_at: "2026-12-05T15:35:10Z"
 classification:
   is_music: true
   confidence: 0.9

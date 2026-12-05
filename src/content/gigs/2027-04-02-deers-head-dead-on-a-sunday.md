@@ -18,7 +18,7 @@ sources:
   key: "deershead:dead-on-a-sunday"
   url: "https://www.thedeersheadbelfast.com/whats-on/dead-on-a-sunday/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-05T07:08:32Z"
+updated_at: "2026-12-05T15:35:10Z"
 backfill: true
 classification:
   is_music: true
