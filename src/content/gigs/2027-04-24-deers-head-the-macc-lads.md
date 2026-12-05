@@ -18,7 +18,7 @@ sources:
   key: "deershead:the-macc-lads"
   url: "https://www.thedeersheadbelfast.com/whats-on/the-macc-lads/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-04T18:08:24Z"
+updated_at: "2026-12-04T23:55:02Z"
 backfill: true
 classification:
   is_music: true
