@@ -1886,74 +1886,6 @@
   "title": "Scouting For Girls",
   "venue": "limelight"
  },
- "1edb46e7-d6b4-4ebe-988e-95c94c9a5404": {
-  "age_restriction": "18+",
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "World"
-  ],
-  "headliner": "Eoghan Ó Ceannabháin & Niamh Keady-Tabbal",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "duncairn:eoghanoc-niamhkt",
-    "name": "duncairn",
-    "url": "https://www.theduncairn.com/events/eoghanoc-niamhkt"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Ticketsolve",
-    "url": "https://theduncairn.ticketsolve.com/ticketbooth/shows/1173693973"
-   }
-  ],
-  "title": "Eoghan Ó Ceannabháin & Niamh Keady-Tabbal",
-  "venue": "the-duncairn"
- },
- "1f57c2b9-2f83-4779-ab99-1d996187494b": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Pop"
-  ],
-  "headliner": "Quire’s Big HoHoHo (Evening Show)",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 15.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "blackbox:quires-big-hohoho-evening-show",
-    "name": "blackbox",
-    "url": "https://www.blackboxbelfast.com/event/quires-big-hohoho-evening-show/"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Black Box",
-    "url": "https://www.blackboxbelfast.com/event/quires-big-hohoho-evening-show/"
-   }
-  ],
-  "title": "Quire’s Big HoHoHo (Evening Show)",
-  "venue": "black-box"
- },
  "213f20b0-6141-4f98-89c2-d39c4290ee0c": {
   "age_restriction": null,
   "date": "2026-12-17",
@@ -2570,40 +2502,6 @@
   "title": "Swing Gals at Christmas",
   "venue": "black-box"
  },
- "2b300e65-44ca-445e-8080-dff831497be5": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Contemporary/New Music",
-   "Folk/Trad"
-  ],
-  "headliner": "Alison Cotton",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "harrison:alison-cotton",
-    "name": "harrison",
-    "url": "https://www.chambersofdistinction.com/unified-calendar/alison-cotton"
-   }
-  ],
-  "start_time": "20:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.sg/e/alison-cotton-tickets-2001402342282"
-   }
-  ],
-  "title": "Alison Cotton",
-  "venue": "the-harrison"
- },
  "2bf10c83-702d-4e21-a9ed-28c72e9a5608": {
   "age_restriction": null,
   "date": "2027-01-17",
@@ -2909,39 +2807,6 @@
   "title": "Newton Faulkner",
   "venue": "limelight"
  },
- "33a95481-4e91-43da-8ab5-d570afaf9631": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Pop"
-  ],
-  "headliner": "A Night of Christmas Music and Song",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:belfast-operatic-company",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/belfast-operatic-company/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/belfast-operatic-company/"
-   }
-  ],
-  "title": "A Night of Christmas Music and Song",
-  "venue": "ulster-hall"
- },
  "33b7b1e8-92b8-45cb-a394-a6b98be56e9a": {
   "age_restriction": null,
   "date": "2027-04-02",
@@ -3120,43 +2985,6 @@
   ],
   "title": "Rock Icons Show",
   "venue": "mandela-hall"
- },
- "3868bfad-818f-42ba-bf76-3e4f7a85dc1e": {
-  "age_restriction": "18+",
-  "date": "2026-12-05",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Country/Americana",
-   "Tribute/Covers"
-  ],
-  "headliner": "One Night In Nashville",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 2",
-  "sources": [
-   {
-    "key": "limelight:10463",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": [
-   "Maria Jordan",
-   "DJ Chris Armstrong"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/artist/5210525?venueId=459772"
-   }
-  ],
-  "title": "One Night In Nashville",
-  "venue": "limelight"
  },
  "39762019-d6e8-4e31-96bf-1a18416f9921": {
   "age_restriction": null,
@@ -3697,39 +3525,6 @@
   "title": "Slipknowt",
   "venue": "limelight"
  },
- "40d87539-ed5b-4216-a0df-e8f86f9ff934": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock"
-  ],
-  "headliner": "Takers and Users Last Stand",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ohyeah:051226",
-    "name": "ohyeah",
-    "url": "https://www.ohyeahbelfast.com/events/051226"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Oh Yeah",
-    "url": "https://www.ohyeahbelfast.com/events/051226"
-   }
-  ],
-  "title": "Takers and Users Last Stand",
-  "venue": "oh-yeah"
- },
  "416083dd-312d-4920-be07-dad0e6a55771": {
   "age_restriction": null,
   "date": "2027-03-07",
@@ -4008,40 +3803,6 @@
   ],
   "title": "Anthony Gomes",
   "venue": "limelight"
- },
- "4448ca05-92de-4f48-9fc9-412b347720ad": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Singer-Songwriter"
-  ],
-  "headliner": "Acoustic Picnic: A Christmas Special",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ohyeah:051226-2",
-    "name": "ohyeah",
-    "url": "https://www.ohyeahbelfast.com/events/051226-2"
-   }
-  ],
-  "start_time": "12:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Oh Yeah",
-    "url": "https://www.ohyeahbelfast.com/events/051226-2"
-   }
-  ],
-  "title": "Acoustic Picnic: A Christmas Special",
-  "venue": "oh-yeah"
  },
  "449474d3-3ae6-4d7a-8e4e-885bbcf50bec": {
   "age_restriction": null,
@@ -5327,44 +5088,6 @@
   ],
   "title": "Conor Mclain",
   "venue": "belfast-empire"
- },
- "5dabf06f-5ba4-499f-bad9-3f4aa9ac0e4f": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "World"
-  ],
-  "headliner": "Trá Pháidín",
-  "needs_review": null,
-  "price_max": 15.0,
-  "price_min": 10.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "movingon:tra-phaidin",
-    "name": "movingon",
-    "url": "https://www.movingonmusic.com/whats-on/tra-phaidin/"
-   },
-   {
-    "key": "usc:event_6CSk5uZMc4r9PJEMbt7yK",
-    "name": "usc"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Citizen Ticket",
-    "url": "https://www.citizenticket.com/events/moving-on-music/tra-phaidin/"
-   }
-  ],
-  "title": "Trá Pháidín",
-  "venue": "ulster-sports-club"
  },
  "5e27a3c7-4765-4ed8-87d8-6f727e525c8c": {
   "age_restriction": null,
@@ -8521,39 +8244,6 @@
   "title": "The Yacht Rock Show",
   "venue": "ulster-hall"
  },
- "97fed8e3-9e92-4b58-81b7-53b1b672ddc0": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter"
-  ],
-  "headliner": "Gareth",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": 27.75,
-  "room": null,
-  "sources": [
-   {
-    "key": "mandelaweb:gareth",
-    "name": "mandelaweb",
-    "url": "https://www.mandelahall.com/events/gareth"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Mandela Hall",
-    "url": "https://www.mandelahall.com/events/gareth"
-   }
-  ],
-  "title": "Gareth",
-  "venue": "mandela-hall"
- },
  "99fdc991-9ea1-4862-b6e9-bfa61d057bd6": {
   "age_restriction": null,
   "date": "2026-12-07",
@@ -10230,41 +9920,6 @@
   "title": "The Bon Jovi Experience",
   "venue": "belfast-empire"
  },
- "b7df2e10-119a-4e08-b0d8-e8c271bbe390": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Rock",
-   "Metal"
-  ],
-  "headliner": "Hard Bizkit",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 20.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "voodoo:hard-bizkit",
-    "name": "voodoo",
-    "url": "https://www.voodoobelfast.com/events/hard-bizkit"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.co.uk/e/hard-bizkit-irelands-tribute-to-limp-bizkit-tickets-1992926672325?aff=ebdssbdestsearch"
-   }
-  ],
-  "title": "Hard Bizkit",
-  "venue": "voodoo"
- },
  "b834c7d2-5336-4630-9d5a-72f371f25d7b": {
   "age_restriction": null,
   "date": "2027-01-08",
@@ -11466,34 +11121,6 @@
   ],
   "title": "Stone Foundation",
   "venue": "oh-yeah"
- },
- "c7cca850-01d3-48f4-b57b-248b9477a652": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Jazz/Blues"
-  ],
-  "headliner": "Jazzlife Jam",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "harrison:jazz-lift-jam",
-    "name": "harrison",
-    "url": "https://www.chambersofdistinction.com/unified-calendar/jazz-lift-jam"
-   }
-  ],
-  "start_time": "14:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": null,
-  "title": "Jazzlife Jam",
-  "venue": "the-harrison"
  },
  "c80e48a6-2b1a-417e-95de-6b2f8968ae9f": {
   "age_restriction": null,
@@ -12887,39 +12514,6 @@
   "title": "The Snuts",
   "venue": "limelight"
  },
- "e24d3c1c-f493-491e-ad9f-e74f71e29b8f": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad"
-  ],
-  "headliner": "Saturday Afternoon Trad Session",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "crescent:trad-session-dec-26",
-    "name": "crescent",
-    "url": "https://www.crescentarts.org/events/music-and-drama/trad-session/trad-session-dec-26"
-   }
-  ],
-  "start_time": "13:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Crescent Arts Centre",
-    "url": "https://www.crescentarts.org/events/music-and-drama/trad-session/trad-session-dec-26"
-   }
-  ],
-  "title": "Saturday Afternoon Trad Session",
-  "venue": "crescent-arts-centre"
- },
  "e316178c-f0fb-4821-a254-a1f63b6d49b7": {
   "age_restriction": null,
   "date": "2027-09-09",
@@ -13223,40 +12817,6 @@
   ],
   "title": "Bat Out of Hell 50th Anniversary Concert",
   "venue": "the-o2-belfast"
- },
- "e65e7033-92b4-4f2f-b803-52852ac18c2d": {
-  "age_restriction": null,
-  "date": "2026-12-05",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Pop"
-  ],
-  "headliner": "Quire’s Big HoHoHo (Afternoon Show)",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 15.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "blackbox:quires-big-hohoho-afternoon-show",
-    "name": "blackbox",
-    "url": "https://www.blackboxbelfast.com/event/quires-big-hohoho-afternoon-show/"
-   }
-  ],
-  "start_time": "15:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Black Box",
-    "url": "https://www.blackboxbelfast.com/event/quires-big-hohoho-afternoon-show/"
-   }
-  ],
-  "title": "Quire’s Big HoHoHo (Afternoon Show)",
-  "venue": "black-box"
  },
  "e7ed0cc6-c721-46a0-bf3a-abee471660a5": {
   "age_restriction": null,

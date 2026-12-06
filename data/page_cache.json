@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "3667",
    "6785",
    "6828",
    "3201",
@@ -318,41 +317,6 @@
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-16"
-  },
-  "https://www.mandelahall.com/events/gareth": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-05",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 27.75,
-    "room": null,
-    "source": "mandelaweb",
-    "source_key": "mandelaweb:gareth",
-    "source_url": "https://www.mandelahall.com/events/gareth",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Mandela Hall",
-      "https://www.mandelahall.com/events/gareth"
-     ]
-    ],
-    "title": "Gareth",
-    "venue_name": "Mandela Hall"
-   },
-   "lastmod": "2026-11-11"
   },
   "https://www.mandelahall.com/events/heaven-can-wait-meat-loaf-tribute-belfast": {
    "event": {
@@ -1657,38 +1621,7 @@
    "lastmod": "2026-07-28"
   },
   "https://www.voodoobelfast.com/events/gta-party": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-05",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 10.0,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:gta-party",
-    "source_url": "https://www.voodoobelfast.com/events/gta-party",
-    "start_time": "22:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Skiddle",
-      "https://www.skiddle.com/whats-on/Belfast/Voodoo-Belfast/Grand-Theft-Auto-Party/43228178/"
-     ]
-    ],
-    "title": "Gta Party",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-11-26"
   },
   "https://www.voodoobelfast.com/events/gun-ghaol": {
@@ -1761,38 +1694,7 @@
    "lastmod": "2026-08-13"
   },
   "https://www.voodoobelfast.com/events/hard-bizkit": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-05",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 20.0,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:hard-bizkit",
-    "source_url": "https://www.voodoobelfast.com/events/hard-bizkit",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Eventbrite",
-      "https://www.eventbrite.co.uk/e/hard-bizkit-irelands-tribute-to-limp-bizkit-tickets-1992926672325?aff=ebdssbdestsearch"
-     ]
-    ],
-    "title": "Hard Bizkit",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-09-01"
   },
   "https://www.voodoobelfast.com/events/hardbizkit": {
