@@ -18,7 +18,7 @@ sources:
   key: "voodoo:feckin-raging"
   url: "https://www.voodoobelfast.com/events/feckin-raging"
 first_seen: "2026-10-29T18:08:31Z"
-updated_at: "2026-12-06T15:38:03Z"
+updated_at: "2026-12-06T18:08:33Z"
 classification:
   is_music: true
   confidence: 0.85

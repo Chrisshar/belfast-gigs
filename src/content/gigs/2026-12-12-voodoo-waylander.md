@@ -19,7 +19,7 @@ sources:
   key: "voodoo:waylander"
   url: "https://www.voodoobelfast.com/events/waylander"
 first_seen: "2026-11-26T16:52:24Z"
-updated_at: "2026-12-06T15:38:03Z"
+updated_at: "2026-12-06T18:08:33Z"
 classification:
   is_music: true
   confidence: 0.85
