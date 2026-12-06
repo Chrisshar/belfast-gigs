@@ -5,7 +5,7 @@ headliner: "Brian Finnegan - Yama"
 venue: "belfast-empire"
 date: "2027-01-28"
 price_min: 22.5
-status: "sold_out"
+status: "on_sale"
 genres:
 - "Singer-Songwriter"
 - "Folk/Trad"
@@ -14,7 +14,7 @@ sources:
   key: "empire:yama"
   url: "https://www.thebelfastempire.com/music-hall/yama/"
 first_seen: "2026-10-29T18:08:31Z"
-updated_at: "2026-12-02T02:21:47Z"
+updated_at: "2026-12-06T23:20:28Z"
 classification:
   is_music: true
   confidence: 0.9

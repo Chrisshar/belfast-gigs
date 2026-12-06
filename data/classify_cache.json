@@ -1626,6 +1626,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "20e790af77269eb7": {
+  "confidence": 0.95,
+  "genres": [
+   "Jazz/Blues"
+  ],
+  "headliner": "Jean Toussaint",
+  "is_music": true,
+  "last_seen": "2026-12-06",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "216b04d71670c237": {
   "confidence": 0.9,
   "genres": [

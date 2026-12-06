@@ -6,7 +6,7 @@ venue: "belfast-empire"
 date: "2027-04-17"
 start_time: "14:00"
 price_min: 10
-status: "sold_out"
+status: "on_sale"
 genres:
 - "Pop"
 - "Indie/Alternative"
@@ -15,7 +15,7 @@ sources:
   key: "empire:light-2"
   url: "https://www.thebelfastempire.com/music-hall/light-2/"
 first_seen: "2026-11-17T15:58:33Z"
-updated_at: "2026-12-06T18:08:33Z"
+updated_at: "2026-12-06T23:20:28Z"
 classification:
   is_music: true
   confidence: 0.9

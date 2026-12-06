@@ -14,7 +14,7 @@ sources:
   key: "voodoo:nxbodies"
   url: "https://www.voodoobelfast.com/events/nxbodies"
 first_seen: "2026-11-26T16:52:24Z"
-updated_at: "2026-12-06T18:08:33Z"
+updated_at: "2026-12-06T23:20:28Z"
 classification:
   is_music: true
   confidence: 0.35

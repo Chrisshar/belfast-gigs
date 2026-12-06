@@ -1642,6 +1642,39 @@
   "title": "For the Love of Shane MacGowan",
   "venue": "ulster-hall"
  },
+ "18a638cd-89d3-47cb-9a02-109051942916": {
+  "age_restriction": null,
+  "date": "2027-02-28",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Jazz/Blues"
+  ],
+  "headliner": "Jean Toussaint",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 14.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "citizenticket:dock-street-jazz-club/dock-street-jazz-club-jean-toussaint-us",
+    "name": "citizenticket",
+    "url": "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-jean-toussaint-us/"
+   }
+  ],
+  "start_time": "20:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Citizen Ticket",
+    "url": "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-jean-toussaint-us/"
+   }
+  ],
+  "title": "Dock Street Jazz Club: Jean Toussaint (US)",
+  "venue": "american-bar"
+ },
  "19ef00b4-7eb3-4e29-b804-fd455347e467": {
   "age_restriction": null,
   "date": "2026-12-17",
@@ -1909,7 +1942,7 @@
    }
   ],
   "start_time": "19:30",
-  "status": "sold_out",
+  "status": "on_sale",
   "support": null,
   "tickets": null,
   "title": "Sounds of Ni",
@@ -6761,7 +6794,7 @@
    }
   ],
   "start_time": "14:00",
-  "status": "sold_out",
+  "status": "on_sale",
   "support": null,
   "tickets": null,
   "title": "Light",
@@ -8100,7 +8133,7 @@
    }
   ],
   "start_time": "19:30",
-  "status": "sold_out",
+  "status": "on_sale",
   "support": null,
   "tickets": null,
   "title": "R.E.M. by Stipe",
@@ -9094,7 +9127,7 @@
    }
   ],
   "start_time": "14:00",
-  "status": "sold_out",
+  "status": "on_sale",
   "support": null,
   "tickets": null,
   "title": "Rock’n’roll Alldayer",
@@ -10800,7 +10833,7 @@
    }
   ],
   "start_time": null,
-  "status": "sold_out",
+  "status": "on_sale",
   "support": null,
   "tickets": null,
   "title": "Brian Finnegan - Yama",
@@ -13149,7 +13182,7 @@
    }
   ],
   "start_time": "19:30",
-  "status": "sold_out",
+  "status": "on_sale",
   "support": null,
   "tickets": null,
   "title": "Mack Fleetwood",

@@ -6,7 +6,7 @@ venue: "belfast-empire"
 date: "2026-12-17"
 start_time: "19:30"
 price_min: 8
-status: "sold_out"
+status: "on_sale"
 genres:
 - "Folk/Trad"
 - "Singer-Songwriter"
@@ -15,7 +15,7 @@ sources:
   key: "empire:sounds-of-ni-4"
   url: "https://www.thebelfastempire.com/music-hall/sounds-of-ni-4/"
 first_seen: "2026-11-24T17:41:24Z"
-updated_at: "2026-12-06T18:08:33Z"
+updated_at: "2026-12-06T23:20:28Z"
 classification:
   is_music: true
   confidence: 0.9

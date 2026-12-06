@@ -6,7 +6,7 @@ venue: "belfast-empire"
 date: "2027-09-18"
 start_time: "19:30"
 price_min: 20
-status: "sold_out"
+status: "on_sale"
 genres:
 - "Tribute/Covers"
 - "Rock"
@@ -15,7 +15,7 @@ sources:
   key: "empire:rem-by-stipe"
   url: "https://www.thebelfastempire.com/music-hall/rem-by-stipe/"
 first_seen: "2026-11-27T16:37:57Z"
-updated_at: "2026-12-06T18:08:33Z"
+updated_at: "2026-12-06T23:20:28Z"
 classification:
   is_music: true
   confidence: 0.9
