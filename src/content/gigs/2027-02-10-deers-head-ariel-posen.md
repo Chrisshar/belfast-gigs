@@ -18,7 +18,7 @@ sources:
   key: "deershead:ariel-posen"
   url: "https://www.thedeersheadbelfast.com/whats-on/ariel-posen/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-06T07:08:33Z"
+updated_at: "2026-12-06T15:38:03Z"
 backfill: true
 classification:
   is_music: true

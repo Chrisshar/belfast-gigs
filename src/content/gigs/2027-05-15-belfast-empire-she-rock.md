@@ -18,7 +18,7 @@ sources:
   key: "empire:she-rock"
   url: "https://www.thebelfastempire.com/music-hall/she-rock/"
 first_seen: "2026-11-23T18:03:52Z"
-updated_at: "2026-12-06T07:08:33Z"
+updated_at: "2026-12-06T15:38:03Z"
 classification:
   is_music: true
   confidence: 0.9
