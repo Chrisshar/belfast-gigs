@@ -18,7 +18,7 @@ sources:
   key: "mandelaweb:jacek-stachursky"
   url: "https://www.mandelahall.com/events/jacek-stachursky"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-12-06T23:20:28Z"
+updated_at: "2026-12-07T07:08:37Z"
 backfill: true
 classification:
   is_music: true
