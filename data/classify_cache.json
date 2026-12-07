@@ -523,7 +523,7 @@
   ],
   "headliner": "The Dubliners",
   "is_music": true,
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-07",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1089,6 +1089,19 @@
    "Rock"
   ],
   "headliner": "The Whiskey Brothers",
+  "is_music": true,
+  "last_seen": "2026-12-07",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "15b37b00899296e9": {
+  "confidence": 0.97,
+  "genres": [
+   "Pop",
+   "Indie/Alternative",
+   "Rock"
+  ],
+  "headliner": "Ladyhawke",
   "is_music": true,
   "last_seen": "2026-12-07",
   "model": "claude-haiku-5-5",
@@ -6301,6 +6314,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "9ebe1a37f234eb5f": {
+  "confidence": 0.6,
+  "genres": [
+   "Indie/Alternative",
+   "Folk/Trad"
+  ],
+  "headliner": "Amble",
+  "is_music": true,
+  "last_seen": "2026-12-07",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "9ef464a8abebc9a5": {
   "confidence": 0.6,
   "genres": [
@@ -6836,6 +6861,19 @@
   "headliner": "Quire’s Big HoHoHo (Evening Show)",
   "is_music": true,
   "last_seen": "2026-12-05",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "a964c008eb5cd2f2": {
+  "confidence": 0.95,
+  "genres": [
+   "Rock",
+   "Pop",
+   "Indie/Alternative"
+  ],
+  "headliner": "Crowded House",
+  "is_music": true,
+  "last_seen": "2026-12-07",
   "model": "claude-haiku-5-5",
   "support": []
  },

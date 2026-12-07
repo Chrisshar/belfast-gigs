@@ -292,7 +292,7 @@
    }
   ],
   "start_time": null,
-  "status": "on_sale",
+  "status": "sold_out",
   "support": [
    "The Molotovs"
   ],
@@ -534,6 +534,41 @@
   ],
   "title": "John Garrity Band",
   "venue": "black-box"
+ },
+ "094179a9-5017-4411-a0ee-f2da855cf91f": {
+  "age_restriction": "18+",
+  "date": "2027-05-24",
+  "doors_time": "19:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Pop",
+   "Indie/Alternative",
+   "Rock"
+  ],
+  "headliner": "Ladyhawke",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 2",
+  "sources": [
+   {
+    "key": "limelight:12033",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "signup.shine.net",
+    "url": "https://signup.shine.net/presale-lady-hawke"
+   }
+  ],
+  "title": "Ladyhawke",
+  "venue": "limelight"
  },
  "0aba751a-f2f2-48b3-bf22-0eee4399fdef": {
   "age_restriction": null,
@@ -3626,7 +3661,7 @@
  "4292d383-4457-4fd4-b172-ba8adf4dad50": {
   "age_restriction": "18+",
   "date": "2026-12-10",
-  "doors_time": "18:00",
+  "doors_time": "18:30",
   "end_date": null,
   "free": null,
   "genres": [
@@ -5045,6 +5080,41 @@
   ],
   "title": "Conor Mclain",
   "venue": "belfast-empire"
+ },
+ "5d07fbd9-3013-4d5c-a1ba-42c2ed9483ac": {
+  "age_restriction": null,
+  "date": "2027-07-01",
+  "doors_time": "18:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Pop",
+   "Indie/Alternative"
+  ],
+  "headliner": "Crowded House",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "limelight:12028",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "signup.shine.net",
+    "url": "https://signup.shine.net/presale-crowded-house"
+   }
+  ],
+  "title": "Summer Series - Crowded House",
+  "venue": "custom-house-square"
  },
  "5e27a3c7-4765-4ed8-87d8-6f727e525c8c": {
   "age_restriction": null,
@@ -8713,6 +8783,40 @@
   ],
   "title": "Bleech 9:3",
   "venue": "oh-yeah"
+ },
+ "a37dfc58-cc3c-47a1-880d-67e01b58791b": {
+  "age_restriction": null,
+  "date": "2027-01-18",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Indie/Alternative",
+   "Folk/Trad"
+  ],
+  "headliner": "Amble",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Main Auditorium",
+  "sources": [
+   {
+    "key": "ulsterhall:amble-love-and-all-its-wares",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/amble-love-and-all-its-wares/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/amble-love-and-all-its-wares/"
+   }
+  ],
+  "title": "Amble",
+  "venue": "waterfront-hall"
  },
  "a392b1fd-9162-44a3-8890-892e76e0c4f4": {
   "age_restriction": null,
