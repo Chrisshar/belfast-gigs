@@ -18,7 +18,7 @@ sources:
   key: "blackbox:otl-scottish-fish"
   url: "https://www.blackboxbelfast.com/event/otl-scottish-fish/"
 first_seen: "2026-11-04T14:29:37Z"
-updated_at: "2026-12-08T18:08:41Z"
+updated_at: "2026-12-08T18:20:14Z"
 classification:
   is_music: true
   confidence: 0.9

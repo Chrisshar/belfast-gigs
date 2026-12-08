@@ -18,7 +18,7 @@ sources:
   key: "blackbox:david-graham-live"
   url: "https://www.blackboxbelfast.com/event/david-graham-live/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-08T18:08:41Z"
+updated_at: "2026-12-08T18:20:14Z"
 backfill: true
 classification:
   is_music: true

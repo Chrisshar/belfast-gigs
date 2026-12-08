@@ -21,7 +21,7 @@ sources:
   key: "blackbox:otl-elaha-soroor-kefaya"
   url: "https://www.blackboxbelfast.com/event/otl-elaha-soroor-kefaya/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-08T18:08:41Z"
+updated_at: "2026-12-08T18:20:14Z"
 backfill: true
 classification:
   is_music: true

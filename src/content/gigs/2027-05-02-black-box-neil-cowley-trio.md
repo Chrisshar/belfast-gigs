@@ -18,7 +18,7 @@ sources:
   key: "blackbox:cqaf-neil-cowley-trio"
   url: "https://www.blackboxbelfast.com/event/cqaf-neil-cowley-trio/"
 first_seen: "2026-11-27T16:37:57Z"
-updated_at: "2026-12-08T18:08:41Z"
+updated_at: "2026-12-08T18:20:14Z"
 classification:
   is_music: true
   confidence: 0.9
