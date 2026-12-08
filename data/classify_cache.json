@@ -523,7 +523,7 @@
   ],
   "headliner": "The Dubliners",
   "is_music": true,
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-08",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3115,6 +3115,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "41f9c9ccb9b27291": {
+  "confidence": 0.97,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "Super Furry Animals",
+  "is_music": true,
+  "last_seen": "2026-12-08",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "420d7becf74835d3": {
   "confidence": 0.93,
   "genres": [
@@ -3437,6 +3449,18 @@
   "confidence": 0.97,
   "genres": [],
   "headliner": "Ruby Wax",
+  "is_music": false,
+  "last_seen": "2026-12-08",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "4d28284927b10672": {
+  "confidence": 0.95,
+  "genres": [
+   "Punk/Hardcore",
+   "Rock"
+  ],
+  "headliner": "RIot! National Emo Day Clubnight",
   "is_music": false,
   "last_seen": "2026-12-08",
   "model": "claude-haiku-5-5",
@@ -4133,6 +4157,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "610955102cd9edde": {
+  "confidence": 0.96,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "Catfishing The Bottlemen",
+  "is_music": true,
+  "last_seen": "2026-12-08",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "6165b85c769014d3": {
   "confidence": 0.85,
   "genres": [
@@ -4297,6 +4333,18 @@
   "headliner": "Punkoween Daytime Show",
   "is_music": true,
   "last_seen": "2026-10-31",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "65ae11e404df479f": {
+  "confidence": 0.7,
+  "genres": [
+   "Electronic",
+   "Hip-Hop/Rap"
+  ],
+  "headliner": "CQAF: Lynks",
+  "is_music": true,
+  "last_seen": "2026-12-08",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4535,6 +4583,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "6e5d2e1efd9c4c1f": {
+  "confidence": 0.93,
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "headliner": "Smokie",
+  "is_music": true,
+  "last_seen": "2026-12-08",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "6ea786bca649d394": {
   "confidence": 0.85,
   "genres": [
@@ -4742,6 +4802,18 @@
   ],
   "headliner": "Henge",
   "is_music": true,
+  "last_seen": "2026-12-08",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "75328ea112c0b825": {
+  "confidence": 0.75,
+  "genres": [
+   "Contemporary/New Music",
+   "World"
+  ],
+  "headliner": "Recomposed by Max Richter: Vivaldi, The Four Seasons",
+  "is_music": false,
   "last_seen": "2026-12-08",
   "model": "claude-haiku-5-5",
   "support": []
@@ -6936,6 +7008,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "aaa850843dd507fd": {
+  "confidence": 0.75,
+  "genres": [
+   "Pop",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Mark Kingswood Live - An Intimate Evening",
+  "is_music": true,
+  "last_seen": "2026-12-08",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "ab12ebe1ead0e4bf": {
   "confidence": 0.85,
   "genres": [
@@ -7156,6 +7240,18 @@
    "Indie/Alternative"
   ],
   "headliner": "EMO FEST",
+  "is_music": true,
+  "last_seen": "2026-12-08",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "b23937322217018f": {
+  "confidence": 0.8,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "Saints, Circa, Jetvaine",
   "is_music": true,
   "last_seen": "2026-12-08",
   "model": "claude-haiku-5-5",
@@ -8455,6 +8551,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "d2b5201e288ca60a": {
+  "confidence": 0.5,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "IMAR",
+  "is_music": true,
+  "last_seen": "2026-12-08",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "d2c1c8047c2e6c51": {
   "confidence": 0.4,
   "genres": [
@@ -9513,6 +9621,17 @@
   "headliner": "NOW THE 90's",
   "is_music": false,
   "last_seen": "2026-10-29",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "ed9d753c4cb39fc1": {
+  "confidence": 0.45,
+  "genres": [
+   "Indie/Alternative"
+  ],
+  "headliner": "Near The Noise First Birthday",
+  "is_music": true,
+  "last_seen": "2026-12-08",
   "model": "claude-haiku-5-5",
   "support": []
  },

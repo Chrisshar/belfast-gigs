@@ -15,7 +15,7 @@ sources:
   key: "empire:admt"
   url: "https://www.thebelfastempire.com/music-hall/admt/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-12-08T07:08:56Z"
+updated_at: "2026-12-08T18:08:41Z"
 classification:
   is_music: true
   confidence: 0.9

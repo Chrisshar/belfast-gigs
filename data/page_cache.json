@@ -22,6 +22,7 @@
    "7575",
    "7383",
    "7457",
+   "5574",
    "7721",
    "5581",
    "7397",
@@ -280,7 +281,7 @@
     "title": "Cowboy Hunters",
     "venue_name": "Mandela Hall"
    },
-   "lastmod": "2026-11-23"
+   "lastmod": "2026-12-08"
   },
   "https://www.mandelahall.com/events/elvana": {
    "event": {
@@ -841,6 +842,41 @@
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-16"
+  },
+  "https://www.mandelahall.com/events/recomposed-by-max-richter-vivaldi-the-four-seasons": {
+   "event": {
+    "address": null,
+    "age_restriction": null,
+    "attraction_key": null,
+    "backfill": false,
+    "categories": [],
+    "date": "2027-01-14",
+    "doors_time": null,
+    "end_date": null,
+    "free": false,
+    "headliner": null,
+    "is_music_hint": null,
+    "lat": null,
+    "lng": null,
+    "price_max": null,
+    "price_min": 20.0,
+    "room": null,
+    "source": "mandelaweb",
+    "source_key": "mandelaweb:recomposed-by-max-richter-vivaldi-the-four-seasons",
+    "source_url": "https://www.mandelahall.com/events/recomposed-by-max-richter-vivaldi-the-four-seasons",
+    "start_time": "18:30",
+    "status": "on_sale",
+    "support": [],
+    "tickets": [
+     [
+      "Mandela Hall",
+      "https://www.mandelahall.com/events/recomposed-by-max-richter-vivaldi-the-four-seasons"
+     ]
+    ],
+    "title": "Recomposed by Max Richter: Vivaldi, The Four Seasons",
+    "venue_name": "Mandela Hall"
+   },
+   "lastmod": "2026-12-08"
   },
   "https://www.mandelahall.com/events/rock-icons-show": {
    "event": {
@@ -1463,7 +1499,7 @@
     "title": "Crypt of the Riff",
     "venue_name": "Voodoo"
    },
-   "lastmod": "2026-12-01"
+   "lastmod": "2026-12-08"
   },
   "https://www.voodoobelfast.com/events/cursed-sun": {
    "event": null,
