@@ -45,7 +45,21 @@ class TestLimelight:
         club = [e for e in self.events if e.venue_name == "Limelight"]
         assert club and all(e.is_music_hint is False for e in club)
         shine = [e for e in self.events if any("shine.tickets" in url for _, url in e.tickets)]
-        assert all(e.is_music_hint is False for e in shine)
+        assert shine and all(e.is_music_hint is False for e in shine if "tribute" not in e.title.lower())
+
+    def test_tribute_nights_sold_by_shine_are_not_club_nights(self):
+        payload = {"events": [{
+            "id": 5572, "title": "The BIG Indie Tribute Festival", "subTitle": "A night of huge indie rock anthems",
+            "venue": "Limelight 1", "startDate": {"date": "2027-02-12 18:00:00.000000"},
+            "ticketsUrl": "https://shine.tickets/events/show/5572/the-big-indie-tribute-festival",
+        }, {
+            "id": 5645, "title": "OMAR+", "subTitle": "+ Jordan Villa", "venue": "Limelight 1",
+            "startDate": {"date": "2026-12-11 22:30:00.000000"},
+            "ticketsUrl": "https://shine.tickets/events/show/5645/omar",
+        }]}
+        tribute, club = limelight.parse(payload)
+        assert tribute.is_music_hint is not False
+        assert club.is_music_hint is False
 
     def test_comedy_is_marked_non_music(self):
         comedy = [e for e in self.events if "comedy" in e.categories]
