@@ -11,7 +11,10 @@ block_titles:
 
 # Regular expressions for listings that are always gigs, whatever the rules or Claude think.
 # Example: - "^Stop Making Sense Live$"
-allow_titles: []
+allow_titles:
+  # Bands Claude took for something else.
+  - "^Warrington-Runcorn New Town Development Plan"
+  - "^Punk Rock Factory"
 
 # Ticket links to drop from every gig, e.g. a dead or misleading link a source keeps sending.
 exclude_ticket_urls: []

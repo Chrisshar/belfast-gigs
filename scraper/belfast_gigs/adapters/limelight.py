@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 from ..dates import parse_time, to_london
 from ..http import Http
 from ..models import RawEvent
+from ..pipeline.classify import _STRONG
 from ..text import ticket_provider
 from .base import Adapter
 
@@ -30,10 +31,18 @@ class Limelight(Adapter):
 
 
 def _is_club_night(e: dict) -> bool:
-    """The Limelight's club room and Shine's own club brand are DJ nights, which we don't list."""
+    """The Limelight's club room and Shine's own club brand are DJ nights, which we don't list.
+
+    Shine also sells some band nights on its own ticketing ("The BIG Indie Tribute Festival"),
+    so a strong gig signal in a gig room's listing outweighs the shine.tickets link.
+    """
+    if e.get("venue") == "Limelight":
+        return True
     host = urlsplit(e.get("ticketsUrl") or "").netloc
     subtitle = (e.get("subTitle") or "").strip().lower()
-    return e.get("venue") == "Limelight" or "shine.tickets" in host or subtitle.startswith("every ")
+    if not ("shine.tickets" in host or subtitle.startswith("every ")):
+        return False
+    return not _STRONG.search(f"{e.get('title') or ''} {e.get('subTitle') or ''}")
 
 
 def parse(payload: dict) -> list[RawEvent]:
