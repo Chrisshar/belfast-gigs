@@ -15,7 +15,7 @@ sources:
   key: "empire:imar"
   url: "https://www.thebelfastempire.com/music-hall/imar/"
 first_seen: "2026-12-08T18:08:41Z"
-updated_at: "2026-12-09T18:09:04Z"
+updated_at: "2026-12-09T20:53:23Z"
 classification:
   is_music: true
   confidence: 0.9

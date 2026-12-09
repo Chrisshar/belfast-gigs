@@ -18,7 +18,7 @@ sources:
   key: "empire:bad-moon-rising"
   url: "https://www.thebelfastempire.com/music-hall/bad-moon-rising/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-12-09T18:09:04Z"
+updated_at: "2026-12-09T20:53:23Z"
 classification:
   is_music: true
   confidence: 0.9
