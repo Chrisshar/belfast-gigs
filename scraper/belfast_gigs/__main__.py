@@ -2,6 +2,7 @@
 
   python -m belfast_gigs run [--dry-run] [--only SOURCE ...] [--no-llm] [--save FILE]
   python -m belfast_gigs apply FILE
+  python -m belfast_gigs why TITLE [--date YYYY-MM-DD]
 
 A run has two halves. collect() fetches, normalises and classifies (network and Claude calls);
 finish() writes gigs, venues and state into whatever checkout is on disk. `run --save` keeps the
@@ -51,10 +52,16 @@ class Collected:
     rejected_keys: set[str] = field(default_factory=set)  # listings judged not to be gigs this run
     source_health: dict[str, dict] = field(default_factory=dict)  # only the adapters that ran
     page_cache: dict[str, dict] = field(default_factory=dict)  # only the adapters that ran without error
+    dropped: dict[str, list[dict]] = field(default_factory=dict)  # per healthy adapter: listings left out on purpose
     stubs: list[tuple[str, str, str | None]] = field(default_factory=list)  # (slug, name, address)
     llm_cache: dict[str, dict] = field(default_factory=dict)
     llm_usage: dict[str, dict] = field(default_factory=dict)
     llm_usage_file: str = ""
+
+
+def _dropped(raw, stage: str, reason: str) -> dict:
+    """What `benchmark` and `why` need to say a listing was seen and left out on purpose."""
+    return {"key": raw.source_key, "title": raw.title, "venue": raw.venue_name, "date": raw.date, "stage": stage, "reason": reason}
 
 
 def collect(
@@ -110,6 +117,7 @@ def collect(
             out.healthy.add(name)
             if adapter.cache:
                 out.page_cache[name] = adapter.cache
+            dropped = out.dropped.setdefault(name, [])
             report.sources.append(SourceResult(name, "ok", len(raw_events), "first run: gigs marked as backfill" if first_run else ""))
 
             for raw in raw_events:
@@ -118,16 +126,19 @@ def collect(
                     continue
                 if is_pass(raw.title) or state.overrides.blocked(raw.title):
                     report.dropped_blocked += 1
+                    dropped.append(_dropped(raw, "blocked", "blocked by overrides.yaml" if state.overrides.blocked(raw.title) else "not a gig listing"))
                     out.rejected_keys.add(raw.source_key)  # so a gig already on the site goes too
                     continue
                 prepared = prepare(raw, venues, create_stubs=True, write_stubs=False)
                 if prepared is None:
                     report.out_of_area[raw.venue_name] += 1
+                    dropped.append(_dropped(raw, "out_of_area", "outside greater Belfast"))
                     continue
                 forced = adapter.always_music or state.overrides.allowed(raw.title)
                 verdict = classify(prepared, always_music=forced)
                 if raw.is_music_hint is False and not forced:
                     report.not_music[verdict.reason] += 1  # the source itself says so: no need to ask Claude
+                    dropped.append(_dropped(raw, "not_music", verdict.reason))
                     out.rejected_keys.add(raw.source_key)
                     continue
                 fp = fingerprint(raw.source_key, raw.title, prepared.venue.name, raw.date)
@@ -148,6 +159,7 @@ def collect(
         verdict = with_llm(rules_verdict, llm.get(fp), forced)
         if not verdict.publish:
             report.not_music[verdict.reason.split(" (")[0]] += 1
+            out.dropped.setdefault(adapter.name, []).append(_dropped(prepared.raw, "not_music", verdict.reason))
             out.rejected_keys.add(prepared.raw.source_key)
             continue
         found = llm.get(fp)
@@ -182,6 +194,10 @@ def finish(
     state = State.load(data_dir)
     state.source_health.update(collected.source_health)
     state.page_cache.update(collected.page_cache)
+    today = london_today(collected.now)
+    state.dropped = {k: v for k, v in state.dropped.items() if k not in collected.dropped}
+    state.dropped.update({k: sorted(v, key=lambda d: (d["date"], d["title"])) for k, v in collected.dropped.items()})
+    state.dropped = {k: [d for d in v if d["date"] >= today] for k, v in sorted(state.dropped.items())}
     venues = VenueIndex.load(venues_dir)
     for slug, name, address in collected.stubs:
         if slug not in venues.by_slug:
@@ -227,10 +243,18 @@ def main(argv: list[str] | None = None) -> int:
     run_p.add_argument("--save", type=Path, help="also save the collected results here, for `apply`")
     apply_p = sub.add_parser("apply", help="write previously collected results into the current checkout")
     apply_p.add_argument("file", type=Path)
+    why_p = sub.add_parser("why", help="where did this gig go? looks it up on the site, in the last run's drops and in tombstones")
+    why_p.add_argument("title", help="act or listing title, as you'd search for it")
+    why_p.add_argument("--date", help="only listings on this date (YYYY-MM-DD)")
     bench_p = sub.add_parser("benchmark", help="coverage check: compare saved Songkick/Eventbrite pages with the site")
     bench_p.add_argument("inbox", type=Path, help="folder of pages saved from your browser")
     args = parser.parse_args(argv)
 
+    if args.command == "why":
+        from . import explain
+
+        sys.stdout.write(explain.why(args.title, args.date))
+        return 0
     if args.command == "benchmark":
         from . import benchmark
 

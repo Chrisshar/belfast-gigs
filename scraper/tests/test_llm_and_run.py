@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+
 import pickle
 import shutil
 from types import SimpleNamespace
@@ -260,3 +262,27 @@ def test_review_issue_body_lists_flagged_gigs_and_venues(site):
     empty_gigs.mkdir()
     empty_venues.mkdir()
     assert review_body(empty_gigs, empty_venues, [], []) is None
+
+
+def test_dropped_listings_are_recorded_per_adapter(site, tmp_path, monkeypatch, fake_source):
+    """benchmark and `why` read data/dropped.json to tell "left out on purpose" from "never seen"."""
+    fake_source.events = [
+        raw(source="fake", source_key="fake:1", title="Real Band", is_music_hint=True),
+        raw(source="fake", source_key="fake:2", title="UFO", venue_name="Limelight", is_music_hint=False),
+        raw(source="fake", source_key="fake:3", title="Andre Example Orchestra", venue_name="The O2 Belfast", is_music_hint=None),
+    ]
+
+    def decide(item):
+        return {"is_music": "Orchestra" not in item["title"], "confidence": 0.95, "headliner": item["title"], "support": [], "genres": []}
+
+    run_once(site, tmp_path, monkeypatch, decide)
+    dropped = json.loads((site["data"] / "dropped.json").read_text(encoding="utf-8"))
+    by_title = {d["title"]: d for d in dropped["fake"]}
+    assert set(by_title) == {"UFO", "Andre Example Orchestra"}
+    assert by_title["UFO"]["stage"] == "not_music" and by_title["UFO"]["reason"] == "source marks it as non-music"
+    assert by_title["Andre Example Orchestra"]["reason"].startswith("Claude")
+
+    # The next good run replaces the adapter's list rather than adding to it.
+    fake_source.events = [raw(source="fake", source_key="fake:1", title="Real Band", is_music_hint=True)]
+    run_once(site, tmp_path, monkeypatch, decide)
+    assert json.loads((site["data"] / "dropped.json").read_text(encoding="utf-8")) == {"fake": []}

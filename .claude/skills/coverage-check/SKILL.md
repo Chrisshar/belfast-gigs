@@ -23,7 +23,12 @@ their terms forbid it. This check only shows where the site's own sources are th
 4. Read the report and review it rather than pasting it:
    - **Missing at venues we know:** for each venue, check whether its adapter ran cleanly
      (`data/source_health.json`). Many misses at one venue that has an adapter mean the adapter
-     needs fixing; misses at a venue with no adapter are a case for writing one.
+     needs fixing; misses at a venue with no adapter are a case for writing one. To trace one
+     gig, run `scraper/.venv/Scripts/python.exe -m belfast_gigs why "<act>" [--date YYYY-MM-DD]`:
+     it says whether the gig is on the site, was left out on purpose, was removed, or never arrived.
+   - **Left out on purpose by the scraper:** the scraper saw these and judged them not to be gigs
+     (comedy, choirs, orchestral, DJ and party nights are out by design). Only mention ones that
+     look like mistakes: a real band can be added to `allow_titles` in `data/overrides.yaml`.
    - **At venues the site doesn't know:** group by venue. Suggest an alias in
      `src/content/venues/` when it's a known venue under another name; otherwise say whether the
      venue looks worth an adapter (how many gigs, does it have its own listing page).

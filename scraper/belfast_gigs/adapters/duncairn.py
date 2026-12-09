@@ -23,6 +23,7 @@ _MONTHS = ("January", "February", "March", "April", "May", "June", "July", "Augu
 class Duncairn(Adapter):
     name = "duncairn"
     authority = 1
+    prefiltered = "reads the Duncairn's /live-music page only"
     always_music = True  # /live-music is the venue's own music listing
     licence = "Public pages on theduncairn.com; robots.txt only disallows the ?format= exports."
 

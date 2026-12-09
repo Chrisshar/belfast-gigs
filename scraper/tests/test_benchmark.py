@@ -56,3 +56,21 @@ def test_songkick_event_names_lose_their_at_venue_suffix():
         ' "location": {"name": "Ulster Hall"}}</script>'
     )
     assert benchmark.extract(page)[0].name == "Ash"
+
+
+def test_listings_the_scraper_left_out_on_purpose_are_not_missing(tmp_path):
+    inbox, gigs, data = tmp_path / "inbox", tmp_path / "gigs", tmp_path / "data"
+    for d in (inbox, gigs, data):
+        d.mkdir()
+    (inbox / "songkick.html").write_text(PAGE, encoding="utf-8")
+    (data / "dropped.json").write_text(json.dumps({"mandelaweb": [
+        {"key": "m:1", "title": "LINDISFARNE + friends", "venue": "Mandela Hall", "date": "2027-02-28",
+         "stage": "not_music", "reason": "Claude: not a gig (0.9)"},
+        {"key": "m:2", "title": "Bell X1", "venue": "Ulster Hall", "date": "2026-12-12", "stage": "not_music", "reason": "x"},
+    ]}), encoding="utf-8")
+    results = {r.listed.name: r for r in benchmark.check(inbox, "2026-10-26", gigs, data)}
+    lindisfarne = results["Lindisfarne & friends"]
+    assert lindisfarne.verdict == "dropped" and "not a gig" in lindisfarne.detail and "mandelaweb" in lindisfarne.detail
+    assert results["Bell X1"].verdict == "missing"  # dropped at another venue: a different gig
+    text = benchmark.report(list(results.values()))
+    assert "1 left out on purpose by the scraper" in text and "## Left out on purpose by the scraper" in text

@@ -16,6 +16,7 @@ from pathlib import Path
 from typing import Any
 
 from .dates import as_date_str, london_today, parse_time
+from .explain import STAGES, load_dropped, same_act
 from .paths import DATA_DIR, GIGS_DIR
 from .pipeline.match import MATCH, REVIEW, name_score, norm_act
 from .pipeline.write import load_gigs
@@ -38,7 +39,7 @@ class Listed:
 @dataclass
 class Result:
     listed: Listed
-    verdict: str  # covered | maybe | removed | missing | unknown_venue
+    verdict: str  # covered | maybe | removed | dropped | missing | unknown_venue
     detail: str = ""
 
 
@@ -96,6 +97,7 @@ def check(inbox: Path, today: str | None = None, gigs_dir: Path = GIGS_DIR, data
         tombstones = json.loads((data_dir / "tombstones.json").read_text(encoding="utf-8"))
     except FileNotFoundError:
         tombstones = []
+    dropped = load_dropped(data_dir)
     listed: dict[tuple[str, str, str], Listed] = {}
     for path in sorted(inbox.glob("*.htm*")):
         for item in extract(path.read_text(encoding="utf-8", errors="replace"), path.name):
@@ -117,8 +119,11 @@ def check(inbox: Path, today: str | None = None, gigs_dir: Path = GIGS_DIR, data
             continue
         fp_tail = f"|{item.date}|{norm_act(item.name)}"
         tomb = next((t for t in tombstones if str(t.get("fingerprint", "")).endswith(fp_tail)), None)
+        drop = next((d for d in dropped if d["date"] == item.date and same_act(item.name, d["title"]) and _same_place(venues, group, d["venue"])), None)
         if tomb:
             results.append(Result(item, "removed", str(tomb.get("reason"))))
+        elif drop:
+            results.append(Result(item, "dropped", f"{STAGES.get(drop['stage'], drop['stage'])}: {drop['reason']} ({drop['adapter']})"))
         elif not resolved:
             results.append(Result(item, "unknown_venue"))
         else:
@@ -126,14 +131,21 @@ def check(inbox: Path, today: str | None = None, gigs_dir: Path = GIGS_DIR, data
     return results
 
 
+def _same_place(venues: VenueIndex, group: str | None, venue_name: str) -> bool:
+    """A drop counts for a listing at the same venue group, or when either venue is unknown."""
+    resolved = venues.resolve(venue_name) if venue_name else None
+    return group is None or resolved is None or resolved[0].group_key == group
+
+
 def report(results: list[Result]) -> str:
-    counts = {v: sum(r.verdict == v for r in results) for v in ("covered", "maybe", "removed", "missing", "unknown_venue")}
+    counts = {v: sum(r.verdict == v for r in results) for v in ("covered", "maybe", "removed", "dropped", "missing", "unknown_venue")}
     total = len(results)
     lines = [
         "# Coverage check",
         "",
         f"{total} upcoming events in the saved pages: {counts['covered']} on the site, {counts['maybe']} possible matches, "
-        f"{counts['removed']} removed on purpose, {counts['missing']} missing at venues we know, "
+        f"{counts['removed']} removed on purpose, {counts['dropped']} left out on purpose by the scraper, "
+        f"{counts['missing']} missing at venues we know, "
         f"{counts['unknown_venue']} at venues we don't.",
     ]
 
@@ -156,4 +168,5 @@ def report(results: list[Result]) -> str:
     section("At venues the site doesn't know", "unknown_venue")
     section("Possible matches: check these are the same gig", "maybe", show_detail=True)
     section("Removed on purpose (not re-added)", "removed", show_detail=True)
+    section("Left out on purpose by the scraper (seen, judged not to be a gig)", "dropped", show_detail=True)
     return "\n".join(lines) + "\n"

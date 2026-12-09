@@ -72,6 +72,12 @@ Songkick and Eventbrite are never scraped, but they're a useful yardstick.
 scraper/.venv/Scripts/python.exe -m belfast_gigs benchmark benchmark/inbox
 ```
 
+Listings the scraper saw and left out on purpose (comedy, DJ nights and so on) are recorded in `data/dropped.json` on every run, so the report lists them separately rather than as missing. To trace a single gig:
+
+```powershell
+scraper/.venv/Scripts/python.exe -m belfast_gigs why "Act name" --date 2027-02-12
+```
+
 ## One-time setup (only you can do these)
 
 ### 1. GitHub repo

@@ -25,6 +25,7 @@ _TM_DATE = re.compile(r"-(\d{2})-(\d{2})-(\d{4})/event/")
 class O2Belfast(Adapter):
     name = "o2belfast"
     authority = 1
+    prefiltered = "asks the O2's listings for the music genre only"
     licence = "Public JSON and pages on theo2belfast.com; robots.txt allows /events."
 
     def fetch(self, http: Http) -> list[RawEvent]:
