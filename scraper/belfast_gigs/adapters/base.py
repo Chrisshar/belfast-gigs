@@ -16,6 +16,9 @@ class Adapter:
     authority: ClassVar[int] = 10
     # Every event from this source is music (e.g. a music-only promoter).
     always_music: ClassVar[bool] = False
+    # How the source is asked for music only, if it is ("the O2's music listings"). Its other
+    # listings never reach the scraper, so they leave no trace in data/dropped.json.
+    prefiltered: ClassVar[str] = ""
     # Licence/terms note, shown in the README and report.
     licence: ClassVar[str] = ""
 
