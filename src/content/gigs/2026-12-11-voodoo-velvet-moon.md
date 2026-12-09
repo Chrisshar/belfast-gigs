@@ -18,7 +18,7 @@ sources:
   key: "voodoo:velvet-moon"
   url: "https://www.voodoobelfast.com/events/velvet-moon"
 first_seen: "2026-11-26T16:52:24Z"
-updated_at: "2026-12-09T07:08:32Z"
+updated_at: "2026-12-09T18:09:04Z"
 classification:
   is_music: true
   confidence: 0.5

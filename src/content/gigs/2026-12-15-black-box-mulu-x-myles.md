@@ -18,7 +18,7 @@ sources:
   key: "blackbox:mulu-x-myles"
   url: "https://www.blackboxbelfast.com/event/mulu-x-myles/"
 first_seen: "2026-12-02T18:08:38Z"
-updated_at: "2026-12-09T07:08:32Z"
+updated_at: "2026-12-09T18:09:04Z"
 classification:
   is_music: true
   confidence: 0.6

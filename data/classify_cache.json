@@ -677,6 +677,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "0d5aaa226869522c": {
+  "confidence": 0.7,
+  "genres": [
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "The Adventures",
+  "is_music": true,
+  "last_seen": "2026-12-09",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "0d69fa3443ecea11": {
   "confidence": 0.9,
   "genres": [
@@ -3473,6 +3485,19 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "4d0ba0fe8951a174": {
+  "confidence": 0.9,
+  "genres": [
+   "Electronic"
+  ],
+  "headliner": "DUKE DUMONT",
+  "is_music": false,
+  "last_seen": "2026-12-09",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "Kerri Chandler"
+  ]
+ },
  "4d1740af4c81e5c1": {
   "confidence": 0.97,
   "genres": [],
@@ -5743,6 +5768,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "8b7de457ca21fe2f": {
+  "confidence": 0.6,
+  "genres": [
+   "Pop",
+   "Electronic"
+  ],
+  "headliner": "Y2K",
+  "is_music": true,
+  "last_seen": "2026-12-09",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "8c41da3fc8fb40de": {
   "confidence": 0.98,
   "genres": [
@@ -5850,6 +5887,18 @@
   "headliner": "OLE 60",
   "is_music": true,
   "last_seen": "2026-11-15",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "8f2c4300e6a5af82": {
+  "confidence": 0.9,
+  "genres": [
+   "Singer-Songwriter",
+   "Country/Americana"
+  ],
+  "headliner": "The White Buffalo",
+  "is_music": true,
+  "last_seen": "2026-12-09",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6850,6 +6899,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "a6ce54cf0b267f0d": {
+  "confidence": 0.8,
+  "genres": [
+   "Indie/Alternative",
+   "Rock"
+  ],
+  "headliner": "The Rare Occasions",
+  "is_music": true,
+  "last_seen": "2026-12-09",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "a74ee3a94f70acb7": {
   "confidence": 0.9,
   "genres": [
@@ -7211,6 +7272,20 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "af2491380f9117d2": {
+  "confidence": 0.95,
+  "genres": [
+   "Metal",
+   "Rock"
+  ],
+  "headliner": "Static - X",
+  "is_music": true,
+  "last_seen": "2026-12-09",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "Soil"
+  ]
+ },
  "af2590b3b4ac7366": {
   "confidence": 0.6,
   "genres": [
@@ -7367,6 +7442,21 @@
   "model": "claude-haiku-5-5",
   "support": [
    "Dara Dubh"
+  ]
+ },
+ "b469c970f0119f14": {
+  "confidence": 0.85,
+  "genres": [
+   "Electronic"
+  ],
+  "headliner": "CHRIS STASSY",
+  "is_music": false,
+  "last_seen": "2026-12-09",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "L.P. Rhythm",
+   "Reeshy",
+   "Jake Fitz plus more TBA"
   ]
  },
  "b46ad202c35de3c2": {
@@ -9114,6 +9204,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "deacbedea24ad7ab": {
+  "confidence": 0.85,
+  "genres": [
+   "Hip-Hop/Rap"
+  ],
+  "headliner": "The Game",
+  "is_music": true,
+  "last_seen": "2026-12-09",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "decb027ab3011e60": {
   "confidence": 0.96,
   "genres": [
@@ -10204,6 +10305,17 @@
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
   "last_seen": "2026-11-22",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "fec78533f0bf5afa": {
+  "confidence": 0.85,
+  "genres": [
+   "Folk/Trad"
+  ],
+  "headliner": "OTL: The Henry Girls – Evening Show",
+  "is_music": true,
+  "last_seen": "2026-12-09",
   "model": "claude-haiku-5-5",
   "support": []
  },

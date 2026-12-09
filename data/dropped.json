@@ -393,6 +393,54 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-02-15",
+   "key": "blackbox:nisf-not-quite-the-mensa-quiz-2",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "NISF: Not Quite The Mensa Quiz",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-02-16",
+   "key": "blackbox:nisf-famelab-2027-ni-final",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "NISF: FameLab 2027 – NI Final",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-02-18",
+   "key": "blackbox:nisf-carl-sagan-we-are-made-of-star-stuff-film-dj-night",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "NISF: Carl Sagan – We Are Made of Star Stuff (Film & DJ Night)",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-02-19",
+   "key": "blackbox:nisf-a-night-with-venus-syphilis-in-victorian-ireland",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "NISF: A Night with Venus – Syphilis in Victorian Ireland",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-02-19",
+   "key": "blackbox:nisf-whos-the-favourite-understanding-our-sibling-relationships",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "NISF: Who’s the Favourite? Understanding Our Sibling Relationships",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-02-21",
+   "key": "blackbox:nisf-the-forgotten-history-of-homosexuality-and-science-in-northern-ireland",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "NISF: The Forgotten History of Homosexuality and Science in Northern Ireland",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-02-25",
    "key": "blackbox:tom-lawrinson-speak-of-the-devil",
    "reason": "source marks it as non-music",
@@ -921,6 +969,14 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "RESIDENT EVIL: THE CLUB NIGHT",
+   "venue": "Limelight"
+  },
+  {
+   "date": "2027-02-05",
+   "key": "limelight:12059",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "SHINE -- EXPROZ B2B SO JUICE [ALL NIGHT LONG]",
    "venue": "Limelight"
   },
   {
@@ -1570,6 +1626,14 @@
    "stage": "not_music",
    "title": "BABBA",
    "venue": "Limelight"
+  },
+  {
+   "date": "2027-08-27",
+   "key": "limelight:12049",
+   "reason": "Claude: not a gig (0.9)",
+   "stage": "not_music",
+   "title": "DUKE DUMONT + Kerri Chandler — EMERGE FRI",
+   "venue": "Titanic Slipways"
   },
   {
    "date": "2027-09-01",
@@ -2559,6 +2623,14 @@
    "venue": "Ulster Hall"
   },
   {
+   "date": "2027-09-18",
+   "key": "ulsterhall:urzila-carlson-2",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Urzila Carlson",
+   "venue": "Ulster Hall"
+  },
+  {
    "date": "2027-09-23",
    "key": "ulsterhall:the-blindboy-podcast-4",
    "reason": "source marks it as non-music",
@@ -2588,6 +2660,14 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Micky Bartlett",
+   "venue": "Waterfront Hall"
+  },
+  {
+   "date": "2027-11-01",
+   "key": "ulsterhall:richard-hammond",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Richard Hammond",
    "venue": "Waterfront Hall"
   },
   {

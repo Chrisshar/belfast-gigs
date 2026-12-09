@@ -6,7 +6,7 @@ venue: "belfast-empire"
 date: "2027-01-09"
 start_time: "19:30"
 price_min: 20
-status: "on_sale"
+status: "sold_out"
 genres:
 - "Pop"
 - "Rock"
@@ -18,7 +18,7 @@ sources:
   key: "empire:the-adventures-3"
   url: "https://www.thebelfastempire.com/music-hall/the-adventures-3/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-12-09T07:08:32Z"
+updated_at: "2026-12-09T18:09:04Z"
 classification:
   is_music: true
   confidence: 0.9
