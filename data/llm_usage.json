@@ -12,9 +12,9 @@
   "output_tokens": 16695
  },
  "2026-12": {
-  "calls": 11,
-  "cost_usd": 0.003964,
-  "input_tokens": 22202,
-  "output_tokens": 3492
+  "calls": 12,
+  "cost_usd": 0.004243,
+  "input_tokens": 24039,
+  "output_tokens": 3682
  }
 }

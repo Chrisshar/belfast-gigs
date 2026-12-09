@@ -1394,40 +1394,6 @@
   "title": "Lambrini Girls",
   "venue": "mandela-hall"
  },
- "1647dc2e-b34a-4f92-b488-8c0d90f74ec8": {
-  "age_restriction": null,
-  "date": "2026-12-08",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Contemporary/New Music",
-   "Folk/Trad"
-  ],
-  "headliner": "Maccana",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 17.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "blackbox:maccana-the-unseen-growth-of-winter",
-    "name": "blackbox",
-    "url": "https://www.blackboxbelfast.com/event/maccana-the-unseen-growth-of-winter/"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Black Box",
-    "url": "https://www.blackboxbelfast.com/event/maccana-the-unseen-growth-of-winter/"
-   }
-  ],
-  "title": "Maccana – The Unseen Growth of Winter",
-  "venue": "black-box"
- },
  "16b0c36c-b36b-4088-9d7a-e6c9bf4bbfe1": {
   "age_restriction": null,
   "date": "2026-12-15",
@@ -1813,6 +1779,39 @@
   "title": "Steps: 30 Live",
   "venue": "the-o2-belfast"
  },
+ "1c5239f6-f629-4560-9d44-818e46021a94": {
+  "age_restriction": null,
+  "date": "2027-05-14",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "Warrington-Runcorn New Town Development Plan",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ohyeah:140527",
+    "name": "ohyeah",
+    "url": "https://www.ohyeahbelfast.com/events/140527"
+   }
+  ],
+  "start_time": "19:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Oh Yeah",
+    "url": "https://www.ohyeahbelfast.com/events/140527"
+   }
+  ],
+  "title": "Warrington-Runcorn New Town Development Plan",
+  "venue": "oh-yeah"
+ },
  "1d555c52-90d5-48d7-9288-1f4881948624": {
   "age_restriction": null,
   "date": "2027-10-18",
@@ -1974,38 +1973,6 @@
   ],
   "title": "Let It Snow: From Bing to Bublé with Ruth McGinley & Patrick Smyth 7PM Show",
   "venue": "the-harrison"
- },
- "229dd130-1a48-4882-bc63-810fa11b4712": {
-  "age_restriction": null,
-  "date": "2026-12-08",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Indie/Alternative"
-  ],
-  "headliner": "Simple Things",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "usc:event_iaEsVVvMi8ioMjUGqiqsD",
-    "name": "usc"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/simple-things-belfast-08-12-2026/event/380064EF77440986"
-   }
-  ],
-  "title": "Simple Things",
-  "venue": "ulster-sports-club"
  },
  "22a04532-4914-42de-b8f8-6bd48d68ed26": {
   "age_restriction": null,
@@ -2866,6 +2833,44 @@
   ],
   "title": "Man in the Mirror",
   "venue": "waterfront-hall"
+ },
+ "341cc094-a116-4c72-9172-d162f1b35e8b": {
+  "age_restriction": "18+",
+  "date": "2027-08-28",
+  "doors_time": "16:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Electronic",
+   "Hip-Hop/Rap"
+  ],
+  "headliner": "CHRIS STASSY",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "limelight:12027",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": [
+   "L.P. Rhythm",
+   "Reeshy",
+   "Jake Fitz PLUS MORE TBA"
+  ],
+  "tickets": [
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/artist/5359471?venueId=461390"
+   }
+  ],
+  "title": "CHRIS STASSY — EMERGE SATURDAY",
+  "venue": "titanic-slipways"
  },
  "360bc197-dd26-4a51-9a72-dbeaa90453c5": {
   "age_restriction": null,
@@ -3858,42 +3863,6 @@
   ],
   "title": "Bruce Dickinson",
   "venue": "ulster-hall"
- },
- "45e317fd-aeb9-4baf-89ba-7c968aabe97a": {
-  "age_restriction": "18+",
-  "date": "2026-12-08",
-  "doors_time": "18:30",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Metal",
-   "Rock"
-  ],
-  "headliner": "SEVENDUST",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 1",
-  "sources": [
-   {
-    "key": "limelight:10855",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": [
-   "Overgrown"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/artist/783708?venueId=459772"
-   }
-  ],
-  "title": "SEVENDUST",
-  "venue": "limelight"
  },
  "471e4130-7f9a-4e42-ab08-0a70cc6d647b": {
   "age_restriction": null,
@@ -6174,7 +6143,7 @@
     "url": "https://www.thebelfastempire.com/music-hall/the-jazz-room-2-2-2/"
    }
   ],
-  "start_time": null,
+  "start_time": "17:15",
   "status": "on_sale",
   "support": null,
   "tickets": null,
@@ -8470,6 +8439,39 @@
   ],
   "title": "South Arcade",
   "venue": "limelight"
+ },
+ "9cf4cf62-6e4f-43cc-94b3-b3b12b6b72ca": {
+  "age_restriction": null,
+  "date": "2027-02-25",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Punk/Hardcore"
+  ],
+  "headliner": "Punk Rock Factory",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 31.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "mandelaweb:zebrahead",
+    "name": "mandelaweb",
+    "url": "https://www.mandelahall.com/events/zebrahead"
+   }
+  ],
+  "start_time": "19:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Mandela Hall",
+    "url": "https://www.mandelahall.com/events/zebrahead"
+   }
+  ],
+  "title": "Punk Rock Factory",
+  "venue": "mandela-hall"
  },
  "9da628fa-6a7a-43b5-b0fb-1bfb7ad6bd94": {
   "age_restriction": "18+",
@@ -10935,6 +10937,40 @@
   ],
   "title": "The Mersey Beatles",
   "venue": "ulster-hall"
+ },
+ "c43d30f2-fb9f-4a05-aaca-437058ddf1ad": {
+  "age_restriction": "18+",
+  "date": "2027-02-12",
+  "doors_time": "18:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Tribute/Covers",
+   "Indie/Alternative"
+  ],
+  "headliner": "The BIG Indie Tribute Festival",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 1",
+  "sources": [
+   {
+    "key": "limelight:11558",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Shine",
+    "url": "https://shine.tickets/events/show/5572/the-big-indie-fest-limelight"
+   }
+  ],
+  "title": "The BIG Indie Tribute Festival",
+  "venue": "limelight"
  },
  "c4531369-fa83-4dee-a88b-4888501bc7bf": {
   "age_restriction": null,

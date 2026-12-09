@@ -18,7 +18,7 @@ sources:
   key: "mandelaweb:limehouse-lizzy"
   url: "https://www.mandelahall.com/events/limehouse-lizzy"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-12-08T18:20:14Z"
+updated_at: "2026-12-09T01:48:34Z"
 backfill: true
 classification:
   is_music: true

@@ -25,7 +25,7 @@ sources:
   key: "mandela:128625283"
   url: "https://www.glistrr.com/events/e/rodrigo-y-gabriela-32-366"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-12-08T18:20:14Z"
+updated_at: "2026-12-09T01:48:34Z"
 backfill: true
 classification:
   is_music: true

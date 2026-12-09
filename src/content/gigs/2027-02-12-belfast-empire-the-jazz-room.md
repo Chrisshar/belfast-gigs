@@ -4,6 +4,7 @@ title: "The Jazz Room"
 headliner: "The Jazz Room"
 venue: "belfast-empire"
 date: "2027-02-12"
+start_time: "17:15"
 price_min: 24
 status: "on_sale"
 genres:
@@ -13,7 +14,7 @@ sources:
   key: "empire:the-jazz-room-2-2-2"
   url: "https://www.thebelfastempire.com/music-hall/the-jazz-room-2-2-2/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-12-08T18:20:14Z"
+updated_at: "2026-12-09T01:48:34Z"
 classification:
   is_music: true
   confidence: 0.9
