@@ -14474,7 +14474,7 @@
    "Soul/R&B/Funk"
   ],
   "headliner": "Natalie Layne",
-  "needs_review": null,
+  "needs_review": true,
   "price_max": null,
   "price_min": null,
   "room": null,
