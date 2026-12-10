@@ -4,7 +4,7 @@ title: "Ash"
 headliner: "Ash"
 venue: "ulster-hall"
 date: "2026-12-10"
-status: "sold_out"
+status: "on_sale"
 genres:
 - "Rock"
 - "Indie/Alternative"
@@ -17,7 +17,7 @@ sources:
   key: "ulsterhall:ash-3"
   url: "https://www.ulsterhall.co.uk/what-s-on/ash-3/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-10-26T13:13:29Z"
+updated_at: "2026-12-10T18:08:33Z"
 backfill: true
 classification:
   is_music: true

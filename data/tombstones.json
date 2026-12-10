@@ -126,5 +126,16 @@
   "first_seen": "2026-10-25T17:32:54Z",
   "backfill": true,
   "reason": "vanished"
+ },
+ {
+  "id": "faeeb4b8-743a-4fc3-acc1-e8d32786bacb",
+  "keys": [
+   "duncairn:natalie-layne-shine"
+  ],
+  "fingerprint": "the-duncairn|2026-12-17|natalie layne",
+  "date": "2026-12-17",
+  "first_seen": "2026-11-04T14:29:37Z",
+  "backfill": false,
+  "reason": "vanished"
  }
 ]

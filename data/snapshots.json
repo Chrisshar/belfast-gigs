@@ -1081,7 +1081,7 @@
    }
   ],
   "start_time": "19:30",
-  "status": "on_sale",
+  "status": "sold_out",
   "support": null,
   "tickets": [
    {
@@ -3543,7 +3543,7 @@
    }
   ],
   "start_time": null,
-  "status": "sold_out",
+  "status": "on_sale",
   "support": null,
   "tickets": [
    {
@@ -5111,6 +5111,40 @@
   ],
   "title": "Take It To The Limit",
   "venue": "waterfront-hall"
+ },
+ "5a8b9c44-ec70-4d18-b338-dd28913e078e": {
+  "age_restriction": null,
+  "date": "2027-02-25",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Indie/Alternative",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Chloe Slater",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ohyeah:250227",
+    "name": "ohyeah",
+    "url": "https://www.ohyeahbelfast.com/events/250227"
+   }
+  ],
+  "start_time": "19:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Oh Yeah",
+    "url": "https://www.ohyeahbelfast.com/events/250227"
+   }
+  ],
+  "title": "Chloe Slater: Riot Youth Tour",
+  "venue": "oh-yeah"
  },
  "5ac8bbc4-eee5-4341-a2ee-89ac91f51458": {
   "age_restriction": null,
@@ -7959,6 +7993,39 @@
   "title": "Curtis Stigers in Concert",
   "venue": "ulster-hall"
  },
+ "8f1d7edd-21cf-4f02-b808-1fb7e50fca92": {
+  "age_restriction": null,
+  "date": "2027-02-21",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "Assumption Grammar School Annual Concert",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ulsterhall:assumption-annual-concert-6",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/assumption-annual-concert-6/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/assumption-annual-concert-6/"
+   }
+  ],
+  "title": "Assumption Grammar School Annual Concert",
+  "venue": "ulster-hall"
+ },
  "8f43aab7-9f4c-485a-95b1-592a3ebabb58": {
   "age_restriction": "18+",
   "date": "2027-03-24",
@@ -9502,6 +9569,41 @@
   ],
   "title": "Madra Salach",
   "venue": "telegraph-building"
+ },
+ "abe7e028-dc71-4d6e-be13-13cec423750f": {
+  "age_restriction": null,
+  "date": "2027-01-16",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Folk/Trad",
+   "Country/Americana",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Rhiannon Giddens",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Studio",
+  "sources": [
+   {
+    "key": "ulsterhall:rhiannon-giddens",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/rhiannon-giddens/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/rhiannon-giddens/"
+   }
+  ],
+  "title": "Rhiannon Giddens",
+  "venue": "waterfront-hall"
  },
  "ac4f304e-9288-4dc3-83ea-c15e86fd8a15": {
   "age_restriction": null,
@@ -14638,40 +14740,6 @@
   ],
   "title": "The ELO Show",
   "venue": "waterfront-hall"
- },
- "faeeb4b8-743a-4fc3-acc1-e8d32786bacb": {
-  "age_restriction": "18+",
-  "date": "2026-12-17",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Pop",
-   "Soul/R&B/Funk"
-  ],
-  "headliner": "Natalie Layne",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "duncairn:natalie-layne-shine",
-    "name": "duncairn",
-    "url": "https://www.theduncairn.com/events/natalie-layne-shine"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "The Duncairn",
-    "url": "https://www.theduncairn.com/events/natalie-layne-shine"
-   }
-  ],
-  "title": "Shine Presents: Natalie Layne",
-  "venue": "the-duncairn"
  },
  "fc53e5b5-edd4-4458-8f33-3b8310ec79c4": {
   "age_restriction": null,

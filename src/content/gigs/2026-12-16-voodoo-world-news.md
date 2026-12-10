@@ -18,7 +18,7 @@ sources:
   key: "voodoo:world-news"
   url: "https://www.voodoobelfast.com/events/world-news"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-12-10T07:08:37Z"
+updated_at: "2026-12-10T18:08:33Z"
 backfill: true
 classification:
   is_music: true
