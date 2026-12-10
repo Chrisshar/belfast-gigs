@@ -17,7 +17,7 @@ sources:
   key: "deershead:guinness-blues-cafe-jim-the-king-brown"
   url: "https://www.thedeersheadbelfast.com/whats-on/guinness-blues-cafe-jim-the-king-brown/"
 first_seen: "2026-11-20T15:26:02Z"
-updated_at: "2026-12-10T18:08:33Z"
+updated_at: "2026-12-10T22:37:29Z"
 classification:
   is_music: true
   confidence: 0.9
