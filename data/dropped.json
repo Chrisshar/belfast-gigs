@@ -1,22 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-09",
-   "key": "blackbox:midweek-magic-club-25",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Midweek Magic Club",
-   "venue": "Black Box"
-  },
-  {
-   "date": "2026-12-09",
-   "key": "blackbox:midweek-magic-club-22",
-   "reason": "Claude: not a gig (0.6)",
-   "stage": "not_music",
-   "title": "Midweek Magic Club",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-11",
    "key": "blackbox:the-incredibly-strange-creatures-who-stopped-living-and-became-mixed-up-zombies-130",
    "reason": "Claude: not a gig (0.7)",
@@ -675,14 +659,6 @@
  ],
  "harrison": [],
  "limelight": [
-  {
-   "date": "2026-12-09",
-   "key": "limelight:9810",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "UFO",
-   "venue": "Limelight"
-  },
   {
    "date": "2026-12-10",
    "key": "limelight:8880",

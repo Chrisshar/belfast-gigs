@@ -19,7 +19,7 @@ sources:
   key: "mandelaweb:tindersticks"
   url: "https://www.mandelahall.com/events/tindersticks"
 first_seen: "2026-10-28T18:08:35Z"
-updated_at: "2026-12-09T20:53:23Z"
+updated_at: "2026-12-10T07:08:37Z"
 classification:
   is_music: true
   confidence: 0.97

@@ -7408,34 +7408,6 @@
   "title": "Playback Presents: Stop Making Sense",
   "venue": "oh-yeah"
  },
- "855ee2af-83e1-4166-8b0b-87de7cc28cb1": {
-  "age_restriction": null,
-  "date": "2026-12-09",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "World"
-  ],
-  "headliner": "Tango Red Carpet",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "harrison:tango-red-carpet",
-    "name": "harrison",
-    "url": "https://www.chambersofdistinction.com/unified-calendar/tango-red-carpet"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": null,
-  "title": "Tango Red Carpet",
-  "venue": "the-harrison"
- },
  "86960fa1-e9f4-4d76-b117-2bd09c94150a": {
   "age_restriction": null,
   "date": "2026-12-27",
@@ -8331,39 +8303,6 @@
   "tickets": null,
   "title": "R.E.M. by Stipe",
   "venue": "belfast-empire"
- },
- "96a72ef6-67e6-4e8e-bb2c-19d7712db8a7": {
-  "age_restriction": null,
-  "date": "2026-12-09",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Pop"
-  ],
-  "headliner": "EA Music Dundonald Christmas Concert",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:ea-music-christmas-concert-3",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/ea-music-christmas-concert-3/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/ea-music-christmas-concert-3/"
-   }
-  ],
-  "title": "EA Music Dundonald Christmas Concert",
-  "venue": "ulster-hall"
  },
  "970cd5f9-1e59-432e-aa64-8b19dda08c20": {
   "age_restriction": "18+",
