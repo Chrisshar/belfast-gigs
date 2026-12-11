@@ -18,7 +18,7 @@ sources:
   key: "voodoo:gun-ghaol"
   url: "https://www.voodoobelfast.com/events/gun-ghaol"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-11T18:08:52Z"
+updated_at: "2026-12-11T23:26:18Z"
 backfill: true
 classification:
   is_music: true
