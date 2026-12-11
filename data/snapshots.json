@@ -135,6 +135,35 @@
   "title": "Múlú x Myles",
   "venue": "black-box"
  },
+ "020ec179-ced3-47aa-89a8-34f2f0caa591": {
+  "age_restriction": null,
+  "date": "2027-03-13",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Jazz/Blues",
+   "Contemporary/New Music"
+  ],
+  "headliner": "Robocobra Quartet",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 16.5,
+  "room": null,
+  "sources": [
+   {
+    "key": "movingon:robocobra-quartet",
+    "name": "movingon",
+    "url": "https://www.movingonmusic.com/whats-on/robocobra-quartet/"
+   }
+  ],
+  "start_time": "19:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": null,
+  "title": "Robocobra Quartet",
+  "venue": "the-mac"
+ },
  "02144a1e-b854-42e4-900a-8799bfeef79c": {
   "age_restriction": null,
   "date": "2027-05-22",
@@ -537,6 +566,10 @@
    {
     "source": "signup.shine.net",
     "url": "https://signup.shine.net/presale-lady-hawke"
+   },
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/ladyhawke-belfast-24-05-2027/event/380065739906117B"
    }
   ],
   "title": "Ladyhawke",
@@ -2393,7 +2426,7 @@
    }
   ],
   "start_time": null,
-  "status": "sold_out",
+  "status": "on_sale",
   "support": null,
   "tickets": [
    {
@@ -2496,6 +2529,40 @@
    }
   ],
   "title": "Waterfront Hall 30th Anniversary Variety Show",
+  "venue": "waterfront-hall"
+ },
+ "2c6d567a-79c0-4bac-ab3b-8f562dd33e16": {
+  "age_restriction": null,
+  "date": "2028-01-08",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Country/Americana",
+   "Folk/Trad"
+  ],
+  "headliner": "Nathan Carter",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Main Auditorium",
+  "sources": [
+   {
+    "key": "ulsterhall:nathan-carter-6",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/nathan-carter-6/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/nathan-carter-6/"
+   }
+  ],
+  "title": "Nathan Carter",
   "venue": "waterfront-hall"
  },
  "2d288b13-72cb-4af0-a946-04f7891ca36c": {
@@ -2737,6 +2804,39 @@
   "tickets": null,
   "title": "Henge",
   "venue": "belfast-empire"
+ },
+ "313b833f-b600-468a-960c-e84ce71b3a5c": {
+  "age_restriction": null,
+  "date": "2027-01-29",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Indie/Alternative"
+  ],
+  "headliner": "Volume Control Presents: Gig Indie Winter",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ohyeah:290127",
+    "name": "ohyeah",
+    "url": "https://www.ohyeahbelfast.com/events/290127"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Oh Yeah",
+    "url": "https://www.ohyeahbelfast.com/events/290127"
+   }
+  ],
+  "title": "Volume Control Presents: Gig Indie Winter",
+  "venue": "oh-yeah"
  },
  "3359e16c-fd2d-4a84-bb6b-9155f5634c17": {
   "age_restriction": "18+",
@@ -3058,6 +3158,40 @@
   ],
   "title": "S Club",
   "venue": "the-o2-belfast"
+ },
+ "3a6a7dce-1a87-4c22-bc6c-63b5ad793e1e": {
+  "age_restriction": "18+",
+  "date": "2027-02-05",
+  "doors_time": "19:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Tribute/Covers",
+   "Rock"
+  ],
+  "headliner": "The Doors Alive",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 1",
+  "sources": [
+   {
+    "key": "limelight:12068",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/artist/40478?venueId=459772"
+   }
+  ],
+  "title": "The Doors Alive",
+  "venue": "limelight"
  },
  "3af5a802-5d75-4ed3-95f4-3381c5c21f8f": {
   "age_restriction": null,
@@ -4848,6 +4982,40 @@
   "title": "Gustaffson",
   "venue": "oh-yeah"
  },
+ "59180338-9008-44dc-9bbe-572679255e07": {
+  "age_restriction": "18+",
+  "date": "2027-03-13",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Singer-Songwriter",
+   "Folk/Trad"
+  ],
+  "headliner": "Susan O'Neill",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "duncairn:susanoneill2027",
+    "name": "duncairn",
+    "url": "https://www.theduncairn.com/events/susanoneill2027"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketsolve",
+    "url": "https://theduncairn.ticketsolve.com/ticketbooth/shows/1173697055"
+   }
+  ],
+  "title": "Susan O'Neill",
+  "venue": "the-duncairn"
+ },
  "595e8d27-aa1e-4f41-bb91-1efc2e432d7f": {
   "age_restriction": null,
   "date": "2027-01-19",
@@ -5143,6 +5311,10 @@
    {
     "source": "signup.shine.net",
     "url": "https://signup.shine.net/presale-crowded-house"
+   },
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/artist/998388?venueId=460577"
    }
   ],
   "title": "Summer Series - Crowded House",
@@ -5595,6 +5767,39 @@
   ],
   "title": "Rushified Presents: The Music of Rush",
   "venue": "oh-yeah"
+ },
+ "677bf34b-d0f8-42ec-9bcb-7e04c25625f2": {
+  "age_restriction": "18+",
+  "date": "2027-04-02",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Folk/Trad"
+  ],
+  "headliner": "McGoldrick, McCusker & Doyle",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "duncairn:mcgoldrickmccuskerdoyle27",
+    "name": "duncairn",
+    "url": "https://www.theduncairn.com/events/mcgoldrickmccuskerdoyle27"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketsolve",
+    "url": "https://theduncairn.ticketsolve.com/ticketbooth/shows/1173697051"
+   }
+  ],
+  "title": "McGoldrick, McCusker & Doyle",
+  "venue": "the-duncairn"
  },
  "6812b82a-7ef0-4c07-9e43-df51c20ab51a": {
   "age_restriction": null,
@@ -6905,14 +7110,19 @@
   ],
   "headliner": "Mama's Broke",
   "needs_review": null,
-  "price_max": null,
-  "price_min": null,
+  "price_max": 15.0,
+  "price_min": 10.0,
   "room": null,
   "sources": [
    {
     "key": "duncairn:mamas-broke",
     "name": "duncairn",
     "url": "https://www.theduncairn.com/events/mamas-broke"
+   },
+   {
+    "key": "movingon:mamas-broke-tour",
+    "name": "movingon",
+    "url": "https://www.movingonmusic.com/whats-on/mamas-broke-tour/"
    }
   ],
   "start_time": "19:00",
@@ -6922,6 +7132,10 @@
    {
     "source": "The Duncairn",
     "url": "https://www.theduncairn.com/events/mamas-broke"
+   },
+   {
+    "source": "Citizen Ticket",
+    "url": "https://www.citizenticket.com/events/moving-on-music/mama-s-broke/"
    }
   ],
   "title": "Moving on Music Presents: Mama's Broke",
@@ -7263,7 +7477,7 @@
    }
   ],
   "start_time": null,
-  "status": "sold_out",
+  "status": "on_sale",
   "support": null,
   "tickets": [
    {
@@ -7307,6 +7521,39 @@
   ],
   "title": "Playback Presents: Stop Making Sense",
   "venue": "oh-yeah"
+ },
+ "852ceb76-07d3-40f9-83b9-b976d142e986": {
+  "age_restriction": null,
+  "date": "2027-05-09",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock"
+  ],
+  "headliner": "White Horse Guitar Club",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 20.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "empire:white-horse-guitar-club",
+    "name": "empire",
+    "url": "https://www.thebelfastempire.com/music-hall/white-horse-guitar-club/"
+   }
+  ],
+  "start_time": "13:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketsolve",
+    "url": "https://cqaf.ticketsolve.com/ticketbooth/shows/873693794"
+   }
+  ],
+  "title": "White Horse Guitar Club",
+  "venue": "belfast-empire"
  },
  "86960fa1-e9f4-4d76-b117-2bd09c94150a": {
   "age_restriction": null,
@@ -8069,6 +8316,39 @@
   ],
   "title": "Summer Series - Kacey Musgraves",
   "venue": "custom-house-square"
+ },
+ "9299928a-7298-4caa-9198-7044b62afb90": {
+  "age_restriction": null,
+  "date": "2027-10-25",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Pop"
+  ],
+  "headliner": "Paul Potts",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ulsterhall:paul-potts",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/paul-potts/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/paul-potts/"
+   }
+  ],
+  "title": "Paul Potts",
+  "venue": "ulster-hall"
  },
  "930c2d9a-7433-48e6-a8de-c2f50b4add90": {
   "age_restriction": "18+",
@@ -12136,6 +12416,43 @@
   "title": "TELETECH x SHINE - ANDREW CAIRNS [ALL NIGHT LONG]",
   "venue": "limelight"
  },
+ "d6380536-e0bb-4d8c-9946-0612281c0b64": {
+  "age_restriction": null,
+  "date": "2027-01-30",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Indie/Alternative",
+   "Rock"
+  ],
+  "headliner": "The Oozes",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ohyeah:300127-2",
+    "name": "ohyeah",
+    "url": "https://www.ohyeahbelfast.com/events/300127-2"
+   }
+  ],
+  "start_time": "20:00",
+  "status": "on_sale",
+  "support": [
+   "GABA Oolong",
+   "Éabha"
+  ],
+  "tickets": [
+   {
+    "source": "Oh Yeah",
+    "url": "https://www.ohyeahbelfast.com/events/300127-2"
+   }
+  ],
+  "title": "The Oozes + GABA Oolong + Éabha",
+  "venue": "oh-yeah"
+ },
  "d646aee9-cd88-434c-979f-bf62a6f78d4a": {
   "age_restriction": null,
   "date": "2027-01-06",
@@ -12672,6 +12989,10 @@
    {
     "source": "signup.shine.net",
     "url": "https://signup.shine.net/presale-super-furry-animals"
+   },
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/super-furry-animals-belfast-05-06-2027/event/380065788E060E65"
    }
   ],
   "title": "Super Furry Animals",
@@ -13803,6 +14124,10 @@
    {
     "source": "Ticketmaster",
     "url": "https://www.ticketmaster.ie/paul-heaton-tickets/artist/35771?camefrom=CFC_IE_CLI_THEO2BELFAST_PaulHeatonWeb&brand=ie_theo2belfast"
+   },
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/paul-heaton-04-06-2027/event/38006519C8F12668?camefrom=CFC_IE_CLI_THEO2BELFAST_PaulHeatonWeb&brand=ie_theo2belfast"
    }
   ],
   "title": "Paul Heaton",
@@ -14219,6 +14544,39 @@
   "title": "The Ultimate Nirvana Tribute",
   "venue": "limelight"
  },
+ "f7abee13-fd18-4fbb-98b3-b15f1589b6ee": {
+  "age_restriction": null,
+  "date": "2027-04-29",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Jazz/Blues"
+  ],
+  "headliner": "Theo Croker",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 22.5,
+  "room": null,
+  "sources": [
+   {
+    "key": "movingon:theo-croker",
+    "name": "movingon",
+    "url": "https://www.movingonmusic.com/whats-on/theo-croker/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketsolve",
+    "url": "https://cqaf.ticketsolve.com/ticketbooth/shows/873692284"
+   }
+  ],
+  "title": "Theo Croker",
+  "venue": "black-box"
+ },
  "f81fd92b-1b88-42a3-b5e0-335bc5096f36": {
   "age_restriction": null,
   "date": "2027-04-03",
@@ -14620,7 +14978,7 @@
    }
   ],
   "start_time": null,
-  "status": "on_sale",
+  "status": "sold_out",
   "support": null,
   "tickets": [
    {

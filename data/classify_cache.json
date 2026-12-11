@@ -96,6 +96,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "01a7eefddeb2e97f": {
+  "confidence": 0.6,
+  "genres": [
+   "Indie/Alternative"
+  ],
+  "headliner": "Volume Control Presents: Gig Indie Winter",
+  "is_music": true,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "01f2f12fc4b3e5bf": {
   "confidence": 0.6,
   "genres": [],
@@ -2129,6 +2140,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "2a17d5ef915fdd88": {
+  "confidence": 0.95,
+  "genres": [
+   "Country/Americana",
+   "Folk/Trad"
+  ],
+  "headliner": "Nathan Carter",
+  "is_music": true,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "2a38ecfca12f5a5d": {
   "confidence": 0.7,
   "genres": [
@@ -3220,6 +3243,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "45796f255d829113": {
+  "confidence": 0.6,
+  "genres": [
+   "Rock"
+  ],
+  "headliner": "White Horse Guitar Club",
+  "is_music": true,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "458165f024860a35": {
   "confidence": 0.85,
   "genres": [
@@ -3991,6 +4025,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "58c14654960c5bcd": {
+  "confidence": 0.85,
+  "genres": [
+   "Jazz/Blues"
+  ],
+  "headliner": "Theo Croker",
+  "is_music": true,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "59818755374ea652": {
   "confidence": 0.85,
   "genres": [
@@ -4533,6 +4578,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "69aea9f682c85aa1": {
+  "confidence": 0.85,
+  "genres": [
+   "Pop"
+  ],
+  "headliner": "Paul Potts",
+  "is_music": false,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "69e7d03f6eedf6f2": {
   "confidence": 0.9,
   "genres": [
@@ -4635,6 +4691,18 @@
    "Nervosa",
    "Tortured Demon"
   ]
+ },
+ "6c537597e661c721": {
+  "confidence": 0.8,
+  "genres": [
+   "Jazz/Blues",
+   "Contemporary/New Music"
+  ],
+  "headliner": "Robocobra Quartet",
+  "is_music": true,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": []
  },
  "6cbacd2b92193841": {
   "confidence": 0.8,
@@ -6461,6 +6529,17 @@
    "STELLAR CIRCUITS"
   ]
  },
+ "9d063e82e9c7c706": {
+  "confidence": 0.9,
+  "genres": [
+   "Folk/Trad"
+  ],
+  "headliner": "McGoldrick, McCusker & Doyle",
+  "is_music": true,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "9d9bf1a49697f861": {
   "confidence": 0.85,
   "genres": [
@@ -6868,6 +6947,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "a48fb031121adc69": {
+  "confidence": 0.6,
+  "genres": [
+   "Indie/Alternative",
+   "Rock"
+  ],
+  "headliner": "Mama’s Broke",
+  "is_music": true,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "a49baf5920886617": {
   "confidence": 0.7,
   "genres": [
@@ -7093,6 +7184,18 @@
    "Indie/Alternative"
   ],
   "headliner": "The Stunning",
+  "is_music": true,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "aa0eb84add6b15a8": {
+  "confidence": 0.9,
+  "genres": [
+   "Tribute/Covers",
+   "Rock"
+  ],
+  "headliner": "The Doors Alive",
   "is_music": true,
   "last_seen": "2026-12-11",
   "model": "claude-haiku-5-5",
@@ -9502,6 +9605,21 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "e50687729b5a7de1": {
+  "confidence": 0.85,
+  "genres": [
+   "Indie/Alternative",
+   "Rock"
+  ],
+  "headliner": "The Oozes",
+  "is_music": true,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "GABA Oolong",
+   "Éabha"
+  ]
+ },
  "e5537455bc9a560a": {
   "confidence": 0.85,
   "genres": [
@@ -9834,7 +9952,7 @@
   ],
   "headliner": "Stick In The Wheel",
   "is_music": true,
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-11",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10178,6 +10296,18 @@
    "World"
   ],
   "headliner": "Múlú x Myles",
+  "is_music": true,
+  "last_seen": "2026-12-11",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "fb536ab7230442f0": {
+  "confidence": 0.8,
+  "genres": [
+   "Singer-Songwriter",
+   "Folk/Trad"
+  ],
+  "headliner": "Susan O'Neill",
   "is_music": true,
   "last_seen": "2026-12-11",
   "model": "claude-haiku-5-5",

@@ -4,7 +4,7 @@ title: "MCD presents Florence Road"
 headliner: "Florence Road"
 venue: "ulster-hall"
 date: "2026-12-14"
-status: "sold_out"
+status: "on_sale"
 genres:
 - "Pop"
 - "Rock"
@@ -16,7 +16,7 @@ sources:
   key: "ulsterhall:florence-road"
   url: "https://www.ulsterhall.co.uk/what-s-on/florence-road/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-11-25T17:11:06Z"
+updated_at: "2026-12-11T18:08:52Z"
 backfill: true
 classification:
   is_music: true

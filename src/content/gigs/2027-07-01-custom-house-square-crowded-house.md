@@ -13,12 +13,14 @@ genres:
 tickets:
 - source: "signup.shine.net"
   url: "https://signup.shine.net/presale-crowded-house"
+- source: "Ticketmaster"
+  url: "https://www.ticketmaster.ie/artist/998388?venueId=460577"
 sources:
 - name: "limelight"
   key: "limelight:12028"
   url: "https://www.limelightbelfast.com/"
 first_seen: "2026-12-07T18:08:36Z"
-updated_at: "2026-12-07T18:08:36Z"
+updated_at: "2026-12-11T18:08:52Z"
 classification:
   is_music: true
   confidence: 0.95

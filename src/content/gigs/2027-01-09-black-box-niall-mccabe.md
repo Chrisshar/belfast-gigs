@@ -18,7 +18,7 @@ sources:
   key: "blackbox:otl-niall-mccabe"
   url: "https://www.blackboxbelfast.com/event/otl-niall-mccabe/"
 first_seen: "2026-12-05T07:08:32Z"
-updated_at: "2026-12-11T07:08:27Z"
+updated_at: "2026-12-11T18:08:52Z"
 classification:
   is_music: true
   confidence: 0.9

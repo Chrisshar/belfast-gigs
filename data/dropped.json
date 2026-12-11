@@ -1228,6 +1228,14 @@
    "venue": "Limelight"
   },
   {
+   "date": "2027-04-01",
+   "key": "limelight:12066",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Jacob Hawley",
+   "venue": "Limelight 2"
+  },
+  {
    "date": "2027-04-07",
    "key": "limelight:9810",
    "reason": "source marks it as non-music",
@@ -2648,154 +2656,10 @@
   },
   {
    "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
    "key": "ulsterhall:deirdre-okane-all-the-rage-2",
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-23",
-   "key": "ulsterhall:cinderella-schools-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella - Schools Performances",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-23",
-   "key": "ulsterhall:cinderella-schools-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella - Schools Performances",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-23",
-   "key": "ulsterhall:cinderella-schools-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella - Schools Performances",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-23",
-   "key": "ulsterhall:cinderella-schools-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella - Schools Performances",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-23",
-   "key": "ulsterhall:cinderella-schools-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella - Schools Performances",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-23",
-   "key": "ulsterhall:cinderella-schools-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella - Schools Performances",
    "venue": "Waterfront Hall"
   },
   {
@@ -2816,102 +2680,6 @@
   },
   {
    "date": "2027-11-28",
-   "key": "ulsterhall:monty-don",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Monty Don: Growing Up",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:monty-don",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Monty Don: Growing Up",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:monty-don",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Monty Don: Growing Up",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:monty-don",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Monty Don: Growing Up",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:monty-don",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Monty Don: Growing Up",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:monty-don",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Monty Don: Growing Up",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:w-nkereconomics",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "W*nkernomics",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:w-nkereconomics",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "W*nkernomics",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:w-nkereconomics",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "W*nkernomics",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:w-nkereconomics",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "W*nkernomics",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:w-nkereconomics",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "W*nkernomics",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2027-11-28",
-   "key": "ulsterhall:w-nkereconomics",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "W*nkernomics",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2027-11-28",
    "key": "ulsterhall:w-nkereconomics",
    "reason": "source marks it as non-music",
    "stage": "not_music",
@@ -2924,102 +2692,6 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
    "venue": "Waterfront Hall"
   },
   {
@@ -3039,116 +2711,12 @@
    "venue": "Waterfront Hall"
   },
   {
-   "date": "2027-12-23",
-   "key": "ulsterhall:stuart-mitchell",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Stuart Mitchell's",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-23",
-   "key": "ulsterhall:stuart-mitchell",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Stuart Mitchell's",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-23",
-   "key": "ulsterhall:stuart-mitchell",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Stuart Mitchell's",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-23",
-   "key": "ulsterhall:stuart-mitchell",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Stuart Mitchell's",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-23",
-   "key": "ulsterhall:stuart-mitchell",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Stuart Mitchell's",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-23",
-   "key": "ulsterhall:stuart-mitchell",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Stuart Mitchell's",
-   "venue": "Waterfront Hall"
-  },
-  {
    "date": "2028-02-13",
    "key": "ulsterhall:sophie-mccartney-3",
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Sophie McCartney",
    "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-09-09",
-   "key": "ulsterhall:tom-allen-totally",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Tom Allen",
-   "venue": "Waterfront Hall"
   },
   {
    "date": "2028-09-09",

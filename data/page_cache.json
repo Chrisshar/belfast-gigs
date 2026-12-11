@@ -24,6 +24,7 @@
    "5574",
    "7721",
    "5581",
+   "7831",
    "7397",
    "7769",
    "7262",
@@ -317,6 +318,10 @@
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-16"
+  },
+  "https://www.mandelahall.com/events/harvest": {
+   "event": null,
+   "lastmod": "2026-12-11"
   },
   "https://www.mandelahall.com/events/heaven-can-wait-meat-loaf-tribute-belfast": {
    "event": {
