@@ -473,34 +473,6 @@
   "title": "Jacek Stachursky",
   "venue": "mandela-hall"
  },
- "072fe128-2b48-4e07-bd00-2cc0c1986ecf": {
-  "age_restriction": null,
-  "date": "2026-12-10",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Electronic"
-  ],
-  "headliner": "Nxbodies",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": 7.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "voodoo:nxbodies",
-    "name": "voodoo",
-    "url": "https://www.voodoobelfast.com/events/nxbodies"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": null,
-  "title": "Nxbodies",
-  "venue": "voodoo"
- },
  "090d5c6c-f3a6-4a04-b99a-373e8dd91f2b": {
   "age_restriction": null,
   "date": "2026-12-20",
@@ -3519,41 +3491,6 @@
   "title": "Jazzlife Jam",
   "venue": "the-harrison"
  },
- "40870599-2972-4dda-a002-e0f6476b666e": {
-  "age_restriction": null,
-  "date": "2026-12-10",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Indie/Alternative",
-   "Punk/Hardcore"
-  ],
-  "headliner": "Ash",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:ash-3",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/ash-3/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/ash-3/"
-   }
-  ],
-  "title": "Ash",
-  "venue": "ulster-hall"
- },
  "409923e0-c40b-4931-a9bc-cbf9f5c54282": {
   "age_restriction": "18+",
   "date": "2027-04-09",
@@ -3693,43 +3630,6 @@
    }
   ],
   "title": "Aslan",
-  "venue": "limelight"
- },
- "4292d383-4457-4fd4-b172-ba8adf4dad50": {
-  "age_restriction": "18+",
-  "date": "2026-12-10",
-  "doors_time": "18:30",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Rock"
-  ],
-  "headliner": "SKERRYVORE",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 1",
-  "sources": [
-   {
-    "key": "limelight:11178",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": [
-   "The Guzzlers",
-   "Wolfhound"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/artist/1624050?venueId=459772"
-   }
-  ],
-  "title": "SKERRYVORE",
   "venue": "limelight"
  },
  "42e60c1d-d1b5-436c-bad2-95aada2d771a": {
@@ -5457,40 +5357,6 @@
   ],
   "title": "Language Of Flowers",
   "venue": "oh-yeah"
- },
- "5fcdf618-a3f5-477e-88f0-27309fc4aa7b": {
-  "age_restriction": null,
-  "date": "2026-12-10",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Country/Americana",
-   "Folk/Trad"
-  ],
-  "headliner": "Nathan Carter",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Main Auditorium",
-  "sources": [
-   {
-    "key": "ulsterhall:nathan-carter-5",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/nathan-carter-5/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/nathan-carter-5/"
-   }
-  ],
-  "title": "Nathan Carter",
-  "venue": "waterfront-hall"
  },
  "60234327-9a0e-4197-a647-aaff35d31229": {
   "age_restriction": "18+",
@@ -8237,42 +8103,6 @@
    }
   ],
   "title": "Thunder From Down Under",
-  "venue": "limelight"
- },
- "9491b792-4514-4602-88f7-b3f698fcefbc": {
-  "age_restriction": "18+",
-  "date": "2026-12-10",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Indie/Alternative"
-  ],
-  "headliner": "The Frank & The Walters",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 2",
-  "sources": [
-   {
-    "key": "limelight:10513",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": [
-   "Tom Hingley (ex-inspiral carpets singer)"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/the-frank-and-walters-belfast-10-12-2026/event/3800645AD1F72ACF"
-   }
-  ],
-  "title": "The Frank & The Walters",
   "venue": "limelight"
  },
  "95e96d24-dba8-46b1-a89a-496e46ff3808": {
@@ -12169,44 +11999,6 @@
   ],
   "title": "OTL: The Henry Girls – Evening Show",
   "venue": "black-box"
- },
- "d260fb96-bd95-4894-8ee0-a0fe5ca25c20": {
-  "age_restriction": "18+",
-  "date": "2026-12-10",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Punk/Hardcore",
-   "Rock"
-  ],
-  "headliner": "The Pogues",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "limelight:10830",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": [
-   "The Wran",
-   "Maicín"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/artist/1002526?venueId=461708"
-   }
-  ],
-  "title": "The Pogues",
-  "venue": "telegraph-building"
  },
  "d270ca94-a5fe-472f-afad-432d0750d7f4": {
   "age_restriction": null,

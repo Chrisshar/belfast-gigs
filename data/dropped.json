@@ -660,14 +660,6 @@
  "harrison": [],
  "limelight": [
   {
-   "date": "2026-12-10",
-   "key": "limelight:8880",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "BABBA",
-   "venue": "Limelight"
-  },
-  {
    "date": "2026-12-11",
    "key": "limelight:10964",
    "reason": "party night: title says 'EMO FEST'",
@@ -1965,14 +1957,6 @@
  ],
  "ohyeah": [
   {
-   "date": "2026-12-10",
-   "key": "ohyeah:101226",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Christmas Night Market",
-   "venue": "Oh Yeah Music Centre"
-  },
-  {
    "date": "2026-12-12",
    "key": "ohyeah:5g5b4m5bb7jnjlfndjt9gy9mh2pry7",
    "reason": "source marks it as non-music",
@@ -3215,16 +3199,7 @@
    "venue": "Waterfront Hall"
   }
  ],
- "usc": [
-  {
-   "date": "2026-12-10",
-   "key": "usc:event_XUHSUD7ntA9Mg41kNLn8B",
-   "reason": "Claude: not a gig (0.5)",
-   "stage": "not_music",
-   "title": "Keg",
-   "venue": "Ulster Sports Club"
-  }
- ],
+ "usc": [],
  "voodoo": [
   {
    "date": "2026-12-12",

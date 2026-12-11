@@ -15,7 +15,7 @@ sources:
   key: "voodoo:guns-reloaded"
   url: "https://www.voodoobelfast.com/events/guns-reloaded"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-12-10T22:37:29Z"
+updated_at: "2026-12-11T07:08:27Z"
 backfill: true
 classification:
   is_music: true
