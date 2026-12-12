@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "3201",
    "7567",
    "7244",
    "7805",
@@ -672,41 +671,6 @@
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-16"
-  },
-  "https://www.mandelahall.com/events/madra-salach": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-11",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 19.5,
-    "room": null,
-    "source": "mandelaweb",
-    "source_key": "mandelaweb:madra-salach",
-    "source_url": "https://www.mandelahall.com/events/madra-salach",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Mandela Hall",
-      "https://www.mandelahall.com/events/madra-salach"
-     ]
-    ],
-    "title": "Madra Salach",
-    "venue_name": "Mandela Hall"
-   },
-   "lastmod": "2026-11-11"
   },
   "https://www.mandelahall.com/events/michael-shannon-jason-narducy-friends": {
    "event": {
@@ -2184,10 +2148,6 @@
   "https://www.voodoobelfast.com/events/room-666": {
    "event": null,
    "lastmod": "2026-05-28"
-  },
-  "https://www.voodoobelfast.com/events/run-to-the-beast": {
-   "event": null,
-   "lastmod": "2025-12-11"
   },
   "https://www.voodoobelfast.com/events/sanctium-noctis": {
    "event": null,

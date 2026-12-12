@@ -1,81 +1,83 @@
 {
  "blackbox": {
-  "consecutive_failures": 0,
-  "last_count": 108,
-  "last_run": "2026-12-11T23:26:18Z",
+  "consecutive_failures": 1,
+  "last_count": 0,
+  "last_error": "returned no events",
+  "last_run": "2026-12-12T07:08:41Z",
   "runs_ok": 159
  },
  "citizenticket": {
   "consecutive_failures": 0,
   "last_count": 2,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 165
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 166
  },
  "crescent": {
   "consecutive_failures": 0,
   "last_count": 3,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 163
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 164
  },
  "deershead": {
   "consecutive_failures": 0,
   "last_count": 12,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 164
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 165
  },
  "duncairn": {
   "consecutive_failures": 0,
   "last_count": 9,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 164
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 165
  },
  "empire": {
   "consecutive_failures": 0,
-  "last_count": 59,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 163
+  "last_count": 58,
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 164
  },
  "harrison": {
   "consecutive_failures": 0,
   "last_count": 12,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 163
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 164
  },
  "limelight": {
   "consecutive_failures": 0,
-  "last_count": 270,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 168
+  "last_count": 267,
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 169
  },
  "mandela": {
   "consecutive_failures": 0,
   "last_count": 12,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 164
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 165
  },
  "mandelaweb": {
   "consecutive_failures": 0,
-  "last_count": 37,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 163
+  "last_count": 36,
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 164
  },
  "movingon": {
-  "consecutive_failures": 0,
-  "last_count": 4,
-  "last_run": "2026-12-11T23:26:18Z",
+  "consecutive_failures": 1,
+  "last_count": 0,
+  "last_error": "CertificateVerifyError: Failed to perform, curl: (60) SSL: certificate subject name 'app.opsshield.com' does not match target hostname 'www.movingonmusic.com'. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+  "last_run": "2026-12-12T07:08:41Z",
   "runs_ok": 162
  },
  "o2belfast": {
   "consecutive_failures": 0,
   "last_count": 17,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 167
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 168
  },
  "ohyeah": {
   "consecutive_failures": 0,
-  "last_count": 44,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 164
+  "last_count": 43,
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 165
  },
  "ticketmaster": {
   "consecutive_failures": 0,
@@ -84,19 +86,19 @@
  "ulsterhall": {
   "consecutive_failures": 0,
   "last_count": 240,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 163
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 164
  },
  "usc": {
   "consecutive_failures": 0,
   "last_count": 12,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 163
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 164
  },
  "voodoo": {
   "consecutive_failures": 0,
   "last_count": 21,
-  "last_run": "2026-12-11T23:26:18Z",
-  "runs_ok": 164
+  "last_run": "2026-12-12T07:08:41Z",
+  "runs_ok": 165
  }
 }

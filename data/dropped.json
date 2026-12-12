@@ -1,14 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-11",
-   "key": "blackbox:the-incredibly-strange-creatures-who-stopped-living-and-became-mixed-up-zombies-130",
-   "reason": "Claude: not a gig (0.7)",
-   "stage": "not_music",
-   "title": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed Up Zombies",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-12",
    "key": "blackbox:afternoon-delight-saturday-comedy-25",
    "reason": "source marks it as non-music",
@@ -642,22 +634,6 @@
  ],
  "harrison": [],
  "limelight": [
-  {
-   "date": "2026-12-11",
-   "key": "limelight:10964",
-   "reason": "party night: title says 'EMO FEST'",
-   "stage": "not_music",
-   "title": "EMO FEST",
-   "venue": "Limelight 1"
-  },
-  {
-   "date": "2026-12-11",
-   "key": "limelight:11839",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "OMAR+",
-   "venue": "Limelight 1"
-  },
   {
    "date": "2026-12-12",
    "key": "limelight:11748",
@@ -2260,14 +2236,6 @@
    "stage": "not_music",
    "title": "Bach St Matthew Passion",
    "venue": "Ulster Hall"
-  },
-  {
-   "date": "2027-03-10",
-   "key": "ulsterhall:the-sofia-city-ballet",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "The Sofia City Ballet",
-   "venue": "Waterfront Hall"
   },
   {
    "date": "2027-03-10",

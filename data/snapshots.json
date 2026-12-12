@@ -2403,40 +2403,6 @@
   "title": "Summer Series - Jamie Fielding [EXTRA DATE]",
   "venue": "custom-house-square"
  },
- "2822891c-3677-4ed0-9409-ce79ac8606de": {
-  "age_restriction": null,
-  "date": "2026-12-11",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter",
-   "Pop"
-  ],
-  "headliner": "Jamie Duffy",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:jamie-duffy-2",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/jamie-duffy-2/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/jamie-duffy-2/"
-   }
-  ],
-  "title": "Jamie Duffy",
-  "venue": "ulster-hall"
- },
  "28e4fda2-0bd6-4cce-a9e9-22da65f1c892": {
   "age_restriction": null,
   "date": "2027-02-19",
@@ -4570,74 +4536,6 @@
   ],
   "title": "Tenx9 – Thran",
   "venue": "black-box"
- },
- "52e3f27b-9729-4df4-9ae6-8b5413c7f7e6": {
-  "age_restriction": null,
-  "date": "2026-12-11",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Pop"
-  ],
-  "headliner": "Playback Presents: 'Station To Station' Turns 50",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ohyeah:playback-presents-station-to-station-turns-50",
-    "name": "ohyeah",
-    "url": "https://www.ohyeahbelfast.com/events/playback-presents-station-to-station-turns-50"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Oh Yeah",
-    "url": "https://www.ohyeahbelfast.com/events/playback-presents-station-to-station-turns-50"
-   }
-  ],
-  "title": "Playback Presents: 'Station To Station' Turns 50",
-  "venue": "oh-yeah"
- },
- "5356a3e3-c20c-43df-a652-25a1313314ea": {
-  "age_restriction": null,
-  "date": "2026-12-11",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Pop"
-  ],
-  "headliner": "Bjorn Identity - Abba Christmas",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 20.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "empire:bjorn-identity-abba-tribute",
-    "name": "empire",
-    "url": "https://www.thebelfastempire.com/music-hall/bjorn-identity-abba-tribute/"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/the-bjorn-identity-abba-christmas-show-belfast-11-12-2026/event/380064C3A90F2262"
-   }
-  ],
-  "title": "Bjorn Identity - Abba Christmas",
-  "venue": "belfast-empire"
  },
  "53b30a5b-140d-487d-90d9-44a13efd9a24": {
   "age_restriction": null,
@@ -7110,8 +7008,8 @@
   ],
   "headliner": "Mama's Broke",
   "needs_review": null,
-  "price_max": 15.0,
-  "price_min": 10.0,
+  "price_max": null,
+  "price_min": null,
   "room": null,
   "sources": [
    {
@@ -8732,7 +8630,7 @@
   "genres": [
    "Rock"
   ],
-  "headliner": "Rock for Alzheimer’s 2027",
+  "headliner": "Rock for Alzheimer's 2027",
   "needs_review": null,
   "price_max": null,
   "price_min": 20.0,
@@ -8753,7 +8651,7 @@
     "url": "https://www.ticketmaster.ie/rock-for-alzheimers-2027-belfast-13-02-2027/event/38006464CC181D7F"
    }
   ],
-  "title": "Rock for Alzheimer’s 2027",
+  "title": "Rock for Alzheimer's 2027",
   "venue": "belfast-empire"
  },
  "9e4a2cb7-f909-4a40-8731-85f2bfa3ce7c": {
@@ -11706,40 +11604,6 @@
   "title": "Deacon Blue: Raintown 40th Anniversary",
   "venue": "the-o2-belfast"
  },
- "c832f974-1325-494f-8fda-7055a4ab8f37": {
-  "age_restriction": null,
-  "date": "2026-12-11",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Folk/Trad"
-  ],
-  "headliner": "Madra Salach",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 19.5,
-  "room": null,
-  "sources": [
-   {
-    "key": "mandelaweb:madra-salach",
-    "name": "mandelaweb",
-    "url": "https://www.mandelahall.com/events/madra-salach"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Mandela Hall",
-    "url": "https://www.mandelahall.com/events/madra-salach"
-   }
-  ],
-  "title": "Madra Salach",
-  "venue": "mandela-hall"
- },
  "c85c1a60-1ec7-423f-ae30-3b4e8b900de6": {
   "age_restriction": null,
   "date": "2027-01-22",
@@ -11974,42 +11838,6 @@
   ],
   "title": "Ariel Posen",
   "venue": "deers-head"
- },
- "cd52e56a-76cb-42d2-b825-222a10f43412": {
-  "age_restriction": "18 +",
-  "date": "2026-12-11",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Punk/Hardcore"
-  ],
-  "headliner": "The Molotovs",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 2",
-  "sources": [
-   {
-    "key": "limelight:10735",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": [
-   "The Marra"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/the-molotovs-belfast-11-12-2026/event/3800643EDB9A2BE5"
-   }
-  ],
-  "title": "The Molotovs",
-  "venue": "limelight"
  },
  "cd9193b1-2338-4171-976f-8532e6d73988": {
   "age_restriction": "18+",

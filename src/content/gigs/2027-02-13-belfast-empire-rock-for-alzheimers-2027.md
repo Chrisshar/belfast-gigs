@@ -1,7 +1,7 @@
 ---
 id: "9e259da5-2c23-478a-83fd-2bfe4173bf77"
-title: "Rock for Alzheimer’s 2027"
-headliner: "Rock for Alzheimer’s 2027"
+title: "Rock for Alzheimer's 2027"
+headliner: "Rock for Alzheimer's 2027"
 venue: "belfast-empire"
 date: "2027-02-13"
 start_time: "20:00"
@@ -17,7 +17,7 @@ sources:
   key: "empire:rock-for-alzheimers"
   url: "https://www.thebelfastempire.com/music-hall/rock-for-alzheimers/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-12-11T23:26:18Z"
+updated_at: "2026-12-12T07:08:41Z"
 classification:
   is_music: true
   confidence: 0.9
