@@ -2014,14 +2014,6 @@
  ],
  "ulsterhall": [
   {
-   "date": "2026-12-12",
-   "key": "ulsterhall:messiah-3",
-   "reason": "Claude: not a gig (0.95)",
-   "stage": "not_music",
-   "title": "Ulster Orchestra: Messiah",
-   "venue": "Waterfront Hall"
-  },
-  {
    "date": "2026-12-13",
    "key": "ulsterhall:the-snowman-3",
    "reason": "Claude: not a gig (0.95)",
@@ -2276,6 +2268,14 @@
    "stage": "not_music",
    "title": "Bach St Matthew Passion",
    "venue": "Ulster Hall"
+  },
+  {
+   "date": "2027-03-10",
+   "key": "ulsterhall:the-sofia-city-ballet",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "The Sofia City Ballet",
+   "venue": "Waterfront Hall"
   },
   {
    "date": "2027-03-11",
@@ -2635,54 +2635,6 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Jimeoin",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:cinderella-cms",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Cinderella",
    "venue": "Waterfront Hall"
   },
   {

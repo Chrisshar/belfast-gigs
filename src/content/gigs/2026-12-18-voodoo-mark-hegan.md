@@ -17,7 +17,7 @@ sources:
   key: "voodoo:mark-hegan"
   url: "https://www.voodoobelfast.com/events/mark-hegan"
 first_seen: "2026-11-26T16:52:24Z"
-updated_at: "2026-12-12T18:08:24Z"
+updated_at: "2026-12-12T22:07:23Z"
 classification:
   is_music: true
   confidence: 0.4
