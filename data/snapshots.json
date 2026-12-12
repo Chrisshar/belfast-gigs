@@ -1706,6 +1706,39 @@
   "title": "The First Slip",
   "venue": "black-box"
  },
+ "1aaf4325-ee31-4db5-8e0b-288dbd61096d": {
+  "age_restriction": null,
+  "date": "2027-02-13",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock"
+  ],
+  "headliner": "High Fade",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 17.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "blackbox:high-fade",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/high-fade/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/high-fade/"
+   }
+  ],
+  "title": "High Fade",
+  "venue": "black-box"
+ },
  "1b477ea7-122c-4b65-842e-402b16f1874f": {
   "age_restriction": "18+",
   "date": "2027-04-16",
@@ -3053,6 +3086,39 @@
   ],
   "title": "Rock Icons Show",
   "venue": "mandela-hall"
+ },
+ "3903edf8-8742-4fb4-9a0b-5c6bbdff9ffd": {
+  "age_restriction": null,
+  "date": "2027-01-06",
+  "doors_time": null,
+  "end_date": null,
+  "free": true,
+  "genres": [
+   "Indie/Alternative"
+  ],
+  "headliner": "The First Slip",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Green Room",
+  "sources": [
+   {
+    "key": "blackbox:the-first-slip-61",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/the-first-slip-61/"
+   }
+  ],
+  "start_time": "17:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/the-first-slip-61/"
+   }
+  ],
+  "title": "The First Slip",
+  "venue": "black-box"
  },
  "39762019-d6e8-4e31-96bf-1a18416f9921": {
   "age_restriction": null,
@@ -4537,6 +4603,40 @@
   "title": "Tenx9 – Thran",
   "venue": "black-box"
  },
+ "5277d19c-e3f3-4eb0-98de-8e6b89d9fc41": {
+  "age_restriction": null,
+  "date": "2027-01-23",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Tribute/Covers",
+   "Contemporary/New Music"
+  ],
+  "headliner": "The Arco String Quartet perform Classic Pink Floyd",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 12.5,
+  "room": null,
+  "sources": [
+   {
+    "key": "blackbox:otl-the-arco-string-quartet-perform-classic-pink-floyd-2",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/otl-the-arco-string-quartet-perform-classic-pink-floyd-2/"
+   }
+  ],
+  "start_time": "13:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/otl-the-arco-string-quartet-perform-classic-pink-floyd-2/"
+   }
+  ],
+  "title": "OTL: The Arco String Quartet perform Classic Pink Floyd",
+  "venue": "black-box"
+ },
  "53b30a5b-140d-487d-90d9-44a13efd9a24": {
   "age_restriction": null,
   "date": "2027-03-14",
@@ -5977,6 +6077,39 @@
   "title": "Hannah Grace",
   "venue": "the-duncairn"
  },
+ "6b822bfd-68df-465a-aea9-523cc1e14c31": {
+  "age_restriction": null,
+  "date": "2027-01-27",
+  "doors_time": null,
+  "end_date": null,
+  "free": true,
+  "genres": [
+   "Indie/Alternative"
+  ],
+  "headliner": "The First Slip",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Green Room",
+  "sources": [
+   {
+    "key": "blackbox:the-first-slip-62",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/the-first-slip-62/"
+   }
+  ],
+  "start_time": "17:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/the-first-slip-62/"
+   }
+  ],
+  "title": "The First Slip",
+  "venue": "black-box"
+ },
  "6ba22fbc-641d-4aa9-b602-635178e86bde": {
   "age_restriction": "18+",
   "date": "2026-12-12",
@@ -7008,8 +7141,8 @@
   ],
   "headliner": "Mama's Broke",
   "needs_review": null,
-  "price_max": null,
-  "price_min": null,
+  "price_max": 15.0,
+  "price_min": 10.0,
   "room": null,
   "sources": [
    {
@@ -7177,6 +7310,40 @@
   ],
   "title": "Cardinal Black",
   "venue": "limelight"
+ },
+ "822493f9-c33b-47b8-8b72-4ec776f2d40c": {
+  "age_restriction": null,
+  "date": "2027-01-20",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Country/Americana",
+   "Folk/Trad"
+  ],
+  "headliner": "Special Consensus",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 12.5,
+  "room": null,
+  "sources": [
+   {
+    "key": "blackbox:out-to-lunch-festival-special-consensus-a-bluegrass-lunch-evening-show",
+    "name": "blackbox",
+    "url": "https://www.blackboxbelfast.com/event/out-to-lunch-festival-special-consensus-a-bluegrass-lunch-evening-show/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Black Box",
+    "url": "https://www.blackboxbelfast.com/event/out-to-lunch-festival-special-consensus-a-bluegrass-lunch-evening-show/"
+   }
+  ],
+  "title": "Out to Lunch Festival: Special Consensus – A Bluegrass Lunch – Evening Show",
+  "venue": "black-box"
  },
  "82a38fcf-048a-4481-8f40-d4a6e315e470": {
   "age_restriction": null,

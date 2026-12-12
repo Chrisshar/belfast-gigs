@@ -137,6 +137,14 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-01-08",
+   "key": "blackbox:the-incredibly-strange-creatures-who-stopped-living-and-became-mixed-up-zombies-132",
+   "reason": "Claude: not a gig (0.7)",
+   "stage": "not_music",
+   "title": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed Up Zombies",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-01-09",
    "key": "blackbox:otl-troubled-waters-how-lough-neagh-is-being-destroyed-by-corporate-greed-and-political-neglect",
    "reason": "source marks it as non-music",
@@ -205,7 +213,23 @@
    "key": "blackbox:otl-anthony-toner-distance-love-songs-and-readings",
    "reason": "source marks it as non-music",
    "stage": "not_music",
-   "title": "OTL: Anthony Toner: Distance & Love (Songs and Readings)",
+   "title": "OTL: Anthony Toner: Distance & Love (Songs and Readings) – Afternoon Show",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-01-15",
+   "key": "blackbox:otl-anthony-toner-distance-love-songs-and-readings-evening-show",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "OTL: Anthony Toner: Distance & Love (Songs and Readings) – Evening Show",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-01-15",
+   "key": "blackbox:the-incredibly-strange-creatures-who-stopped-living-and-became-mixed-up-zombies-133",
+   "reason": "Claude: not a gig (0.7)",
+   "stage": "not_music",
+   "title": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed Up Zombies",
    "venue": "Black Box"
   },
   {
@@ -227,7 +251,7 @@
   {
    "date": "2027-01-19",
    "key": "blackbox:otl-tales-from-dubliners",
-   "reason": "Claude: not a gig (0.6)",
+   "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "OTL: Tales from Dubliners",
    "venue": "Black Box"
@@ -246,6 +270,22 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Out to Lunch Festival: Daragh Fleming – Poetry Performance",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-01-21",
+   "key": "blackbox:out-to-lunch-festival-daragh-fleming-poetry-performance-2",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Out to Lunch Festival: Daragh Fleming – Poetry Performance",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-01-22",
+   "key": "blackbox:the-incredibly-strange-creatures-who-stopped-living-and-became-mixed-up-zombies-134",
+   "reason": "Claude: not a gig (0.7)",
+   "stage": "not_music",
+   "title": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed Up Zombies",
    "venue": "Black Box"
   },
   {
@@ -2236,14 +2276,6 @@
    "stage": "not_music",
    "title": "Bach St Matthew Passion",
    "venue": "Ulster Hall"
-  },
-  {
-   "date": "2027-03-10",
-   "key": "ulsterhall:the-sofia-city-ballet",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "The Sofia City Ballet",
-   "venue": "Waterfront Hall"
   },
   {
    "date": "2027-03-11",
