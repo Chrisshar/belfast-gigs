@@ -1,14 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-12",
-   "key": "blackbox:afternoon-delight-saturday-comedy-25",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Afternoon Delight Saturday Comedy",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-13",
    "key": "blackbox:belfast-street-art-walking-tour-170",
    "reason": "source marks it as non-music",
@@ -608,14 +600,6 @@
  "duncairn": [],
  "empire": [
   {
-   "date": "2026-12-12",
-   "key": "empire:pleasuredome-80s-90s-christmas-crackers-part2-2",
-   "reason": "blocked by overrides.yaml",
-   "stage": "blocked",
-   "title": "PLEASUREDOME 80’s / 90’s CHRISTMAS CRACKERS",
-   "venue": "The Belfast Empire Music Hall"
-  },
-  {
    "date": "2026-12-15",
    "key": "empire:the-empire-laughs-back-comedy-club-12",
    "reason": "Claude: not a gig (0.97)",
@@ -674,38 +658,6 @@
  ],
  "harrison": [],
  "limelight": [
-  {
-   "date": "2026-12-12",
-   "key": "limelight:11748",
-   "reason": "Claude: not a gig (0.9)",
-   "stage": "not_music",
-   "title": "Bingo Loco Pres. Juke Box Jam",
-   "venue": "The Telegraph Building"
-  },
-  {
-   "date": "2026-12-12",
-   "key": "limelight:11895",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "OLIVIA RODRIGO APPRECIATION PARTY!",
-   "venue": "Limelight"
-  },
-  {
-   "date": "2026-12-12",
-   "key": "limelight:11786",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "SHINE x PRTY -- CADZOW [MAKINA SET]",
-   "venue": "Limelight 1"
-  },
-  {
-   "date": "2026-12-12",
-   "key": "limelight:11626",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "The 30+ Club",
-   "venue": "Limelight"
-  },
   {
    "date": "2026-12-16",
    "key": "limelight:9810",
@@ -1964,14 +1916,6 @@
  ],
  "ohyeah": [
   {
-   "date": "2026-12-12",
-   "key": "ohyeah:5g5b4m5bb7jnjlfndjt9gy9mh2pry7",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Belfast Punk Music Walking Tour",
-   "venue": "Go Petrol"
-  },
-  {
    "date": "2026-12-19",
    "key": "ohyeah:dfm4tbpb284jp76wlg88c44dzcp7rh",
    "reason": "source marks it as non-music",
@@ -3152,14 +3096,6 @@
  ],
  "usc": [],
  "voodoo": [
-  {
-   "date": "2026-12-12",
-   "key": "voodoo:sanctum-noctis",
-   "reason": "Claude: not a gig (0.6)",
-   "stage": "not_music",
-   "title": "Sanctum Noctis",
-   "venue": "Voodoo"
-  },
   {
    "date": "2026-12-17",
    "key": "voodoo:the-voodoo-sessions-027",

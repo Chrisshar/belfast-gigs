@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "7567",
    "7244",
    "7805",
    "7578",
@@ -69,41 +68,6 @@
      ]
     ],
     "title": "Andrew Strong",
-    "venue_name": "Mandela Hall"
-   },
-   "lastmod": "2026-11-11"
-  },
-  "https://www.mandelahall.com/events/bell-x1": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-12",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 35.0,
-    "room": null,
-    "source": "mandelaweb",
-    "source_key": "mandelaweb:bell-x1",
-    "source_url": "https://www.mandelahall.com/events/bell-x1",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Mandela Hall",
-      "https://www.mandelahall.com/events/bell-x1"
-     ]
-    ],
-    "title": "Bell X1",
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-11"
@@ -2154,38 +2118,7 @@
    "lastmod": "2026-10-29"
   },
   "https://www.voodoobelfast.com/events/sanctum-noctis": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-12",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 10.0,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:sanctum-noctis",
-    "source_url": "https://www.voodoobelfast.com/events/sanctum-noctis",
-    "start_time": "22:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Skiddle",
-      "https://www.skiddle.com/whats-on/events/all/?keyword=sanctum+noctis&hidecancelled=1"
-     ]
-    ],
-    "title": "Sanctum Noctis",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-11-26"
   },
   "https://www.voodoobelfast.com/events/saved-by-the-bell": {
@@ -2530,38 +2463,7 @@
    "lastmod": "2026-01-21"
   },
   "https://www.voodoobelfast.com/events/waylander": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-12",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 10.0,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:waylander",
-    "source_url": "https://www.voodoobelfast.com/events/waylander",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Skiddle",
-      "https://www.skiddle.com/whats-on/Belfast/Voodoo-Belfast/Waylander-Mac-Tre---Son-Of-The-Land-album-launch-show/43117803/"
-     ]
-    ],
-    "title": "Waylander",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-11-26"
   },
   "https://www.voodoobelfast.com/events/wealthy-women": {
