@@ -1958,14 +1958,6 @@
  ],
  "ulsterhall": [
   {
-   "date": "2026-12-13",
-   "key": "ulsterhall:the-snowman-3",
-   "reason": "Claude: not a gig (0.95)",
-   "stage": "not_music",
-   "title": "Ulster Orchestra: The Snowman",
-   "venue": "Waterfront Hall"
-  },
-  {
    "date": "2026-12-20",
    "key": "ulsterhall:carl-frampton",
    "reason": "source marks it as non-music",
@@ -2587,54 +2579,6 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Cinderella",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-20",
-   "key": "ulsterhall:deirdre-okane-all-the-rage-2",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Deirdre O'Kane",
    "venue": "Waterfront Hall"
   },
   {
