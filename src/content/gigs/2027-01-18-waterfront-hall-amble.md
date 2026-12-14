@@ -5,7 +5,7 @@ headliner: "Amble"
 venue: "waterfront-hall"
 room: "Main Auditorium"
 date: "2027-01-18"
-status: "on_sale"
+status: "sold_out"
 genres:
 - "Indie/Alternative"
 - "Folk/Trad"
@@ -17,7 +17,7 @@ sources:
   key: "ulsterhall:amble-love-and-all-its-wares"
   url: "https://www.ulsterhall.co.uk/what-s-on/amble-love-and-all-its-wares/"
 first_seen: "2026-12-07T18:08:36Z"
-updated_at: "2026-12-07T18:08:36Z"
+updated_at: "2026-12-14T18:08:35Z"
 classification:
   is_music: true
   confidence: 0.9

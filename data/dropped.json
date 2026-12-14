@@ -489,6 +489,14 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-05-01",
+   "key": "blackbox:cqaf-sofie-hagen-i-think-some-of-this-is-my-fault",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "CQAF: Sofie Hagen : I Think Some of This is My Fault",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-05-09",
    "key": "blackbox:cqaf-olga-koch-fat-tom-cruise",
    "reason": "source marks it as non-music",
@@ -916,11 +924,27 @@
   },
   {
    "date": "2027-02-12",
+   "key": "limelight:12075",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "One Direction Vs 5SOS",
+   "venue": "Limelight 2"
+  },
+  {
+   "date": "2027-02-12",
    "key": "limelight:11692",
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Peter Antoniou",
    "venue": "Limelight 2"
+  },
+  {
+   "date": "2027-02-13",
+   "key": "limelight:12074",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Bingo Loco Pres. Juke Box Jam",
+   "venue": "Limelight"
   },
   {
    "date": "2027-02-13",

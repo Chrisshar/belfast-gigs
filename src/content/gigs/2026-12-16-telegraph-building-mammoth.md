@@ -3,7 +3,7 @@ id: "60234327-9a0e-4197-a647-aaff35d31229"
 title: "Mammoth"
 headliner: "Mammoth"
 support:
-- "Florence Black"
+- "XIII Doors"
 venue: "telegraph-building"
 date: "2026-12-16"
 doors_time: "19:00"
@@ -20,7 +20,7 @@ sources:
   key: "limelight:10353"
   url: "https://www.limelightbelfast.com/"
 first_seen: "2026-10-25T17:32:54Z"
-updated_at: "2026-10-25T22:50:12Z"
+updated_at: "2026-12-14T18:08:35Z"
 backfill: true
 classification:
   is_music: true

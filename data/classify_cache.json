@@ -527,6 +527,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "0988b1f1ecb1093e": {
+  "confidence": 0.9,
+  "genres": [
+   "Soul/R&B/Funk",
+   "Pop"
+  ],
+  "headliner": "Sister Sledge",
+  "is_music": true,
+  "last_seen": "2026-12-14",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "09abd2ed5c58ea8b": {
   "confidence": 0.9,
   "genres": [
@@ -544,6 +556,18 @@
    "Singer-Songwriter"
   ],
   "headliner": "Chris Kent",
+  "is_music": true,
+  "last_seen": "2026-12-14",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "0a3808ffa5cd21f1": {
+  "confidence": 0.9,
+  "genres": [
+   "Country/Americana",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Kimmie Rhodes with Gabriel Rhodes",
   "is_music": true,
   "last_seen": "2026-12-14",
   "model": "claude-haiku-5-5",
@@ -1259,6 +1283,18 @@
    "Metal"
   ],
   "headliner": "Motorwrecked",
+  "is_music": true,
+  "last_seen": "2026-12-14",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "175435a23681f322": {
+  "confidence": 0.95,
+  "genres": [
+   "Country/Americana",
+   "Pop"
+  ],
+  "headliner": "Kameron Marlowe",
   "is_music": true,
   "last_seen": "2026-12-14",
   "model": "claude-haiku-5-5",
@@ -3166,6 +3202,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "40f9da7342f82e77": {
+  "confidence": 0.95,
+  "genres": [
+   "Tribute/Covers",
+   "Rock"
+  ],
+  "headliner": "Whole Lotta Zepp",
+  "is_music": true,
+  "last_seen": "2026-12-14",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "418c2521e65835f2": {
   "confidence": 0.5,
   "genres": [
@@ -3656,6 +3704,18 @@
   "headliner": "The Empire Laughs Back Comedy Club",
   "is_music": false,
   "last_seen": "2026-11-10",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "4dc628a767e4fbf2": {
+  "confidence": 0.75,
+  "genres": [
+   "Folk/Trad",
+   "World"
+  ],
+  "headliner": "Liam ó Maonlai, Tura Arutura & Friends",
+  "is_music": true,
+  "last_seen": "2026-12-14",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4847,6 +4907,22 @@
   "last_seen": "2026-12-14",
   "model": "claude-haiku-5-5",
   "support": []
+ },
+ "715e9cc2d4430f7e": {
+  "confidence": 0.85,
+  "genres": [
+   "Singer-Songwriter",
+   "Pop"
+  ],
+  "headliner": "Morgan Seatree",
+  "is_music": true,
+  "last_seen": "2026-12-14",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "TWOFACED",
+   "Kayleigh Glynn",
+   "Caz"
+  ]
  },
  "71678acd6773d572": {
   "confidence": 0.97,
@@ -9230,6 +9306,17 @@
   "support": [
    "Ana Sky"
   ]
+ },
+ "d9c48a6a5c3346c4": {
+  "confidence": 0.85,
+  "genres": [
+   "Jazz/Blues"
+  ],
+  "headliner": "Theo Croker",
+  "is_music": true,
+  "last_seen": "2026-12-14",
+  "model": "claude-haiku-5-5",
+  "support": []
  },
  "d9d75d696c98ae13": {
   "confidence": 0.8,

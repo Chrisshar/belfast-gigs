@@ -5,7 +5,7 @@ headliner: "Courtnay Reddy As Avril Lavigne"
 venue: "belfast-empire"
 date: "2027-01-08"
 start_time: "19:30"
-price_min: 17.5
+price_min: 19.5
 status: "on_sale"
 genres:
 - "Tribute/Covers"
@@ -18,7 +18,7 @@ sources:
   key: "empire:courtnay-reddy-as-avril-lavigne"
   url: "https://www.thebelfastempire.com/music-hall/courtnay-reddy-as-avril-lavigne/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-10-26T21:39:04Z"
+updated_at: "2026-12-14T18:08:35Z"
 classification:
   is_music: true
   confidence: 0.9

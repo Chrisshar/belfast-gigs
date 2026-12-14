@@ -284,7 +284,7 @@
   },
   "https://www.mandelahall.com/events/harvest": {
    "event": null,
-   "lastmod": "2026-12-11"
+   "lastmod": "2026-12-14"
   },
   "https://www.mandelahall.com/events/heaven-can-wait-meat-loaf-tribute-belfast": {
    "event": {
@@ -494,7 +494,7 @@
     "title": "Kila & Brass",
     "venue_name": "Mandela Hall"
    },
-   "lastmod": "2026-11-30"
+   "lastmod": "2026-12-14"
   },
   "https://www.mandelahall.com/events/lambrini-girls": {
    "event": {
@@ -529,7 +529,7 @@
     "title": "Lambrini Girls",
     "venue_name": "Mandela Hall"
    },
-   "lastmod": "2026-11-17"
+   "lastmod": "2026-12-14"
   },
   "https://www.mandelahall.com/events/limehouse-lizzy": {
    "event": {
@@ -601,6 +601,41 @@
    },
    "lastmod": "2026-11-16"
   },
+  "https://www.mandelahall.com/events/luka-weaving-liam-%C3%B3-maonlai-tura-arutura-friends": {
+   "event": {
+    "address": null,
+    "age_restriction": null,
+    "attraction_key": null,
+    "backfill": false,
+    "categories": [],
+    "date": "2027-04-09",
+    "doors_time": null,
+    "end_date": null,
+    "free": false,
+    "headliner": null,
+    "is_music_hint": null,
+    "lat": null,
+    "lng": null,
+    "price_max": 22.0,
+    "price_min": 18.0,
+    "room": null,
+    "source": "mandelaweb",
+    "source_key": "mandelaweb:luka-weaving-liam-%C3%B3-maonlai-tura-arutura-friends",
+    "source_url": "https://www.mandelahall.com/events/luka-weaving-liam-%C3%B3-maonlai-tura-arutura-friends",
+    "start_time": "19:00",
+    "status": "on_sale",
+    "support": [],
+    "tickets": [
+     [
+      "Mandela Hall",
+      "https://www.mandelahall.com/events/luka-weaving-liam-%C3%B3-maonlai-tura-arutura-friends"
+     ]
+    ],
+    "title": "Luka (Weaving): Liam ó Maonlai, Tura Arutura & Friends",
+    "venue_name": "Mandela Hall"
+   },
+   "lastmod": "2026-12-14"
+  },
   "https://www.mandelahall.com/events/michael-shannon-jason-narducy-friends": {
    "event": {
     "address": null,
@@ -634,7 +669,7 @@
     "title": "Michael Shannon & Jason Narducy & Friends",
     "venue_name": "Mandela Hall"
    },
-   "lastmod": "2026-11-23"
+   "lastmod": "2026-12-14"
   },
   "https://www.mandelahall.com/events/mo-gilligan": {
    "event": {
@@ -774,7 +809,7 @@
     "title": "Recomposed by Max Richter: Vivaldi, The Four Seasons",
     "venue_name": "Mandela Hall"
    },
-   "lastmod": "2026-12-08"
+   "lastmod": "2026-12-14"
   },
   "https://www.mandelahall.com/events/rock-icons-show": {
    "event": {
@@ -915,6 +950,41 @@
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-11"
+  },
+  "https://www.mandelahall.com/events/sister-sledge": {
+   "event": {
+    "address": null,
+    "age_restriction": null,
+    "attraction_key": null,
+    "backfill": false,
+    "categories": [],
+    "date": "2027-05-01",
+    "doors_time": null,
+    "end_date": null,
+    "free": false,
+    "headliner": null,
+    "is_music_hint": null,
+    "lat": null,
+    "lng": null,
+    "price_max": null,
+    "price_min": 38.0,
+    "room": null,
+    "source": "mandelaweb",
+    "source_key": "mandelaweb:sister-sledge",
+    "source_url": "https://www.mandelahall.com/events/sister-sledge",
+    "start_time": "19:00",
+    "status": "on_sale",
+    "support": [],
+    "tickets": [
+     [
+      "Mandela Hall",
+      "https://www.mandelahall.com/events/sister-sledge"
+     ]
+    ],
+    "title": "Sister Sledge",
+    "venue_name": "Mandela Hall"
+   },
+   "lastmod": "2026-12-14"
   },
   "https://www.mandelahall.com/events/stuart-mitchell-%26-friends": {
    "event": {
@@ -1058,7 +1128,7 @@
   },
   "https://www.mandelahall.com/events/the-dazzling-diamonds": {
    "event": null,
-   "lastmod": "2026-12-02"
+   "lastmod": "2026-12-14"
   },
   "https://www.mandelahall.com/events/the-john-martyn-project": {
    "event": {
@@ -1198,7 +1268,7 @@
     "title": "Wednesday",
     "venue_name": "Mandela Hall"
    },
-   "lastmod": "2026-11-18"
+   "lastmod": "2026-12-14"
   },
   "https://www.mandelahall.com/events/zebrahead": {
    "event": {
@@ -1233,7 +1303,7 @@
     "title": "Punk Rock Factory",
     "venue_name": "Mandela Hall"
    },
-   "lastmod": "2026-11-20"
+   "lastmod": "2026-12-14"
   }
  },
  "voodoo": {
