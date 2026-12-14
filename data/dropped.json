@@ -1,22 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-13",
-   "key": "blackbox:belfast-street-art-walking-tour-170",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Belfast Street Art Walking Tour",
-   "venue": "Black Box"
-  },
-  {
-   "date": "2026-12-13",
-   "key": "blackbox:theatre-industry-christmas-party",
-   "reason": "Claude: not a gig (0.85)",
-   "stage": "not_music",
-   "title": "Theatre Industry Christmas Party!",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-14",
    "key": "blackbox:seanchai-theatre-company-a-celtic-christmas-gathering",
    "reason": "source marks it as non-music",

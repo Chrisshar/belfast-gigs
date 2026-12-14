@@ -13,12 +13,14 @@ genres:
 tickets:
 - source: "signup.shine.net"
   url: "https://signup.shine.net/presale-the-game"
+- source: "Ticketmaster"
+  url: "https://www.ticketmaster.ie/artist/945450?venueId=459772"
 sources:
 - name: "limelight"
   key: "limelight:12051"
   url: "https://www.limelightbelfast.com/"
 first_seen: "2026-12-09T18:09:04Z"
-updated_at: "2026-12-09T18:09:04Z"
+updated_at: "2026-12-14T07:08:48Z"
 classification:
   is_music: true
   confidence: 0.9

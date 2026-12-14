@@ -298,75 +298,6 @@
   "title": "The Devout: Depeche Mode Tribute",
   "venue": "oh-yeah"
  },
- "02ea207b-8d31-491f-90f5-0d5cb38cb2e1": {
-  "age_restriction": "18+",
-  "date": "2026-12-13",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Indie/Alternative"
-  ],
-  "headliner": "Razorlight",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "limelight:11121",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "sold_out",
-  "support": [
-   "The Molotovs"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/razorlight-america-20th-anniversary-tour-belfast-13-12-2026/event/380064CAD3C62E48"
-   }
-  ],
-  "title": "Razorlight",
-  "venue": "telegraph-building"
- },
- "03242114-131d-4505-889b-e04a45cebfa4": {
-  "age_restriction": null,
-  "date": "2026-12-13",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Jazz/Blues"
-  ],
-  "headliner": "Dock Street Jazz Jam",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 8.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "citizenticket:dock-street-jazz-club/dock-street-jazz-jam-1",
-    "name": "citizenticket",
-    "url": "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-jam-1/"
-   }
-  ],
-  "start_time": "20:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Citizen Ticket",
-    "url": "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-jam-1/"
-   }
-  ],
-  "title": "Dock Street Jazz Jam",
-  "venue": "american-bar"
- },
  "055e6ef5-0bfc-4301-b5a1-2f54a5f72c44": {
   "age_restriction": null,
   "date": "2027-04-02",
@@ -3522,6 +3453,10 @@
    {
     "source": "signup.shine.net",
     "url": "https://signup.shine.net/presale-the-game"
+   },
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/artist/945450?venueId=459772"
    }
   ],
   "title": "The Game",
@@ -5973,40 +5908,6 @@
   "title": "Morgan Jay",
   "venue": "waterfront-hall"
  },
- "6a85e229-40d0-43e3-aca3-bf5db3ac903c": {
-  "age_restriction": null,
-  "date": "2026-12-13",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Indie/Alternative"
-  ],
-  "headliner": "Just Mustard",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 27.75,
-  "room": null,
-  "sources": [
-   {
-    "key": "mandelaweb:just-mustard",
-    "name": "mandelaweb",
-    "url": "https://www.mandelahall.com/events/just-mustard"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Mandela Hall",
-    "url": "https://www.mandelahall.com/events/just-mustard"
-   }
-  ],
-  "title": "Just Mustard",
-  "venue": "mandela-hall"
- },
  "6aeea6d8-29ba-430e-ad6b-ab28e9de79b9": {
   "age_restriction": "18+",
   "date": "2027-03-09",
@@ -6542,40 +6443,6 @@
   ],
   "title": "Darren Kiely",
   "venue": "telegraph-building"
- },
- "746c8bf9-ed57-48d3-afef-deae644af7f7": {
-  "age_restriction": null,
-  "date": "2026-12-13",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Folk/Trad"
-  ],
-  "headliner": "Alabama 3 Acoustic",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ohyeah:alabama-3",
-    "name": "ohyeah",
-    "url": "https://www.ohyeahbelfast.com/events/alabama-3"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Oh Yeah",
-    "url": "https://www.ohyeahbelfast.com/events/alabama-3"
-   }
-  ],
-  "title": "Alabama 3 Acoustic",
-  "venue": "oh-yeah"
  },
  "757bea5d-1f0f-40da-b4b2-e6390793aee3": {
   "age_restriction": "18+",
@@ -7722,41 +7589,6 @@
   ],
   "title": "SOFY",
   "venue": "ulster-sports-club"
- },
- "88b20904-9abc-4599-83ea-93fc47ffca88": {
-  "age_restriction": null,
-  "date": "2026-12-13",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Jazz/Blues",
-   "Pop"
-  ],
-  "headliner": "The Rat Pack",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:the-rat-pack-2",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/the-rat-pack-2/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/the-rat-pack-2/"
-   }
-  ],
-  "title": "The Rat Pack",
-  "venue": "ulster-hall"
  },
  "8900f6d3-9683-46a8-bbdf-9754cb4b4a0a": {
   "age_restriction": null,
@@ -10424,40 +10256,6 @@
   "title": "Erasured",
   "venue": "limelight"
  },
- "b8a6f74f-57e1-4018-a78d-7bdb3278c725": {
-  "age_restriction": null,
-  "date": "2026-12-13",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Pop",
-   "Singer-Songwriter"
-  ],
-  "headliner": "Ruth McGinley",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "harrison:ruth-mcginley-a-charlie-brown-christmas-reimagined-2",
-    "name": "harrison",
-    "url": "https://www.chambersofdistinction.com/unified-calendar/ruth-mcginley-a-charlie-brown-christmas-reimagined-2"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/a-charlie-brown-christmas-reimagined-tickets-2004395737608"
-   }
-  ],
-  "title": "Ruth McGinley - A Charlie Brown Christmas: Reimagined",
-  "venue": "the-harrison"
- },
  "b90c1e0f-77d3-40b8-a543-cb191a4988c3": {
   "age_restriction": null,
   "date": "2027-01-30",
@@ -12405,40 +12203,6 @@
   "title": "THE R&B ORCHESTRA",
   "venue": "limelight"
  },
- "d6b84a2c-1072-4b45-a303-d4b4ab912a3e": {
-  "age_restriction": "18+",
-  "date": "2026-12-13",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Indie/Alternative"
-  ],
-  "headliner": "The Fillers",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 2",
-  "sources": [
-   {
-    "key": "limelight:10808",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": "18:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/the-fillers-belfast-13-12-2026/event/3800647ED6C81FB8"
-   }
-  ],
-  "title": "The Fillers",
-  "venue": "limelight"
- },
  "d6cd18e7-5aea-44b5-92b8-7efc0979e5ac": {
   "age_restriction": null,
   "date": "2027-03-31",
@@ -13113,42 +12877,6 @@
   ],
   "title": "DMA's",
   "venue": "limelight"
- },
- "e5d8fb80-70b8-4ebc-ad26-bf8ca8da4690": {
-  "age_restriction": null,
-  "date": "2026-12-13",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Pop",
-   "Singer-Songwriter"
-  ],
-  "headliner": "Ruth McGinley",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "harrison:christmas-at-the-movies-with-ruth-mcginley-special-guest-jordan-arnold",
-    "name": "harrison",
-    "url": "https://www.chambersofdistinction.com/unified-calendar/christmas-at-the-movies-with-ruth-mcginley-special-guest-jordan-arnold"
-   }
-  ],
-  "start_time": "15:00",
-  "status": "on_sale",
-  "support": [
-   "Jordan Arnold"
-  ],
-  "tickets": [
-   {
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/christmas-at-the-movies-with-ruth-mcginley-special-guest-jordan-arnold-tickets-2003778275763"
-   }
-  ],
-  "title": "Christmas at the Movies with Ruth McGinley & special guest Jordan Arnold",
-  "venue": "the-harrison"
  },
  "e625938d-1901-46d1-9b53-451088e8b066": {
   "age_restriction": null,
