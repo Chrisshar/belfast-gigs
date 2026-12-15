@@ -7071,8 +7071,8 @@
   ],
   "headliner": "Mama's Broke",
   "needs_review": null,
-  "price_max": null,
-  "price_min": null,
+  "price_max": 15.0,
+  "price_min": 10.0,
   "room": null,
   "sources": [
    {
