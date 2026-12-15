@@ -107,6 +107,10 @@
    },
    "lastmod": "2026-11-16"
   },
+  "https://www.mandelahall.com/events/breathe-the-pink-floyd-tribute": {
+   "event": null,
+   "lastmod": "2026-12-15"
+  },
   "https://www.mandelahall.com/events/brian-kennedy": {
    "event": {
     "address": null,
@@ -281,6 +285,41 @@
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-16"
+  },
+  "https://www.mandelahall.com/events/gavin-james": {
+   "event": {
+    "address": null,
+    "age_restriction": null,
+    "attraction_key": null,
+    "backfill": false,
+    "categories": [],
+    "date": "2027-12-16",
+    "doors_time": null,
+    "end_date": null,
+    "free": false,
+    "headliner": null,
+    "is_music_hint": null,
+    "lat": null,
+    "lng": null,
+    "price_max": null,
+    "price_min": 41.95,
+    "room": null,
+    "source": "mandelaweb",
+    "source_key": "mandelaweb:gavin-james",
+    "source_url": "https://www.mandelahall.com/events/gavin-james",
+    "start_time": "19:00",
+    "status": "on_sale",
+    "support": [],
+    "tickets": [
+     [
+      "Mandela Hall",
+      "https://www.mandelahall.com/events/gavin-james"
+     ]
+    ],
+    "title": "Gavin James",
+    "venue_name": "Mandela Hall"
+   },
+   "lastmod": "2026-12-15"
   },
   "https://www.mandelahall.com/events/harvest": {
    "event": null,

@@ -17,7 +17,7 @@ sources:
   key: "deershead:guinness-blues-cafe-speedkings"
   url: "https://www.thedeersheadbelfast.com/whats-on/guinness-blues-cafe-speedkings/"
 first_seen: "2026-11-20T15:26:02Z"
-updated_at: "2026-12-15T07:08:40Z"
+updated_at: "2026-12-15T18:08:31Z"
 classification:
   is_music: true
   confidence: 0.9

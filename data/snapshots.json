@@ -101,6 +101,39 @@
   "title": "High Kings",
   "venue": "waterfront-hall"
  },
+ "01421766-126d-4606-8fde-58a7d665ea5c": {
+  "age_restriction": "18+",
+  "date": "2027-02-19",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Singer-Songwriter"
+  ],
+  "headliner": "Peter Byrne",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "mandela:141352589",
+    "name": "mandela",
+    "url": "https://www.glistrr.com/events/e/peter-byrne-32-384"
+   }
+  ],
+  "start_time": "20:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Glistrr",
+    "url": "https://www.glistrr.com/events/e/peter-byrne-32-384"
+   }
+  ],
+  "title": "Peter Byrne",
+  "venue": "the-union-bar"
+ },
  "01b10ec2-7ea2-41e7-a189-8ed2a5aa0f59": {
   "age_restriction": null,
   "date": "2026-12-15",
@@ -331,6 +364,40 @@
   ],
   "title": "Marquee Square Heroes: A Tribute To The Music of Fish-era Marillion",
   "venue": "oh-yeah"
+ },
+ "05e56357-040d-493e-935a-98355c26f3a9": {
+  "age_restriction": null,
+  "date": "2027-06-13",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "World",
+   "Folk/Trad"
+  ],
+  "headliner": "Red Hot Chilli Pipers",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ulsterhall:red-hot-chilli-pipers-4",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/red-hot-chilli-pipers-4/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/red-hot-chilli-pipers-4/"
+   }
+  ],
+  "title": "Red Hot Chilli Pipers",
+  "venue": "ulster-hall"
  },
  "0656379d-bec9-4b30-afee-6766a9ff259c": {
   "age_restriction": null,
@@ -3009,6 +3076,39 @@
   "title": "OTL: Peggy Lee – That Lady is a Tramp",
   "venue": "black-box"
  },
+ "36d77277-3547-4cb4-8a3b-f22d974b48d0": {
+  "age_restriction": null,
+  "date": "2027-01-21",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "BBC Radio 3 Concert:",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ulsterhall:bbc-radio-3-concert-echoes-of-the-past",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/bbc-radio-3-concert-echoes-of-the-past/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/bbc-radio-3-concert-echoes-of-the-past/"
+   }
+  ],
+  "title": "BBC Radio 3 Concert",
+  "venue": "ulster-hall"
+ },
  "370b892e-6932-4fe9-b7a7-f2f5bf32f0d6": {
   "age_restriction": null,
   "date": "2027-11-13",
@@ -3659,6 +3759,39 @@
   "tickets": null,
   "title": "Jazzlife Jam",
   "venue": "the-harrison"
+ },
+ "4036771f-84eb-4e41-95b7-9e89036fdb32": {
+  "age_restriction": null,
+  "date": "2027-02-07",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Singer-Songwriter"
+  ],
+  "headliner": "Youth Open Mic",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ohyeah:6cpmzy6sp55ms6dyd4ws9yad7ts73j",
+    "name": "ohyeah",
+    "url": "https://www.ohyeahbelfast.com/events/6cpmzy6sp55ms6dyd4ws9yad7ts73j"
+   }
+  ],
+  "start_time": "12:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Oh Yeah",
+    "url": "https://www.ohyeahbelfast.com/events/6cpmzy6sp55ms6dyd4ws9yad7ts73j"
+   }
+  ],
+  "title": "Youth Open Mic",
+  "venue": "oh-yeah"
  },
  "409923e0-c40b-4931-a9bc-cbf9f5c54282": {
   "age_restriction": "18+",
@@ -6449,6 +6582,39 @@
   "title": "Absolute Amy",
   "venue": "belfast-empire"
  },
+ "70d17cd4-fc04-49a6-b05e-15f193f5d4d3": {
+  "age_restriction": null,
+  "date": "2027-01-19",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "BBC Radio 3 Concert",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ulsterhall:bbc-radio-3-concert-music-from-the-heart",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/bbc-radio-3-concert-music-from-the-heart/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/bbc-radio-3-concert-music-from-the-heart/"
+   }
+  ],
+  "title": "BBC Radio 3 Concert",
+  "venue": "ulster-hall"
+ },
  "719528b9-6ca2-4cca-ad6d-01ffadf2ead6": {
   "age_restriction": "18+",
   "date": "2027-02-24",
@@ -7516,6 +7682,40 @@
   "title": "Springsteen Spectacular",
   "venue": "ulster-hall"
  },
+ "86a2e5aa-6b2f-489a-829d-48f2eb8da913": {
+  "age_restriction": null,
+  "date": "2027-06-13",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "headliner": "10cc",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Main Auditorium",
+  "sources": [
+   {
+    "key": "ulsterhall:10cc-not-another-bloody-greatest-hits-tour",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/10cc-not-another-bloody-greatest-hits-tour/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/10cc-not-another-bloody-greatest-hits-tour/"
+   }
+  ],
+  "title": "10cc",
+  "venue": "waterfront-hall"
+ },
  "87530af6-3033-4a9e-8da3-52e41a80aa0f": {
   "age_restriction": null,
   "date": "2027-06-29",
@@ -7661,6 +7861,39 @@
   ],
   "title": "SOFY",
   "venue": "ulster-sports-club"
+ },
+ "889d5295-d6f0-4d05-ac5f-a4de71ed6308": {
+  "age_restriction": null,
+  "date": "2027-12-09",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "Ding Dong! Merrily on High",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ulsterhall:ding-dong-merrily-on-high",
+    "name": "ulsterhall",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/ding-dong-merrily-on-high/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Box office",
+    "url": "https://www.ulsterhall.co.uk/what-s-on/ding-dong-merrily-on-high/"
+   }
+  ],
+  "title": "Ding Dong! Merrily on High",
+  "venue": "ulster-hall"
  },
  "8900f6d3-9683-46a8-bbdf-9754cb4b4a0a": {
   "age_restriction": null,
@@ -8706,7 +8939,10 @@
   ],
   "start_time": null,
   "status": "sold_out",
-  "support": null,
+  "support": [
+   "Alan Clarke",
+   "Grace Killeen"
+  ],
   "tickets": [
    {
     "source": "Ticketmaster",
@@ -9019,17 +9255,16 @@
   "venue": "ulster-sports-club"
  },
  "a1be448e-268a-483a-9baa-eca66028e776": {
-  "age_restriction": "18+",
+  "age_restriction": null,
   "date": "2027-11-18",
   "doors_time": null,
   "end_date": null,
   "free": null,
   "genres": [
    "Rock",
-   "Indie/Alternative",
-   "Tribute/Covers"
+   "Indie/Alternative"
   ],
-  "headliner": "Michael Shannon, Jason Narducy and Friends",
+  "headliner": "Michael Shannon & Jason Narducy & Friends",
   "needs_review": null,
   "price_max": null,
   "price_min": 35.0,
@@ -9059,7 +9294,7 @@
     "url": "https://www.glistrr.com/events/e/michael-shannon-jason-narducy-and-friends-perform-r-e-m-s-document-32-381"
    }
   ],
-  "title": "Michael Shannon, Jason Narducy and Friends perform R.E.M.'s Document",
+  "title": "Michael Shannon & Jason Narducy & Friends",
   "venue": "mandela-hall"
  },
  "a21db514-cdee-42b0-82c8-b95bc0a03332": {
@@ -9778,6 +10013,40 @@
   "title": "Chasing Abbey",
   "venue": "ulster-hall"
  },
+ "adaf3d2f-65ea-4440-a6c6-2d5855b880da": {
+  "age_restriction": null,
+  "date": "2027-01-09",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Folk/Trad",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Acoustic Picnic",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ohyeah:43355096",
+    "name": "ohyeah",
+    "url": "https://www.ohyeahbelfast.com/events/https/wwwskiddlecom/e/43355096"
+   }
+  ],
+  "start_time": "12:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Oh Yeah",
+    "url": "https://www.ohyeahbelfast.com/events/https/wwwskiddlecom/e/43355096"
+   }
+  ],
+  "title": "Acoustic Picnic",
+  "venue": "oh-yeah"
+ },
  "b0059c75-c44e-47a4-90de-bdf3399c3d0c": {
   "age_restriction": null,
   "date": "2027-05-04",
@@ -9915,6 +10184,40 @@
   ],
   "title": "Rumours of Fleetwood Mac",
   "venue": "waterfront-hall"
+ },
+ "b234225f-ca4b-422e-9289-4a592a66e0be": {
+  "age_restriction": null,
+  "date": "2027-12-16",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Singer-Songwriter",
+   "Pop"
+  ],
+  "headliner": "Gavin James",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 41.95,
+  "room": null,
+  "sources": [
+   {
+    "key": "mandelaweb:gavin-james",
+    "name": "mandelaweb",
+    "url": "https://www.mandelahall.com/events/gavin-james"
+   }
+  ],
+  "start_time": "19:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Mandela Hall",
+    "url": "https://www.mandelahall.com/events/gavin-james"
+   }
+  ],
+  "title": "Gavin James",
+  "venue": "mandela-hall"
  },
  "b2526cc9-a61f-487c-873d-4f01e9076d70": {
   "age_restriction": null,
@@ -10221,6 +10524,39 @@
   ],
   "title": "The Celine Experience",
   "venue": "ulster-hall"
+ },
+ "b66e4d27-9484-4371-965f-8dbc62cd87eb": {
+  "age_restriction": "30+",
+  "date": "2026-12-26",
+  "doors_time": "17:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Pop"
+  ],
+  "headliner": "The 30+ Club",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 2",
+  "sources": [
+   {
+    "key": "limelight:11042",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "tickets.the30plus.club",
+    "url": "https://tickets.the30plus.club/events/the30plusclub/1459580"
+   }
+  ],
+  "title": "The 30+ Club",
+  "venue": "limelight"
  },
  "b715764b-f7b2-4e6c-aae3-3332ab37c74d": {
   "age_restriction": null,
@@ -10844,7 +11180,7 @@
   "venue": "ulster-hall"
  },
  "bddbb6f0-5f11-4938-9174-74e014fe35b4": {
-  "age_restriction": "18+",
+  "age_restriction": "18+ / SEATED SHOW",
   "date": "2026-12-18",
   "doors_time": "19:00",
   "end_date": null,
@@ -10867,7 +11203,10 @@
   ],
   "start_time": null,
   "status": "on_sale",
-  "support": null,
+  "support": [
+   "Alan Clarke",
+   "Grace Killeen"
+  ],
   "tickets": [
    {
     "source": "Ticketmaster",
@@ -13696,14 +14035,13 @@
   "venue": "ulster-hall"
  },
  "efd9c207-ba0f-4e98-918f-867d1564d586": {
-  "age_restriction": "18+",
+  "age_restriction": null,
   "date": "2027-08-05",
   "doors_time": null,
   "end_date": null,
   "free": null,
   "genres": [
    "Rock",
-   "Indie/Alternative",
    "Folk/Trad"
   ],
   "headliner": "Hothouse Flowers",

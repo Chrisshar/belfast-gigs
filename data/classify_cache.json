@@ -1205,6 +1205,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "16432a161ef85759": {
+  "confidence": 0.7,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "BBC Radio 3 Concert:",
+  "is_music": false,
+  "last_seen": "2026-12-15",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "165bbf0f88b85ca5": {
   "confidence": 0.95,
   "genres": [
@@ -3377,6 +3388,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "45c565a43dca5f93": {
+  "confidence": 0.7,
+  "genres": [
+   "Folk/Trad",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Acoustic Picnic",
+  "is_music": true,
+  "last_seen": "2026-12-15",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "46c5b5ca08c2b21d": {
   "confidence": 0.9,
   "genres": [],
@@ -4156,6 +4179,18 @@
    "KILLER"
   ]
  },
+ "59a77209381573e4": {
+  "confidence": 0.95,
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "headliner": "10cc",
+  "is_music": true,
+  "last_seen": "2026-12-15",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "59bfce985351c482": {
   "confidence": 0.9,
   "genres": [
@@ -4446,6 +4481,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "62378dd8b73c7c3d": {
+  "confidence": 0.95,
+  "genres": [
+   "Singer-Songwriter",
+   "Pop"
+  ],
+  "headliner": "Gavin James",
+  "is_music": true,
+  "last_seen": "2026-12-15",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "63249dbb51578048": {
   "confidence": 0.7,
   "genres": [
@@ -4549,6 +4596,17 @@
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
   "last_seen": "2026-11-15",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "6591c7bd99ac4b1b": {
+  "confidence": 0.6,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "Ding Dong! Merrily on High",
+  "is_music": false,
+  "last_seen": "2026-12-15",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4690,6 +4748,17 @@
    "Pop"
   ],
   "headliner": "Paul Potts",
+  "is_music": false,
+  "last_seen": "2026-12-15",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "69e53a9d7eb28f17": {
+  "confidence": 0.7,
+  "genres": [
+   "Pop"
+  ],
+  "headliner": "The 30+ Club",
   "is_music": false,
   "last_seen": "2026-12-15",
   "model": "claude-haiku-5-5",
@@ -6038,6 +6107,17 @@
   ],
   "headliner": "The John Mayall Project",
   "is_music": true,
+  "last_seen": "2026-12-15",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "8cce05ec44cb3104": {
+  "confidence": 0.7,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "BBC Radio 3 Concert",
+  "is_music": false,
   "last_seen": "2026-12-15",
   "model": "claude-haiku-5-5",
   "support": []
@@ -7942,6 +8022,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "ba5350e2fe167ec1": {
+  "confidence": 0.9,
+  "genres": [
+   "World",
+   "Folk/Trad"
+  ],
+  "headliner": "Red Hot Chilli Pipers",
+  "is_music": true,
+  "last_seen": "2026-12-15",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "ba5bc625e542098e": {
   "confidence": 0.95,
   "genres": [
@@ -8730,6 +8822,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "cd0d115c48f72a7d": {
+  "confidence": 0.6,
+  "genres": [
+   "Singer-Songwriter"
+  ],
+  "headliner": "Youth Open Mic",
+  "is_music": true,
+  "last_seen": "2026-12-15",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "cd15ee8b85483911": {
   "confidence": 0.5,
   "genres": [
@@ -9173,6 +9276,17 @@
   "headliner": "1000 Mods",
   "is_music": true,
   "last_seen": "2026-11-21",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "d7f846642e56c479": {
+  "confidence": 0.4,
+  "genres": [
+   "Singer-Songwriter"
+  ],
+  "headliner": "Peter Byrne",
+  "is_music": true,
+  "last_seen": "2026-12-15",
   "model": "claude-haiku-5-5",
   "support": []
  },
