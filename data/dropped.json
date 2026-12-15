@@ -1,14 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-14",
-   "key": "blackbox:seanchai-theatre-company-a-celtic-christmas-gathering",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Seanchai Theatre Company: A Celtic Christmas Gathering",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-15",
    "key": "blackbox:slugger-end-of-year-review",
    "reason": "source marks it as non-music",

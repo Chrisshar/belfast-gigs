@@ -15,7 +15,7 @@ sources:
   key: "empire:bon-jovi-experience-4-2-2"
   url: "https://www.thebelfastempire.com/music-hall/bon-jovi-experience-4-2-2/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-12-14T18:08:35Z"
+updated_at: "2026-12-15T01:35:46Z"
 classification:
   is_music: true
   confidence: 0.9

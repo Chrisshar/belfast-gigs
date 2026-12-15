@@ -7071,8 +7071,8 @@
   ],
   "headliner": "Mama's Broke",
   "needs_review": null,
-  "price_max": 15.0,
-  "price_min": 10.0,
+  "price_max": null,
+  "price_min": null,
   "room": null,
   "sources": [
    {
@@ -7448,40 +7448,6 @@
   ],
   "title": "The Brian Jonestown Massacre",
   "venue": "limelight"
- },
- "84c11a95-cb18-4744-89d5-30763f2ea25d": {
-  "age_restriction": null,
-  "date": "2026-12-14",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Pop",
-   "Rock"
-  ],
-  "headliner": "Florence Road",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:florence-road",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/florence-road/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/florence-road/"
-   }
-  ],
-  "title": "MCD presents Florence Road",
-  "venue": "ulster-hall"
  },
  "852ceb76-07d3-40f9-83b9-b976d142e986": {
   "age_restriction": null,
@@ -14748,41 +14714,6 @@
   ],
   "title": "Treaty Oak Revival",
   "venue": "ulster-hall"
- },
- "fd591b94-e4b4-4271-b5b6-7cfb36b9f567": {
-  "age_restriction": null,
-  "date": "2026-12-14",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Singer-Songwriter",
-   "Rock"
-  ],
-  "headliner": "Liam Ó Maonlaí",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Blue Room",
-  "sources": [
-   {
-    "key": "harrison:liam-maonla",
-    "name": "harrison",
-    "url": "https://www.chambersofdistinction.com/unified-calendar/liam-maonla"
-   }
-  ],
-  "start_time": "20:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "TicketSource",
-    "url": "https://www.ticketsource.com/monday-club-events/liam-o-maonlai/e-mvjmzr"
-   }
-  ],
-  "title": "Liam Ó Maonlaí",
-  "venue": "the-harrison"
  },
  "fdd3db53-0cc1-40cf-a6df-79870ef52913": {
   "age_restriction": null,
