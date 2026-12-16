@@ -18,7 +18,7 @@ sources:
   key: "blackbox:the-tarantinos"
   url: "https://www.blackboxbelfast.com/event/the-tarantinos/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-16T17:12:22Z"
+updated_at: "2026-12-16T23:26:16Z"
 backfill: true
 classification:
   is_music: true
