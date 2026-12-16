@@ -2808,6 +2808,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "38dc68f5b37c9fa0": {
+  "confidence": 0.85,
+  "genres": [
+   "Tribute/Covers",
+   "Pop"
+  ],
+  "headliner": "The Elvis Spectacular",
+  "is_music": true,
+  "last_seen": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "38dfcdb5073875e3": {
   "confidence": 0.8,
   "genres": [
@@ -3522,6 +3534,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "49a4455e0ab8118c": {
+  "confidence": 0.6,
+  "genres": [
+   "Electronic"
+  ],
+  "headliner": "The Voodoo Sessions 028",
+  "is_music": false,
+  "last_seen": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "49aed181b2b1e395": {
   "confidence": 0.9,
   "genres": [
@@ -3737,6 +3760,18 @@
    "World"
   ],
   "headliner": "Liam ó Maonlai, Tura Arutura & Friends",
+  "is_music": true,
+  "last_seen": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "4e0050798ef4a49c": {
+  "confidence": 0.95,
+  "genres": [
+   "Electronic",
+   "Pop"
+  ],
+  "headliner": "Blancmange",
   "is_music": true,
   "last_seen": "2026-12-16",
   "model": "claude-haiku-5-5",
@@ -5257,6 +5292,15 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "78640b816c65d325": {
+  "confidence": 0.9,
+  "genres": [],
+  "headliner": "Bluepool Presents: Xmas party",
+  "is_music": false,
+  "last_seen": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "78cafd79f9db2142": {
   "confidence": 0.85,
   "genres": [
@@ -5300,6 +5344,17 @@
   ],
   "headliner": "Optimo (Espacio)",
   "is_music": false,
+  "last_seen": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "7a34efd335544826": {
+  "confidence": 0.7,
+  "genres": [
+   "Hip-Hop/Rap"
+  ],
+  "headliner": "Decius Live",
+  "is_music": true,
   "last_seen": "2026-12-16",
   "model": "claude-haiku-5-5",
   "support": []
@@ -5815,6 +5870,15 @@
    "The Marra"
   ]
  },
+ "841527efe35a85ca": {
+  "confidence": 0.7,
+  "genres": [],
+  "headliner": "United Christmas",
+  "is_music": false,
+  "last_seen": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "846fedcbb37d4167": {
   "confidence": 0.97,
   "genres": [
@@ -6048,6 +6112,27 @@
   "headliner": "Beoga",
   "is_music": true,
   "last_seen": "2026-12-06",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "8a746d5ba17b33e7": {
+  "confidence": 0.8,
+  "genres": [
+   "Rock",
+   "Contemporary/New Music"
+  ],
+  "headliner": "String Ninjas Live: 10th Anniversary Show",
+  "is_music": true,
+  "last_seen": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "8b176e9f139c3439": {
+  "confidence": 0.6,
+  "genres": [],
+  "headliner": "Smashing Buttons Xmas Selection Box",
+  "is_music": false,
+  "last_seen": "2026-12-16",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6561,6 +6646,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "97d021c59bf1c7fe": {
+  "confidence": 0.9,
+  "genres": [
+   "Tribute/Covers",
+   "Jazz/Blues"
+  ],
+  "headliner": "The Chicago Blues Brothers",
+  "is_music": true,
+  "last_seen": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "9809beb9013f9b81": {
   "confidence": 0.9,
   "genres": [
@@ -6584,6 +6681,20 @@
   "last_seen": "2026-12-16",
   "model": "claude-haiku-5-5",
   "support": []
+ },
+ "98af4a39d8a3c6f4": {
+  "confidence": 0.95,
+  "genres": [
+   "Punk/Hardcore",
+   "Rock"
+  ],
+  "headliner": "Snot",
+  "is_music": true,
+  "last_seen": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "Silly Goose"
+  ]
  },
  "99976a921087512a": {
   "confidence": 0.9,
@@ -10513,6 +10624,17 @@
    "Rock"
   ],
   "headliner": "Bad Moon Rising",
+  "is_music": true,
+  "last_seen": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "f9515b552cec2f02": {
+  "confidence": 0.5,
+  "genres": [
+   "Pop"
+  ],
+  "headliner": "Morgana",
   "is_music": true,
   "last_seen": "2026-12-16",
   "model": "claude-haiku-5-5",

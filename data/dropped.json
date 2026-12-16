@@ -441,6 +441,14 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-03-13",
+   "key": "blackbox:kill-your-darlings-comedy",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Kill Your Darlings Comedy",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-04-11",
    "key": "blackbox:grace-mulvey-gigantica",
    "reason": "source marks it as non-music",
@@ -494,6 +502,14 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Chris Cantrill: Rewilding",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-05-20",
+   "key": "blackbox:roger-osullivan-divil-may-cry",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Roger O’Sullivan: Divil May Cry",
    "venue": "Black Box"
   },
   {
@@ -1129,6 +1145,14 @@
    "stage": "not_music",
    "title": "Matthew Dinsmore",
    "venue": "Limelight 1"
+  },
+  {
+   "date": "2027-03-26",
+   "key": "limelight:12083",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "SHINE x PRTY -- NANNA MAKINA",
+   "venue": "Limelight 2"
   },
   {
    "date": "2027-03-28",
@@ -2622,6 +2646,46 @@
    "venue": "Ulster Hall"
   },
   {
+   "date": "2028-02-13",
+   "key": "ulsterhall:sophie-mccartney-3",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Sophie McCartney",
+   "venue": "Ulster Hall"
+  },
+  {
+   "date": "2028-02-13",
+   "key": "ulsterhall:sophie-mccartney-3",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Sophie McCartney",
+   "venue": "Ulster Hall"
+  },
+  {
+   "date": "2028-02-13",
+   "key": "ulsterhall:sophie-mccartney-3",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Sophie McCartney",
+   "venue": "Ulster Hall"
+  },
+  {
+   "date": "2028-02-13",
+   "key": "ulsterhall:sophie-mccartney-3",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Sophie McCartney",
+   "venue": "Ulster Hall"
+  },
+  {
+   "date": "2028-02-13",
+   "key": "ulsterhall:sophie-mccartney-3",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Sophie McCartney",
+   "venue": "Ulster Hall"
+  },
+  {
    "date": "2028-09-09",
    "key": "ulsterhall:tom-allen-totally",
    "reason": "source marks it as non-music",
@@ -2670,7 +2734,32 @@
    "venue": "Waterfront Hall"
   }
  ],
- "usc": [],
+ "usc": [
+  {
+   "date": "2026-12-20",
+   "key": "usc:event_paK6TKKEzCaS1uGfdIbkp",
+   "reason": "Claude: not a gig (0.6)",
+   "stage": "not_music",
+   "title": "Smashing Buttons Xmas Selection Box",
+   "venue": "Ulster Sports Club"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "usc:event_Z1coHQjTrldYKWPX569VN",
+   "reason": "Claude: not a gig (0.7)",
+   "stage": "not_music",
+   "title": "United Christmas",
+   "venue": "Ulster Sports Club"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "usc:event_sCoUCfF4FEyav5em9ngLI",
+   "reason": "Claude: not a gig (0.9)",
+   "stage": "not_music",
+   "title": "Bluepool Presents: Xmas party",
+   "venue": "Ulster Sports Club"
+  }
+ ],
  "voodoo": [
   {
    "date": "2026-12-17",
@@ -2681,11 +2770,11 @@
    "venue": "Voodoo"
   },
   {
-   "date": "2026-12-26",
-   "key": "voodoo:not-a-phase",
+   "date": "2027-01-14",
+   "key": "voodoo:the-voodoo-sessions-028",
    "reason": "Claude: not a gig (0.6)",
    "stage": "not_music",
-   "title": "Not a Phase",
+   "title": "The Voodoo Sessions 028",
    "venue": "Voodoo"
   }
  ]
