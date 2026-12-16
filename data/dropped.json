@@ -1,14 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-15",
-   "key": "blackbox:slugger-end-of-year-review",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Slugger End of Year Review",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-16",
    "key": "blackbox:tenx9-cool-christmas",
    "reason": "source marks it as non-music",
@@ -583,14 +575,6 @@
  ],
  "duncairn": [],
  "empire": [
-  {
-   "date": "2026-12-15",
-   "key": "empire:the-empire-laughs-back-comedy-club-12",
-   "reason": "Claude: not a gig (0.97)",
-   "stage": "not_music",
-   "title": "The Empire Laughs Back Comedy Club",
-   "venue": "The Belfast Empire Music Hall"
-  },
   {
    "date": "2026-12-19",
    "key": "empire:pleasuredome-80s-90s-christmas-crackers-part2-2-2",
@@ -2628,46 +2612,6 @@
    "stage": "not_music",
    "title": "Stuart Mitchell's",
    "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
   },
   {
    "date": "2028-02-13",
