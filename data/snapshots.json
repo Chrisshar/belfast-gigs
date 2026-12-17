@@ -113,7 +113,7 @@
   "headliner": "Peter Byrne",
   "needs_review": null,
   "price_max": null,
-  "price_min": null,
+  "price_min": 12.0,
   "room": null,
   "sources": [
    {
@@ -1155,6 +1155,39 @@
   ],
   "title": "Belsonic 2027 - Sombr",
   "venue": "ormeau-park"
+ },
+ "12265219-fb60-4a8d-bbc6-fbe1a1ea7942": {
+  "age_restriction": null,
+  "date": "2027-11-13",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Singer-Songwriter"
+  ],
+  "headliner": "Songs for Whoever",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 22.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "empire:songs-for-whoever",
+    "name": "empire",
+    "url": "https://www.thebelfastempire.com/music-hall/songs-for-whoever/"
+   }
+  ],
+  "start_time": "20:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Eventbrite",
+    "url": "https://www.eventbrite.co.uk/e/songs-for-whoever-housemartins-beautiful-south-tribute-tickets-2007028709899?aff=ebdsshios&sg=9a678bf3514352ccaca35a493c9d6b73e01441081e3876437d1f3510e928c39bc4f3343881371dd7d4441910280a6f6a78f1fa732bff24f07da82e7fed64f3ebf92e941b0937fca9d545d273af"
+   }
+  ],
+  "title": "Songs for Whoever",
+  "venue": "belfast-empire"
  },
  "12d2096f-37c2-47b6-bb9a-5340eff4f85a": {
   "age_restriction": null,
@@ -4095,6 +4128,39 @@
   "title": "Bruce Dickinson",
   "venue": "ulster-hall"
  },
+ "461bdf0c-7611-41b0-a896-38d00904c28e": {
+  "age_restriction": null,
+  "date": "2027-02-23",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "YRAS",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 39.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "mandelaweb:yras-sound-out",
+    "name": "mandelaweb",
+    "url": "https://www.mandelahall.com/events/yras-sound-out"
+   }
+  ],
+  "start_time": "18:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Mandela Hall",
+    "url": "https://www.mandelahall.com/events/yras-sound-out"
+   }
+  ],
+  "title": "YRAS - Sound Out",
+  "venue": "mandela-hall"
+ },
  "471e4130-7f9a-4e42-ab08-0a70cc6d647b": {
   "age_restriction": null,
   "date": "2027-07-18",
@@ -4431,7 +4497,7 @@
  "4b7f9a0b-da7e-4430-a1fc-a557343294c4": {
   "age_restriction": "18+",
   "date": "2026-12-18",
-  "doors_time": "19:00",
+  "doors_time": "19:30",
   "end_date": null,
   "free": null,
   "genres": [
@@ -4450,7 +4516,7 @@
     "url": "https://www.limelightbelfast.com/"
    }
   ],
-  "start_time": "19:30",
+  "start_time": null,
   "status": "on_sale",
   "support": null,
   "tickets": [
@@ -6434,6 +6500,10 @@
    {
     "source": "drop.cobrand.com",
     "url": "https://drop.cobrand.com/d/SHINE/Morgan_Seatree"
+   },
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/artist/5536194?venueId=460577"
    }
   ],
   "title": "Summer Series - Morgan Seatree",
@@ -6714,7 +6784,7 @@
  "769f261d-faaa-4ca4-84cc-88d1d87f4050": {
   "age_restriction": "18+",
   "date": "2026-12-19",
-  "doors_time": "19:00",
+  "doors_time": "18:30",
   "end_date": null,
   "free": null,
   "genres": [
@@ -10249,6 +10319,41 @@
    }
   ],
   "title": "Snot",
+  "venue": "limelight"
+ },
+ "b2ea5dad-4d0b-45a2-87f7-c0917647ba41": {
+  "age_restriction": "18+",
+  "date": "2027-12-10",
+  "doors_time": "19:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Pop"
+  ],
+  "headliner": "Qween",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 1",
+  "sources": [
+   {
+    "key": "limelight:12079",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": [
+   "The Dublin Gospel Choir"
+  ],
+  "tickets": [
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/artist/5265456?venueId=459772"
+   }
+  ],
+  "title": "Qween",
   "venue": "limelight"
  },
  "b3015ede-dca5-492f-ab1c-3f62994d91cf": {

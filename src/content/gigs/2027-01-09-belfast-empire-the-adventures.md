@@ -18,7 +18,7 @@ sources:
   key: "empire:the-adventures-3"
   url: "https://www.thebelfastempire.com/music-hall/the-adventures-3/"
 first_seen: "2026-10-26T21:39:04Z"
-updated_at: "2026-12-17T07:08:26Z"
+updated_at: "2026-12-17T12:59:16Z"
 classification:
   is_music: true
   confidence: 0.9

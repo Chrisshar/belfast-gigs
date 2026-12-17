@@ -5,8 +5,7 @@ headliner: "The Rapparees"
 venue: "limelight"
 room: "Limelight 1"
 date: "2026-12-18"
-doors_time: "19:00"
-start_time: "19:30"
+doors_time: "19:30"
 status: "on_sale"
 age_restriction: "18+"
 genres:
@@ -22,7 +21,7 @@ sources:
   key: "limelight:11446"
   url: "https://www.limelightbelfast.com/"
 first_seen: "2026-10-25T17:32:54Z"
-updated_at: "2026-11-25T17:11:06Z"
+updated_at: "2026-12-17T12:59:16Z"
 backfill: true
 classification:
   is_music: true

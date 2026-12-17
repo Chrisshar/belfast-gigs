@@ -185,6 +185,14 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-01-16",
+   "key": "blackbox:kill-your-darlings-41",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Kill Your Darlings Comedy",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-01-17",
    "key": "blackbox:belfast-street-art-walking-tour-175",
    "reason": "Claude: not a gig (0.95)",
@@ -314,6 +322,14 @@
   },
   {
    "date": "2027-01-30",
+   "key": "blackbox:afternoon-delight-saturday-comedy-26",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Afternoon Delight Saturday Comedy",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-01-30",
    "key": "blackbox:otl-the-old-style",
    "reason": "source marks it as non-music",
    "stage": "not_music",
@@ -414,6 +430,14 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Tom Lawrinson: Speak of the Devil",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-02-27",
+   "key": "blackbox:afternoon-delight-saturday-comedy-27",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Afternoon Delight Saturday Comedy",
    "venue": "Black Box"
   },
   {
@@ -664,14 +688,6 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "UFO",
-   "venue": "Limelight"
-  },
-  {
-   "date": "2026-12-24",
-   "key": "limelight:8880",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "BABBA",
    "venue": "Limelight"
   },
   {
@@ -1812,6 +1828,22 @@
   },
   {
    "date": "2027-12-02",
+   "key": "limelight:8880",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "BABBA",
+   "venue": "Limelight"
+  },
+  {
+   "date": "2027-12-08",
+   "key": "limelight:9810",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "UFO",
+   "venue": "Limelight"
+  },
+  {
+   "date": "2027-12-09",
    "key": "limelight:8880",
    "reason": "source marks it as non-music",
    "stage": "not_music",

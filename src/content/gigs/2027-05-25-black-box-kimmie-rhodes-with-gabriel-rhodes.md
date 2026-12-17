@@ -18,7 +18,7 @@ sources:
   key: "blackbox:cqaf-kimmie-rhodes-with-gabriel-rhodes"
   url: "https://www.blackboxbelfast.com/event/cqaf-kimmie-rhodes-with-gabriel-rhodes/"
 first_seen: "2026-12-14T18:08:35Z"
-updated_at: "2026-12-17T07:08:26Z"
+updated_at: "2026-12-17T12:59:16Z"
 classification:
   is_music: true
   confidence: 0.9

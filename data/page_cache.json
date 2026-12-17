@@ -32,10 +32,15 @@
    "7809",
    "7742",
    "7689",
-   "6672"
+   "6672",
+   "7846"
   ]
  },
  "mandelaweb": {
+  "https://www.mandelahall.com/events/an-evening-with-glenn-and-leon-tilbrook": {
+   "event": null,
+   "lastmod": "2026-12-17"
+  },
   "https://www.mandelahall.com/events/andrew-strong": {
    "event": {
     "address": null,
@@ -353,7 +358,7 @@
     "title": "Gavin James",
     "venue_name": "Mandela Hall"
    },
-   "lastmod": "2026-12-15"
+   "lastmod": "2026-12-17"
   },
   "https://www.mandelahall.com/events/harvest": {
    "event": null,
@@ -1342,6 +1347,41 @@
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-12-14"
+  },
+  "https://www.mandelahall.com/events/yras-sound-out": {
+   "event": {
+    "address": null,
+    "age_restriction": null,
+    "attraction_key": null,
+    "backfill": false,
+    "categories": [],
+    "date": "2027-02-23",
+    "doors_time": null,
+    "end_date": null,
+    "free": false,
+    "headliner": null,
+    "is_music_hint": null,
+    "lat": null,
+    "lng": null,
+    "price_max": null,
+    "price_min": 39.0,
+    "room": null,
+    "source": "mandelaweb",
+    "source_key": "mandelaweb:yras-sound-out",
+    "source_url": "https://www.mandelahall.com/events/yras-sound-out",
+    "start_time": "18:00",
+    "status": "on_sale",
+    "support": [],
+    "tickets": [
+     [
+      "Mandela Hall",
+      "https://www.mandelahall.com/events/yras-sound-out"
+     ]
+    ],
+    "title": "YRAS - Sound Out",
+    "venue_name": "Mandela Hall"
+   },
+   "lastmod": "2026-12-17"
   },
   "https://www.mandelahall.com/events/zebrahead": {
    "event": {

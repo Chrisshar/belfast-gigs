@@ -16,14 +16,16 @@ genres:
 tickets:
 - source: "drop.cobrand.com"
   url: "https://drop.cobrand.com/d/SHINE/Morgan_Seatree"
+- source: "Ticketmaster"
+  url: "https://www.ticketmaster.ie/artist/5536194?venueId=460577"
 sources:
 - name: "limelight"
   key: "limelight:12072"
   url: "https://www.limelightbelfast.com/"
 first_seen: "2026-12-14T18:08:35Z"
-updated_at: "2026-12-14T18:08:35Z"
+updated_at: "2026-12-17T12:59:16Z"
 classification:
   is_music: true
-  confidence: 0.85
+  confidence: 0.9
   method: "llm"
 ---

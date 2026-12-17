@@ -7854,6 +7854,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "b2cbcb79126a8c04": {
+  "confidence": 0.7,
+  "genres": [
+   "Contemporary/New Music"
+  ],
+  "headliner": "YRAS",
+  "is_music": true,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "b3498ba09169a4ef": {
   "confidence": 0.6,
   "genres": [
@@ -8061,6 +8072,17 @@
    "Rock"
   ],
   "headliner": "Marquee Square Heroes: A Tribute To The Music of Fish-era Marillion",
+  "is_music": true,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "b794b5f2ee6f5803": {
+  "confidence": 0.5,
+  "genres": [
+   "Singer-Songwriter"
+  ],
+  "headliner": "Songs for Whoever",
   "is_music": true,
   "last_seen": "2026-12-17",
   "model": "claude-haiku-5-5",
@@ -9542,6 +9564,19 @@
   "last_seen": "2026-12-17",
   "model": "claude-haiku-5-5",
   "support": []
+ },
+ "d9cf5d1418a8c91d": {
+  "confidence": 0.6,
+  "genres": [
+   "Pop"
+  ],
+  "headliner": "Qween",
+  "is_music": true,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "The Dublin Gospel Choir"
+  ]
  },
  "d9d75d696c98ae13": {
   "confidence": 0.8,

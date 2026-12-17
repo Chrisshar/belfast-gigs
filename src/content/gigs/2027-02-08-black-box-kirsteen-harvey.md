@@ -18,7 +18,7 @@ sources:
   key: "blackbox:kirsteen-harvey"
   url: "https://www.blackboxbelfast.com/event/kirsteen-harvey/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-17T07:08:26Z"
+updated_at: "2026-12-17T12:59:16Z"
 backfill: true
 classification:
   is_music: true
