@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "7805",
    "7578",
    "7612",
    "7750",
@@ -2605,38 +2604,7 @@
    "lastmod": "2026-07-28"
   },
   "https://www.voodoobelfast.com/events/world-news": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-16",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 16.0,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:world-news",
-    "source_url": "https://www.voodoobelfast.com/events/world-news",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Ticketmaster",
-      "https://www.ticketmaster.ie/artist/5579621?venueId=461372"
-     ]
-    ],
-    "title": "World News",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-08-13"
   },
   "https://www.voodoobelfast.com/events/wrestlemania-quiz%2Fclub": {

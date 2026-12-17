@@ -18,7 +18,7 @@ sources:
   key: "empire:the-stunning"
   url: "https://www.thebelfastempire.com/music-hall/the-stunning/"
 first_seen: "2026-12-04T18:08:24Z"
-updated_at: "2026-12-16T23:26:16Z"
+updated_at: "2026-12-17T07:08:26Z"
 classification:
   is_music: true
   confidence: 0.9

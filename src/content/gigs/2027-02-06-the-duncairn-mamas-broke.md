@@ -25,7 +25,7 @@ sources:
   key: "movingon:mamas-broke-tour"
   url: "https://www.movingonmusic.com/whats-on/mamas-broke-tour/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-16T23:26:16Z"
+updated_at: "2026-12-17T07:08:26Z"
 backfill: true
 classification:
   is_music: true
