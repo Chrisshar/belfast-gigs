@@ -1635,6 +1635,39 @@
   "title": "Dock Street Jazz Club: Jean Toussaint (US)",
   "venue": "american-bar"
  },
+ "1941b2d0-0ec1-4161-a382-6b7d3ad2d340": {
+  "age_restriction": null,
+  "date": "2027-05-08",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock"
+  ],
+  "headliner": "The 4 Of Us",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 30.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "crescent:the-4-of-us",
+    "name": "crescent",
+    "url": "https://www.crescentarts.org/events/music-and-drama/gig/the-4-of-us"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Crescent Arts Centre",
+    "url": "https://www.crescentarts.org/events/music-and-drama/gig/the-4-of-us"
+   }
+  ],
+  "title": "The 4 Of Us",
+  "venue": "crescent-arts-centre"
+ },
  "19ef00b4-7eb3-4e29-b804-fd455347e467": {
   "age_restriction": null,
   "date": "2026-12-17",
@@ -5213,6 +5246,39 @@
   "title": "Susan O'Neill",
   "venue": "the-duncairn"
  },
+ "59361d1a-510d-460b-af54-5612c7a80598": {
+  "age_restriction": "18+",
+  "date": "2027-02-27",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Folk/Trad"
+  ],
+  "headliner": "Gradam Ceoil - 5 Year Anniversary Concert",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "duncairn:gradamceoil-2027",
+    "name": "duncairn",
+    "url": "https://www.theduncairn.com/events/gradamceoil-2027"
+   }
+  ],
+  "start_time": "19:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketsolve",
+    "url": "https://theduncairn.ticketsolve.com/ticketbooth/shows/1173697272"
+   }
+  ],
+  "title": "Gradam Ceoil - 5 Year Anniversary Concert",
+  "venue": "the-duncairn"
+ },
  "595e8d27-aa1e-4f41-bb91-1efc2e432d7f": {
   "age_restriction": null,
   "date": "2027-01-19",
@@ -6713,6 +6779,41 @@
   ],
   "title": "Black Box Open Mic",
   "venue": "black-box"
+ },
+ "7216f4e3-2128-4415-99cd-a7c41c57f203": {
+  "age_restriction": null,
+  "date": "2027-05-21",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Singer-Songwriter",
+   "Tribute/Covers"
+  ],
+  "headliner": "Springsteen Off Broadway",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 22.5,
+  "room": null,
+  "sources": [
+   {
+    "key": "crescent:springsteen-off-broadway",
+    "name": "crescent",
+    "url": "https://www.crescentarts.org/events/music-and-drama/gig/springsteen-off-broadway"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Crescent Arts Centre",
+    "url": "https://www.crescentarts.org/events/music-and-drama/gig/springsteen-off-broadway"
+   }
+  ],
+  "title": "Springsteen Off Broadway",
+  "venue": "crescent-arts-centre"
  },
  "73d1c340-58db-42dd-be9f-62a6de727e09": {
   "age_restriction": "18+",
@@ -9671,6 +9772,40 @@
   "title": "Rock’n’roll Alldayer",
   "venue": "belfast-empire"
  },
+ "a9ec48c0-85d6-418c-a969-c7d939a991a9": {
+  "age_restriction": null,
+  "date": "2027-02-07",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Ned Evett",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 18.5,
+  "room": null,
+  "sources": [
+   {
+    "key": "crescent:ned-evett",
+    "name": "crescent",
+    "url": "https://www.crescentarts.org/events/music-and-drama/gig/ned-evett"
+   }
+  ],
+  "start_time": "14:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Crescent Arts Centre",
+    "url": "https://www.crescentarts.org/events/music-and-drama/gig/ned-evett"
+   }
+  ],
+  "title": "Ned Evett",
+  "venue": "crescent-arts-centre"
+ },
  "aa439db9-9dec-4e0a-b170-6403e2020efd": {
   "age_restriction": null,
   "date": "2026-12-18",
@@ -12044,7 +12179,7 @@
    "Pop"
   ],
   "headliner": "Blancmange",
-  "needs_review": null,
+  "needs_review": true,
   "price_max": null,
   "price_min": null,
   "room": "Limelight 2",

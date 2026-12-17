@@ -594,7 +594,56 @@
   }
  ],
  "citizenticket": [],
- "crescent": [],
+ "crescent": [
+  {
+   "date": "2027-02-04",
+   "key": "crescent:late-night-art-at-the-crescent-feb-27",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Late Night Art at The Crescent",
+   "venue": "Crescent Arts Centre"
+  },
+  {
+   "date": "2027-02-12",
+   "key": "crescent:choose-your-own-evolution-with-jules-howard-1130",
+   "reason": "Claude: not a gig (0.9)",
+   "stage": "not_music",
+   "title": "Choose Your Own Evolution with Jules Howard",
+   "venue": "Crescent Arts Centre"
+  },
+  {
+   "date": "2027-02-12",
+   "key": "crescent:choose-your-own-evolution-with-jules-howard-230",
+   "reason": "Claude: not a gig (0.9)",
+   "stage": "not_music",
+   "title": "Choose Your Own Evolution with Jules Howard",
+   "venue": "Crescent Arts Centre"
+  },
+  {
+   "date": "2027-02-16",
+   "key": "crescent:not-alone-how-social-support-shapes-recovery",
+   "reason": "Claude: not a gig (0.95)",
+   "stage": "not_music",
+   "title": "Not Alone: How Social Support Shapes Recovery",
+   "venue": "Crescent Arts Centre"
+  },
+  {
+   "date": "2027-02-18",
+   "key": "crescent:digging-up-dirt-forensic-science-the-natural-world-and-true-crime",
+   "reason": "Claude: not a gig (0.95)",
+   "stage": "not_music",
+   "title": "Digging up Dirt: Forensic Science, the Natural World & True Crime",
+   "venue": "Crescent Arts Centre"
+  },
+  {
+   "date": "2027-02-20",
+   "key": "crescent:traces",
+   "reason": "Claude: not a gig (0.7)",
+   "stage": "not_music",
+   "title": "Traces",
+   "venue": "Crescent Arts Centre"
+  }
+ ],
  "deershead": [
   {
    "date": "2027-01-07",

@@ -2110,6 +2110,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "26e3163f1180aff7": {
+  "confidence": 0.8,
+  "genres": [
+   "Rock",
+   "Singer-Songwriter"
+  ],
+  "headliner": "Ned Evett",
+  "is_music": true,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "270df97d177667c2": {
   "confidence": 0.85,
   "genres": [
@@ -3992,6 +4004,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "54f269329ef5aaa7": {
+  "confidence": 0.6,
+  "genres": [
+   "Folk/Trad"
+  ],
+  "headliner": "Gradam Ceoil - 5 Year Anniversary Concert",
+  "is_music": true,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "555a0c8a20593667": {
   "confidence": 0.5,
   "genres": [
@@ -4359,6 +4382,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "5d0e021651cacd53": {
+  "confidence": 0.5,
+  "genres": [
+   "Rock"
+  ],
+  "headliner": "The 4 Of Us",
+  "is_music": true,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "5d1457a810c2225e": {
   "confidence": 0.9,
   "genres": [
@@ -4377,6 +4411,15 @@
    "Pop"
   ],
   "headliner": "The Greatest 80s Show",
+  "is_music": false,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "5dd01a0d9c951120": {
+  "confidence": 0.9,
+  "genres": [],
+  "headliner": "Choose Your Own Evolution with Jules Howard",
   "is_music": false,
   "last_seen": "2026-12-17",
   "model": "claude-haiku-5-5",
@@ -6004,6 +6047,15 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "86d05f52886a8571": {
+  "confidence": 0.95,
+  "genres": [],
+  "headliner": "Digging up Dirt: Forensic Science, the Natural World & True Crime",
+  "is_music": false,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "86db1bb66ea92e61": {
   "confidence": 0.85,
   "genres": [
@@ -6362,6 +6414,15 @@
    "The Twang",
    "Weston Loney"
   ]
+ },
+ "905eec0b335db770": {
+  "confidence": 0.7,
+  "genres": [],
+  "headliner": "Traces",
+  "is_music": false,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": []
  },
  "908515d73457be5f": {
   "confidence": 0.95,
@@ -7332,6 +7393,19 @@
   ],
   "headliner": "Choir! Choir! Choir!",
   "is_music": false,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "a5713cb2c3330f83": {
+  "confidence": 0.85,
+  "genres": [
+   "Rock",
+   "Singer-Songwriter",
+   "Tribute/Covers"
+  ],
+  "headliner": "Springsteen Off Broadway",
+  "is_music": true,
   "last_seen": "2026-12-17",
   "model": "claude-haiku-5-5",
   "support": []
@@ -10443,6 +10517,15 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "f10ac6748ef83036": {
+  "confidence": 0.9,
+  "genres": [],
+  "headliner": "Choose Your Own Evolution with Jules Howard",
+  "is_music": false,
+  "last_seen": "2026-12-17",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "f1b690c1351314c6": {
   "confidence": 0.8,
   "genres": [
@@ -10601,6 +10684,15 @@
   "headliner": "BlackGate",
   "is_music": true,
   "last_seen": "2026-10-30",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "f6bfdea364a85aba": {
+  "confidence": 0.95,
+  "genres": [],
+  "headliner": "Not Alone: How Social Support Shapes Recovery",
+  "is_music": false,
+  "last_seen": "2026-12-17",
   "model": "claude-haiku-5-5",
   "support": []
  },
