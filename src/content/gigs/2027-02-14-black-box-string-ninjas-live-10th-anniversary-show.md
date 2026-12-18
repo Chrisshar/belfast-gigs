@@ -18,7 +18,7 @@ sources:
   key: "blackbox:string-ninjas-live-10th-anniversary-show"
   url: "https://www.blackboxbelfast.com/event/string-ninjas-live-10th-anniversary-show/"
 first_seen: "2026-12-16T17:12:22Z"
-updated_at: "2026-12-18T18:08:39Z"
+updated_at: "2026-12-18T21:08:47Z"
 classification:
   is_music: true
   confidence: 0.8
