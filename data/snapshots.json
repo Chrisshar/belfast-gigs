@@ -1397,15 +1397,17 @@
   "venue": "mandela-hall"
  },
  "160f105e-1a40-4485-9259-fe460bc5f753": {
-  "age_restriction": null,
+  "age_restriction": "18+",
   "date": "2027-02-27",
   "doors_time": null,
   "end_date": null,
   "free": null,
   "genres": [
+   "Electronic",
+   "Indie/Alternative",
    "Hip-Hop/Rap"
   ],
-  "headliner": "Decius Live",
+  "headliner": "DECIUS LIVE",
   "needs_review": null,
   "price_max": null,
   "price_min": 22.5,
@@ -1415,18 +1417,29 @@
     "key": "mandelaweb:decius-live",
     "name": "mandelaweb",
     "url": "https://www.mandelahall.com/events/decius-live"
+   },
+   {
+    "key": "mandela:141367732",
+    "name": "mandela",
+    "url": "https://www.glistrr.com/events/e/decius-live-plus-david-holmes-32-385"
    }
   ],
   "start_time": "19:00",
   "status": "on_sale",
-  "support": null,
+  "support": [
+   "DAVID HOLMES"
+  ],
   "tickets": [
    {
     "source": "Mandela Hall",
     "url": "https://www.mandelahall.com/events/decius-live"
+   },
+   {
+    "source": "Glistrr",
+    "url": "https://www.glistrr.com/events/e/decius-live-plus-david-holmes-32-385"
    }
   ],
-  "title": "Decius Live",
+  "title": "DECIUS LIVE plus DAVID HOLMES",
   "venue": "mandela-hall"
  },
  "16c92cd7-022c-4b4a-b102-1b1a97a76603": {
@@ -3771,7 +3784,7 @@
    "Singer-Songwriter"
   ],
   "headliner": "Youth Open Mic",
-  "needs_review": true,
+  "needs_review": null,
   "price_max": null,
   "price_min": null,
   "room": null,
@@ -3780,6 +3793,11 @@
     "key": "ohyeah:6cpmzy6sp55ms6dyd4ws9yad7ts73j",
     "name": "ohyeah",
     "url": "https://www.ohyeahbelfast.com/events/6cpmzy6sp55ms6dyd4ws9yad7ts73j"
+   },
+   {
+    "key": "ohyeah:070227",
+    "name": "ohyeah",
+    "url": "https://www.ohyeahbelfast.com/events/070227"
    }
   ],
   "start_time": "12:00",
@@ -3789,6 +3807,10 @@
    {
     "source": "Oh Yeah",
     "url": "https://www.ohyeahbelfast.com/events/6cpmzy6sp55ms6dyd4ws9yad7ts73j"
+   },
+   {
+    "source": "Oh Yeah",
+    "url": "https://www.ohyeahbelfast.com/events/070227"
    }
   ],
   "title": "Youth Open Mic",
@@ -10055,8 +10077,8 @@
   "end_date": null,
   "free": null,
   "genres": [
-   "Folk/Trad",
-   "Singer-Songwriter"
+   "Singer-Songwriter",
+   "Folk/Trad"
   ],
   "headliner": "Acoustic Picnic",
   "needs_review": null,
@@ -10068,6 +10090,11 @@
     "key": "ohyeah:43355096",
     "name": "ohyeah",
     "url": "https://www.ohyeahbelfast.com/events/https/wwwskiddlecom/e/43355096"
+   },
+   {
+    "key": "ohyeah:090127-2",
+    "name": "ohyeah",
+    "url": "https://www.ohyeahbelfast.com/events/090127-2"
    }
   ],
   "start_time": "12:00",
@@ -10077,6 +10104,10 @@
    {
     "source": "Oh Yeah",
     "url": "https://www.ohyeahbelfast.com/events/https/wwwskiddlecom/e/43355096"
+   },
+   {
+    "source": "Oh Yeah",
+    "url": "https://www.ohyeahbelfast.com/events/090127-2"
    }
   ],
   "title": "Acoustic Picnic",
@@ -14432,7 +14463,7 @@
   "venue": "limelight"
  },
  "f50671f7-f7a9-41cb-a2b1-fdfddad9482c": {
-  "age_restriction": "18+",
+  "age_restriction": null,
   "date": "2027-06-22",
   "doors_time": null,
   "end_date": null,
@@ -14641,6 +14672,39 @@
   "title": "The Ultimate Nirvana Tribute",
   "venue": "limelight"
  },
+ "f79fe1ad-3132-4f60-9435-36e624b87e7c": {
+  "age_restriction": null,
+  "date": "2027-03-07",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Soul/R&B/Funk"
+  ],
+  "headliner": "March of the Mods",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": null,
+  "sources": [
+   {
+    "key": "ohyeah:070327",
+    "name": "ohyeah",
+    "url": "https://www.ohyeahbelfast.com/events/070327"
+   }
+  ],
+  "start_time": "18:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Oh Yeah",
+    "url": "https://www.ohyeahbelfast.com/events/070327"
+   }
+  ],
+  "title": "March of the Mods",
+  "venue": "oh-yeah"
+ },
  "f7abee13-fd18-4fbb-98b3-b15f1589b6ee": {
   "age_restriction": null,
   "date": "2027-04-29",
@@ -14680,7 +14744,7 @@
     "url": "https://www.blackboxbelfast.com/event/cqaf-theo-croker/"
    }
   ],
-  "title": "CQAF: Theo Croker",
+  "title": "Theo Croker",
   "venue": "black-box"
  },
  "f81fd92b-1b88-42a3-b5e0-335bc5096f36": {

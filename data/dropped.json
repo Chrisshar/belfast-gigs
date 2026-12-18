@@ -673,6 +673,30 @@
    "venue": "The Belfast Empire Music Hall"
   },
   {
+   "date": "2027-01-12",
+   "key": "empire:the-empire-laughs-back-comedy-club-12",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "The Empire Laughs Back Comedy Club",
+   "venue": "The Belfast Empire Music Hall"
+  },
+  {
+   "date": "2027-01-19",
+   "key": "empire:the-empire-laughs-back-comedy-club-11",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "The Empire Laughs Back Comedy Club",
+   "venue": "The Belfast Empire Music Hall"
+  },
+  {
+   "date": "2027-01-26",
+   "key": "empire:the-empire-laughs-back-comedy-club-10",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "The Empire Laughs Back Comedy Club",
+   "venue": "The Belfast Empire Music Hall"
+  },
+  {
    "date": "2027-02-06",
    "key": "empire:pleasuredome-80s",
    "reason": "blocked by overrides.yaml",

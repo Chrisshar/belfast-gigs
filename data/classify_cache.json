@@ -960,6 +960,15 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "1255fa0ef1ab3039": {
+  "confidence": 0.98,
+  "genres": [],
+  "headliner": "The Empire Laughs Back Comedy Club",
+  "is_music": false,
+  "last_seen": "2026-12-18",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "127ed5fffe3490a2": {
   "confidence": 0.95,
   "genres": [
@@ -2437,6 +2446,15 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "2f821e588ca25fb9": {
+  "confidence": 0.98,
+  "genres": [],
+  "headliner": "The Empire Laughs Back Comedy Club",
+  "is_music": false,
+  "last_seen": "2026-12-18",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "2f9d5b64e0806b59": {
   "confidence": 0.8,
   "genres": [
@@ -3520,6 +3538,17 @@
    "Singer-Songwriter"
   ],
   "headliner": "Rhiannon Giddens",
+  "is_music": true,
+  "last_seen": "2026-12-18",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "48cb0d54670bc32d": {
+  "confidence": 0.8,
+  "genres": [
+   "Singer-Songwriter"
+  ],
+  "headliner": "Youth Open Mic",
   "is_music": true,
   "last_seen": "2026-12-18",
   "model": "claude-haiku-5-5",
@@ -4952,6 +4981,18 @@
    "Contemporary/New Music"
   ],
   "headliner": "Robocobra Quartet",
+  "is_music": true,
+  "last_seen": "2026-12-18",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "6caacd54f9c89105": {
+  "confidence": 0.6,
+  "genres": [
+   "Singer-Songwriter",
+   "Folk/Trad"
+  ],
+  "headliner": "Acoustic Picnic",
   "is_music": true,
   "last_seen": "2026-12-18",
   "model": "claude-haiku-5-5",
@@ -8046,6 +8087,20 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "b62c55415690b0de": {
+  "confidence": 0.85,
+  "genres": [
+   "Electronic",
+   "Indie/Alternative"
+  ],
+  "headliner": "DECIUS LIVE",
+  "is_music": true,
+  "last_seen": "2026-12-18",
+  "model": "claude-haiku-5-5",
+  "support": [
+   "DAVID HOLMES"
+  ]
+ },
  "b6655bf03b3ca99f": {
   "confidence": 0.9,
   "genres": [
@@ -8760,6 +8815,15 @@
   "headliner": "URNE",
   "is_music": true,
   "last_seen": "2026-11-24",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "c5f4c58f1be05d07": {
+  "confidence": 0.98,
+  "genres": [],
+  "headliner": "The Empire Laughs Back Comedy Club",
+  "is_music": false,
+  "last_seen": "2026-12-18",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10871,6 +10935,17 @@
   ],
   "headliner": "Susan O'Neill",
   "is_music": true,
+  "last_seen": "2026-12-18",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "fba6710d6e50493e": {
+  "confidence": 0.6,
+  "genres": [
+   "Soul/R&B/Funk"
+  ],
+  "headliner": "March of the Mods",
+  "is_music": false,
   "last_seen": "2026-12-18",
   "model": "claude-haiku-5-5",
   "support": []
