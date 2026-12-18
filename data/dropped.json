@@ -529,11 +529,27 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-05-29",
+   "key": "blackbox:best-of-3-saturday-comedy-20",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Best of 3 Saturday Comedy",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-06-09",
    "key": "blackbox:midweek-magic-club-33",
    "reason": "Claude: not a gig (0.6)",
    "stage": "not_music",
    "title": "Midweek Magic Club",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-06-26",
+   "key": "blackbox:best-of-3-saturday-comedy-21",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Best of 3 Saturday Comedy",
    "venue": "Black Box"
   },
   {
@@ -762,14 +778,6 @@
    "stage": "not_music",
    "title": "SUPERSHINE -- DAVE CLARKE & PHIL KIERAN",
    "venue": "Limelight 1"
-  },
-  {
-   "date": "2026-12-27",
-   "key": "limelight:12006",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Nifra",
-   "venue": "Limelight"
   },
   {
    "date": "2026-12-29",
@@ -1098,6 +1106,14 @@
    "stage": "not_music",
    "title": "30+ Club",
    "venue": "Limelight"
+  },
+  {
+   "date": "2027-02-27",
+   "key": "limelight:12092",
+   "reason": "Claude: not a gig (0.9)",
+   "stage": "not_music",
+   "title": "Symmetrik presents Strictly Bangerz 4th Birthday",
+   "venue": "Limelight 1"
   },
   {
    "date": "2027-03-03",
@@ -1604,6 +1620,14 @@
    "venue": "Limelight"
   },
   {
+   "date": "2027-08-21",
+   "key": "limelight:12076",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "CHSQ SLF PREPARTY - The Outcasts",
+   "venue": "Limelight"
+  },
+  {
    "date": "2027-08-25",
    "key": "limelight:9810",
    "reason": "source marks it as non-music",
@@ -1882,6 +1906,14 @@
    "stage": "not_music",
    "title": "BABBA",
    "venue": "Limelight"
+  },
+  {
+   "date": "2027-11-27",
+   "key": "limelight:12089",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Matt Richardson",
+   "venue": "Limelight 2"
   },
   {
    "date": "2027-12-01",

@@ -17,7 +17,7 @@ sources:
   key: "mandelaweb:zebrahead"
   url: "https://www.mandelahall.com/events/zebrahead"
 first_seen: "2026-12-09T01:48:34Z"
-updated_at: "2026-12-18T12:41:45Z"
+updated_at: "2026-12-18T18:08:39Z"
 classification:
   is_music: true
   confidence: 0.95

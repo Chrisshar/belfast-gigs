@@ -104,5 +104,16 @@
   "first_seen": "2026-10-25T17:32:54Z",
   "backfill": true,
   "reason": "vanished"
+ },
+ {
+  "id": "c87dc294-cb74-4214-a44f-a3561e2e4b77",
+  "keys": [
+   "limelight:12080"
+  ],
+  "fingerprint": "limelight|2027-09-08|blancmange",
+  "date": "2027-09-08",
+  "first_seen": "2026-12-16T17:12:22Z",
+  "backfill": false,
+  "reason": "vanished"
  }
 ]

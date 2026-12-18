@@ -7252,6 +7252,40 @@
   "title": "Martin Stephenson & The Daintees",
   "venue": "limelight"
  },
+ "7f59d594-fc8e-4c51-b514-5635f0655e51": {
+  "age_restriction": "/ 18+",
+  "date": "2027-03-06",
+  "doors_time": "19:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Punk/Hardcore",
+   "Rock"
+  ],
+  "headliner": "PROBLEM PATTERNS",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 2",
+  "sources": [
+   {
+    "key": "limelight:12090",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "universe.com",
+    "url": "https://www.universe.com/events/problem-patterns-tickets-0GHFY4?ref=ticketmaster"
+   }
+  ],
+  "title": "PROBLEM PATTERNS",
+  "venue": "limelight"
+ },
  "7fab5ca7-01f4-40a2-9d6c-581c064a5511": {
   "age_restriction": null,
   "date": "2027-04-17",
@@ -12101,35 +12135,6 @@
   "title": "The Jazz Room",
   "venue": "belfast-empire"
  },
- "c87dc294-cb74-4214-a44f-a3561e2e4b77": {
-  "age_restriction": "18+",
-  "date": "2027-09-08",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Electronic",
-   "Pop"
-  ],
-  "headliner": "Blancmange",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 2",
-  "sources": [
-   {
-    "key": "limelight:12080",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": null,
-  "title": "Blancmange",
-  "venue": "limelight"
- },
  "c89777c4-7e52-44af-be81-d2a584bf9541": {
   "age_restriction": null,
   "date": "2026-12-18",
@@ -14638,6 +14643,32 @@
   "title": "The Stunning",
   "venue": "belfast-empire"
  },
+ "f6fb291c-1d51-4212-85be-e058ea0389e5": {
+  "age_restriction": "/ 18+",
+  "date": "2026-12-26",
+  "doors_time": "22:00",
+  "end_date": null,
+  "free": null,
+  "genres": null,
+  "headliner": "LIMELIGHT BOXING NIGHT",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 2",
+  "sources": [
+   {
+    "key": "limelight:12091",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": null,
+  "title": "LIMELIGHT BOXING NIGHT",
+  "venue": "limelight"
+ },
  "f7238efd-0e19-41b7-8991-52bdf372b251": {
   "age_restriction": "18+",
   "date": "2027-10-07",
@@ -14744,7 +14775,7 @@
     "url": "https://www.blackboxbelfast.com/event/cqaf-theo-croker/"
    }
   ],
-  "title": "Theo Croker",
+  "title": "CQAF: Theo Croker",
   "venue": "black-box"
  },
  "f81fd92b-1b88-42a3-b5e0-335bc5096f36": {

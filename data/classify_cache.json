@@ -3667,6 +3667,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "4c14fe78ed79b725": {
+  "confidence": 0.85,
+  "genres": [
+   "Punk/Hardcore",
+   "Rock"
+  ],
+  "headliner": "PROBLEM PATTERNS",
+  "is_music": true,
+  "last_seen": "2026-12-18",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "4c19ae9b3d94b183": {
   "confidence": 0.97,
   "genres": [
@@ -4973,6 +4985,15 @@
    "Nervosa",
    "Tortured Demon"
   ]
+ },
+ "6c222cd7c32c85a4": {
+  "confidence": 0.6,
+  "genres": [],
+  "headliner": "LIMELIGHT BOXING NIGHT",
+  "is_music": false,
+  "last_seen": "2026-12-18",
+  "model": "claude-haiku-5-5",
+  "support": []
  },
  "6c537597e661c721": {
   "confidence": 0.8,
@@ -9308,6 +9329,15 @@
   ],
   "headliner": "Drew Baldridge",
   "is_music": true,
+  "last_seen": "2026-12-18",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "d1700eea893bf152": {
+  "confidence": 0.9,
+  "genres": [],
+  "headliner": "Symmetrik presents Strictly Bangerz 4th Birthday",
+  "is_music": false,
   "last_seen": "2026-12-18",
   "model": "claude-haiku-5-5",
   "support": []
