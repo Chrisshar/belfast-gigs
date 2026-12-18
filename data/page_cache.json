@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "7578",
    "7612",
    "7750",
    "6215",
@@ -1963,10 +1962,6 @@
    "event": null,
    "lastmod": "2026-04-30"
   },
-  "https://www.voodoobelfast.com/events/lights-out": {
-   "event": null,
-   "lastmod": "2025-12-17"
-  },
   "https://www.voodoobelfast.com/events/linkin-cork!": {
    "event": {
     "address": null,
@@ -2457,38 +2452,7 @@
    "lastmod": "2026-09-03"
   },
   "https://www.voodoobelfast.com/events/the-voodoo-sessions-027": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-17",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 5.0,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:the-voodoo-sessions-027",
-    "source_url": "https://www.voodoobelfast.com/events/the-voodoo-sessions-027",
-    "start_time": "20:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Eventbrite",
-      "https://www.eventbrite.co.uk/e/the-voodoo-sessions-027-tickets-2004719035601?aff=oddtdtcreator"
-     ]
-    ],
-    "title": "The Voodoo Sessions 027",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-11-11"
   },
   "https://www.voodoobelfast.com/events/the-voodoo-sessions-028": {

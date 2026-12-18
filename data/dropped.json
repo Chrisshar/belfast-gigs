@@ -708,14 +708,6 @@
  "harrison": [],
  "limelight": [
   {
-   "date": "2026-12-17",
-   "key": "limelight:8880",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "BABBA",
-   "venue": "Limelight"
-  },
-  {
    "date": "2026-12-18",
    "key": "limelight:10782",
    "reason": "source marks it as non-music",
@@ -3082,14 +3074,6 @@
   }
  ],
  "voodoo": [
-  {
-   "date": "2026-12-17",
-   "key": "voodoo:the-voodoo-sessions-027",
-   "reason": "Claude: not a gig (0.7)",
-   "stage": "not_music",
-   "title": "The Voodoo Sessions 027",
-   "venue": "Voodoo"
-  },
   {
    "date": "2027-01-14",
    "key": "voodoo:the-voodoo-sessions-028",
