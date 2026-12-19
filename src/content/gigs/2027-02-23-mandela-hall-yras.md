@@ -17,7 +17,7 @@ sources:
   key: "mandelaweb:yras-sound-out"
   url: "https://www.mandelahall.com/events/yras-sound-out"
 first_seen: "2026-12-17T12:59:16Z"
-updated_at: "2026-12-19T18:08:40Z"
+updated_at: "2026-12-19T20:15:33Z"
 classification:
   is_music: true
   confidence: 0.7
