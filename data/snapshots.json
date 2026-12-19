@@ -2133,40 +2133,6 @@
   "title": "The Mumford and Sons Story - Awake My Soul",
   "venue": "mandela-hall"
  },
- "2312f701-2ef4-4b4b-ac21-5cef8c250276": {
-  "age_restriction": null,
-  "date": "2026-12-18",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Contemporary/New Music",
-   "World"
-  ],
-  "headliner": "Ireland in Christmas Praise",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Main Auditorium",
-  "sources": [
-   {
-    "key": "ulsterhall:ireland-in-christmas-praise-6",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/ireland-in-christmas-praise-6/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/ireland-in-christmas-praise-6/"
-   }
-  ],
-  "title": "Ireland in Christmas Praise",
-  "venue": "waterfront-hall"
- },
  "2504e998-cd34-47c9-b2a8-caf3f3f638bb": {
   "age_restriction": null,
   "date": "2027-05-08",
@@ -4451,44 +4417,6 @@
   "title": "New Step",
   "venue": "oh-yeah"
  },
- "4b7f9a0b-da7e-4430-a1fc-a557343294c4": {
-  "age_restriction": "18+",
-  "date": "2026-12-18",
-  "doors_time": "19:30",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Rock"
-  ],
-  "headliner": "The Rapparees",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 1",
-  "sources": [
-   {
-    "key": "limelight:11446",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.co.uk/the-rapparees-tickets/artist/2198814"
-   },
-   {
-    "source": "therapparees.ie",
-    "url": "https://www.therapparees.ie/poguestribute"
-   }
-  ],
-  "title": "The Rapparees",
-  "venue": "limelight"
- },
  "4b92d2f9-5691-4764-9240-08a87afea5c9": {
   "age_restriction": null,
   "date": "2027-03-01",
@@ -4688,40 +4616,6 @@
   ],
   "title": "The Rare Occasions",
   "venue": "limelight"
- },
- "4efce058-5055-4264-b81d-fd78367c65d4": {
-  "age_restriction": null,
-  "date": "2026-12-18",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Country/Americana"
-  ],
-  "headliner": "All the Best: A John Prine Christmas",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 25.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "crescent:all-the-best-a-john-prine-christmas",
-    "name": "crescent",
-    "url": "https://www.crescentarts.org/events/music-and-drama/gig/all-the-best-a-john-prine-christmas"
-   }
-  ],
-  "start_time": "20:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Crescent Arts Centre",
-    "url": "https://www.crescentarts.org/events/music-and-drama/gig/all-the-best-a-john-prine-christmas"
-   }
-  ],
-  "title": "All the Best: A John Prine Christmas",
-  "venue": "crescent-arts-centre"
  },
  "50e00f93-918f-41fa-9fa0-8c5fa84d3357": {
   "age_restriction": null,
@@ -8186,39 +8080,6 @@
   "title": "Kila & Brass",
   "venue": "mandela-hall"
  },
- "8c10524e-52ed-4807-99b9-7529c6ff33bf": {
-  "age_restriction": null,
-  "date": "2026-12-18",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter"
-  ],
-  "headliner": "Mark Hegan",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": 10.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "voodoo:mark-hegan",
-    "name": "voodoo",
-    "url": "https://www.voodoobelfast.com/events/mark-hegan"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.co.uk/e/mark-hegan-ep-launch-voodoo-belfast-tickets-1993932938093?aff=ebdsoporgprofile"
-   }
-  ],
-  "title": "Mark Hegan",
-  "venue": "voodoo"
- },
  "8c41771c-2eb1-46cc-8f2d-cc0f2ee126b7": {
   "age_restriction": null,
   "date": "2027-05-01",
@@ -9763,39 +9624,6 @@
   ],
   "title": "Ned Evett",
   "venue": "crescent-arts-centre"
- },
- "aa439db9-9dec-4e0a-b170-6403e2020efd": {
-  "age_restriction": null,
-  "date": "2026-12-18",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter",
-   "Country/Americana"
-  ],
-  "headliner": "Niall McNamee",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "usc:event_1lIDbNRI9sw9qVuarr9Ts",
-    "name": "usc"
-   }
-  ],
-  "start_time": "19:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Skiddle",
-    "url": "https://www.skiddle.com/whats-on/Belfast/Ulster-Sports-Club/Niall-McNamee---Limited-Edition-Tour/42729505/"
-   }
-  ],
-  "title": "Niall McNamee - Limited Edition Tour",
-  "venue": "ulster-sports-club"
  },
  "aa834399-8439-4b57-be75-3f7cecc63c1f": {
   "age_restriction": null,
@@ -11350,43 +11178,6 @@
   "title": "Dubliner The Legend of Luke Kelly Story",
   "venue": "ulster-hall"
  },
- "bddbb6f0-5f11-4938-9174-74e014fe35b4": {
-  "age_restriction": "18+ / SEATED SHOW",
-  "date": "2026-12-18",
-  "doors_time": "19:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter",
-   "Folk/Trad"
-  ],
-  "headliner": "Garron Noone",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "limelight:11424",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": [
-   "Alan Clarke",
-   "Grace Killeen"
-  ],
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/artist/5448487?venueId=461708"
-   }
-  ],
-  "title": "Garron Noone",
-  "venue": "telegraph-building"
- },
  "be6fb35e-d204-48cd-80ca-7a0ef7219ba3": {
   "age_restriction": null,
   "date": "2027-06-30",
@@ -12134,40 +11925,6 @@
   "tickets": null,
   "title": "The Jazz Room",
   "venue": "belfast-empire"
- },
- "c89777c4-7e52-44af-be81-d2a584bf9541": {
-  "age_restriction": null,
-  "date": "2026-12-18",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "World"
-  ],
-  "headliner": "Duozouk",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "harrison:ma3uvtwnt34o9ants2odyofpqnp4ut",
-    "name": "harrison",
-    "url": "https://www.chambersofdistinction.com/unified-calendar/ma3uvtwnt34o9ants2odyofpqnp4ut"
-   }
-  ],
-  "start_time": "20:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Eventbrite",
-    "url": "https://www.eventbrite.com/e/duozouk-live-at-mckowski-cafe-tickets-2002303389338"
-   }
-  ],
-  "title": "Duozouk",
-  "venue": "the-harrison"
  },
  "c8c64dbf-8d75-48d7-baf4-376dc7577ace": {
   "age_restriction": null,
@@ -13220,43 +12977,6 @@
   "title": "CHSQ 2027 - Stiff Little Fingers",
   "venue": "custom-house-square"
  },
- "df9be19c-9766-4b19-b20a-b587a41b062c": {
-  "age_restriction": null,
-  "date": "2026-12-18",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Electronic",
-   "Indie/Alternative"
-  ],
-  "headliner": "Supervoid",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ohyeah:181226",
-    "name": "ohyeah",
-    "url": "https://www.ohyeahbelfast.com/events/181226"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": [
-   "Winter",
-   "Quiet Neighbours"
-  ],
-  "tickets": [
-   {
-    "source": "Oh Yeah",
-    "url": "https://www.ohyeahbelfast.com/events/181226"
-   }
-  ],
-  "title": "Supervoid Live with Winter and Special Guests Quiet Neighbours",
-  "venue": "oh-yeah"
- },
  "e14e5cc8-d231-4c3b-ad6b-171a653ea12d": {
   "age_restriction": "18+",
   "date": "2027-06-05",
@@ -13767,40 +13487,6 @@
   ],
   "title": "Elvana",
   "venue": "mandela-hall"
- },
- "ec4435ff-7080-4b41-85fe-f98fee19da87": {
-  "age_restriction": null,
-  "date": "2026-12-18",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Rock"
-  ],
-  "headliner": "Raised on Rock",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 15.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "empire:raised-on-rock-merry-riffmas",
-    "name": "empire",
-    "url": "https://www.thebelfastempire.com/music-hall/raised-on-rock-merry-riffmas/"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Ticketmaster",
-    "url": "https://www.ticketmaster.ie/raised-on-rock-merry-riffmas-belfast-18-12-2026/event/380064C3B3482676"
-   }
-  ],
-  "title": "Raised on Rock",
-  "venue": "belfast-empire"
  },
  "ed185824-971f-4762-8d39-86ffdfaf79e9": {
   "age_restriction": null,
@@ -14959,40 +14645,6 @@
   "title": "Remembering Joe Dolan",
   "venue": "ulster-hall"
  },
- "fa85ced5-6e99-4a67-b4b6-37394c3a7bb6": {
-  "age_restriction": null,
-  "date": "2026-12-18",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Indie/Alternative",
-   "Pop"
-  ],
-  "headliner": "Velvet Moon",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": 10.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "voodoo:velvet-moon",
-    "name": "voodoo",
-    "url": "https://www.voodoobelfast.com/events/velvet-moon"
-   }
-  ],
-  "start_time": "22:00",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Skiddle",
-    "url": "https://www.skiddle.com/whats-on/Belfast/Voodoo-Belfast/Velvet-Moon/43231572/"
-   }
-  ],
-  "title": "Velvet Moon",
-  "venue": "voodoo"
- },
  "fab5839e-c5aa-4030-8206-15a2f629254a": {
   "age_restriction": null,
   "date": "2027-11-11",
@@ -15154,39 +14806,6 @@
    }
   ],
   "title": "Treaty Oak Revival",
-  "venue": "ulster-hall"
- },
- "fdd3db53-0cc1-40cf-a6df-79870ef52913": {
-  "age_restriction": null,
-  "date": "2026-12-18",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Singer-Songwriter"
-  ],
-  "headliner": "Colin Graham",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:colin-graham",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/colin-graham/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/colin-graham/"
-   }
-  ],
-  "title": "Colin Graham",
   "venue": "ulster-hall"
  },
  "fe110dea-c620-4c5c-9945-003b32313da7": {

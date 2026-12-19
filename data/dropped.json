@@ -1,22 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-18",
-   "key": "blackbox:home-alone-the-musical-comedy",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Home Alone: The Musical Comedy",
-   "venue": "Black Box"
-  },
-  {
-   "date": "2026-12-18",
-   "key": "blackbox:the-incredibly-strange-creatures-who-stopped-living-and-became-mixed-up-zombies-131",
-   "reason": "Claude: not a gig (0.7)",
-   "stage": "not_music",
-   "title": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed Up Zombies",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-19",
    "key": "blackbox:kill-your-darlings-40",
    "reason": "source marks it as non-music",
@@ -70,6 +54,14 @@
    "reason": "Claude: not a gig (0.95)",
    "stage": "not_music",
    "title": "New Year’s Eve Afternoon Comedy Double Bill (3.30PM SHOW)",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "blackbox:best-of-3-saturday-comedy-5",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Best of 3 Saturday Comedy",
    "venue": "Black Box"
   },
   {
@@ -369,11 +361,35 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-02-07",
+   "key": "blackbox:belfast-street-art-walking-tour-169",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-02-10",
    "key": "blackbox:midweek-magic-club-31",
    "reason": "Claude: not a gig (0.6)",
    "stage": "not_music",
    "title": "Midweek Magic Club",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-02-13",
+   "key": "blackbox:best-of-3-saturday-comedy-16",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Best of 3 Saturday Comedy",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-02-14",
+   "key": "blackbox:belfast-street-art-walking-tour-178",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
    "venue": "Black Box"
   },
   {
@@ -418,6 +434,14 @@
   },
   {
    "date": "2027-02-21",
+   "key": "blackbox:belfast-street-art-walking-tour-179",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-02-21",
    "key": "blackbox:nisf-the-forgotten-history-of-homosexuality-and-science-in-northern-ireland",
    "reason": "source marks it as non-music",
    "stage": "not_music",
@@ -441,11 +465,35 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-02-28",
+   "key": "blackbox:belfast-street-art-walking-tour-180",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-03-03",
    "key": "blackbox:filippo-spreafico-italian-rhapsody",
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Filippo Spreafico: Italian Rhapsody",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-03-06",
+   "key": "blackbox:best-of-3-saturday-comedy-17",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Best of 3 Saturday Comedy",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-03-07",
+   "key": "blackbox:belfast-street-art-walking-tour-181",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
    "venue": "Black Box"
   },
   {
@@ -465,6 +513,54 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-03-14",
+   "key": "blackbox:belfast-street-art-walking-tour-182",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-03-21",
+   "key": "blackbox:belfast-street-art-walking-tour-183",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-03-28",
+   "key": "blackbox:belfast-street-art-walking-tour-184",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-04-03",
+   "key": "blackbox:best-of-3-saturday-comedy-18",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Best of 3 Saturday Comedy",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-04-04",
+   "key": "blackbox:belfast-street-art-walking-tour-185",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-04-11",
+   "key": "blackbox:belfast-street-art-walking-tour-186",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-04-11",
    "key": "blackbox:grace-mulvey-gigantica",
    "reason": "source marks it as non-music",
@@ -481,6 +577,14 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-04-18",
+   "key": "blackbox:belfast-street-art-walking-tour-187",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-04-22",
    "key": "blackbox:lawrence-chaney-weight-a-minute",
    "reason": "source marks it as non-music",
@@ -494,6 +598,22 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "John Robertson: The Dark Room",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-04-25",
+   "key": "blackbox:belfast-street-art-walking-tour-188",
+   "reason": "Claude: not a gig (0.98)",
+   "stage": "not_music",
+   "title": "Belfast Street Art Walking Tour",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-05-01",
+   "key": "blackbox:best-of-3-saturday-comedy-19",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Best of 3 Saturday Comedy",
    "venue": "Black Box"
   },
   {
@@ -747,14 +867,6 @@
  ],
  "harrison": [],
  "limelight": [
-  {
-   "date": "2026-12-18",
-   "key": "limelight:10782",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "The Sensational David Bowie Tribute",
-   "venue": "Limelight"
-  },
   {
    "date": "2026-12-19",
    "key": "limelight:12013",

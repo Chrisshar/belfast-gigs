@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "7244",
    "7805",
    "7578",
    "7612",
@@ -1957,10 +1956,6 @@
    },
    "lastmod": "2026-10-15"
   },
-  "https://www.voodoobelfast.com/events/lesbian-bed-death": {
-   "event": null,
-   "lastmod": "2025-12-18"
-  },
   "https://www.voodoobelfast.com/events/life-is-loud": {
    "event": null,
    "lastmod": "2026-04-30"
@@ -2033,38 +2028,7 @@
    "lastmod": "2026-01-14"
   },
   "https://www.voodoobelfast.com/events/mark-hegan": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-18",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 10.0,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:mark-hegan",
-    "source_url": "https://www.voodoobelfast.com/events/mark-hegan",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Eventbrite",
-      "https://www.eventbrite.co.uk/e/mark-hegan-ep-launch-voodoo-belfast-tickets-1993932938093?aff=ebdsoporgprofile"
-     ]
-    ],
-    "title": "Mark Hegan",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-11-26"
   },
   "https://www.voodoobelfast.com/events/martina-and-the-moons": {
@@ -2544,38 +2508,7 @@
    "lastmod": "2026-09-30"
   },
   "https://www.voodoobelfast.com/events/velvet-moon": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-18",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 10.0,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:velvet-moon",
-    "source_url": "https://www.voodoobelfast.com/events/velvet-moon",
-    "start_time": "22:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Skiddle",
-      "https://www.skiddle.com/whats-on/Belfast/Voodoo-Belfast/Velvet-Moon/43231572/"
-     ]
-    ],
-    "title": "Velvet Moon",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-12-02"
   },
   "https://www.voodoobelfast.com/events/vnvnation": {
