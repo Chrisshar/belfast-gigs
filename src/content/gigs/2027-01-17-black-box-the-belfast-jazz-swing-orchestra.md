@@ -17,7 +17,7 @@ sources:
   key: "blackbox:cqaf-the-belfast-jazz-swing-orchestra"
   url: "https://www.blackboxbelfast.com/event/cqaf-the-belfast-jazz-swing-orchestra/"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-12-19T12:00:24Z"
+updated_at: "2026-12-19T18:08:40Z"
 classification:
   is_music: true
   confidence: 0.7
