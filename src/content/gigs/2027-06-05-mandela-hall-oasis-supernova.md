@@ -18,7 +18,7 @@ sources:
   key: "mandelaweb:oasis-supernova"
   url: "https://www.mandelahall.com/events/oasis-supernova"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-12-19T07:08:44Z"
+updated_at: "2026-12-19T12:00:24Z"
 backfill: true
 classification:
   is_music: true

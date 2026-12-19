@@ -17,7 +17,7 @@ sources:
   key: "blackbox:high-fade"
   url: "https://www.blackboxbelfast.com/event/high-fade/"
 first_seen: "2026-12-12T18:08:24Z"
-updated_at: "2026-12-19T07:08:44Z"
+updated_at: "2026-12-19T12:00:24Z"
 classification:
   is_music: true
   confidence: 0.9
