@@ -2143,22 +2143,6 @@
  ],
  "ulsterhall": [
   {
-   "date": "2026-12-20",
-   "key": "ulsterhall:carl-frampton",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Carl Frampton: Live in Conversation",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2026-12-20",
-   "key": "ulsterhall:the-magic-of-christmas-6",
-   "reason": "Claude: not a gig (0.95)",
-   "stage": "not_music",
-   "title": "Ulster Orchestra: The Magic Of Christmas",
-   "venue": "Waterfront Hall"
-  },
-  {
    "date": "2026-12-29",
    "key": "ulsterhall:an-enchanted-betwixtmas",
    "reason": "source marks it as non-music",
@@ -2576,6 +2560,14 @@
   },
   {
    "date": "2027-05-21",
+   "key": "ulsterhall:eric-and-ern",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Eric and Ern",
+   "venue": "Waterfront Hall"
+  },
+  {
+   "date": "2027-05-21",
    "key": "ulsterhall:the-rite-of-spring",
    "reason": "Claude: not a gig (0.95)",
    "stage": "not_music",
@@ -2796,102 +2788,6 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-11-30",
-   "key": "ulsterhall:hannah-fry-come-fry-with-me",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Hannah Fry",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-12-05",
-   "key": "ulsterhall:chris-mccausland",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Chris McCausland",
    "venue": "Waterfront Hall"
   },
   {
