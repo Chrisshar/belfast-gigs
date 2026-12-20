@@ -7,6 +7,7 @@ date: "2027-06-22"
 start_time: "19:00"
 price_min: 27.5
 status: "on_sale"
+age_restriction: "18+"
 genres:
 - "Indie/Alternative"
 - "Rock"
@@ -23,7 +24,7 @@ sources:
   key: "mandelaweb:wednesday"
   url: "https://www.mandelahall.com/events/wednesday"
 first_seen: "2026-11-18T15:38:15Z"
-updated_at: "2026-12-18T12:41:45Z"
+updated_at: "2026-12-20T07:08:37Z"
 classification:
   is_music: true
   confidence: 0.95

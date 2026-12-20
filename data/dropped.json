@@ -1,14 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-19",
-   "key": "blackbox:kill-your-darlings-40",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Kill Your Darlings",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-20",
    "key": "blackbox:belfast-street-art-walking-tour-172",
    "reason": "Claude: not a gig (0.98)",
@@ -793,14 +785,6 @@
  "duncairn": [],
  "empire": [
   {
-   "date": "2026-12-19",
-   "key": "empire:pleasuredome-80s-90s-christmas-crackers-part2-2-2",
-   "reason": "blocked by overrides.yaml",
-   "stage": "blocked",
-   "title": "PLEASUREDOME 80’s / 90’s CHRISTMAS CRACKERS",
-   "venue": "The Belfast Empire Music Hall"
-  },
-  {
    "date": "2026-12-22",
    "key": "empire:the-empire-laughs-back-comedy-club-13",
    "reason": "Claude: not a gig (0.97)",
@@ -867,14 +851,6 @@
  ],
  "harrison": [],
  "limelight": [
-  {
-   "date": "2026-12-19",
-   "key": "limelight:12013",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "BABBA 21+ -- XMAS SPECIAL",
-   "venue": "Limelight"
-  },
   {
    "date": "2026-12-23",
    "key": "limelight:9810",
@@ -2062,14 +2038,6 @@
  ],
  "mandela": [
   {
-   "date": "2026-12-19",
-   "key": "mandela:141078275",
-   "reason": "Claude: not a gig (0.95)",
-   "stage": "not_music",
-   "title": "RIot! National Emo Day Clubnight",
-   "venue": "The Union Bar"
-  },
-  {
    "date": "2027-02-06",
    "key": "mandela:141412582",
    "reason": "source marks it as non-music",
@@ -2271,14 +2239,6 @@
    "venue": "Waterfront Hall"
   },
   {
-   "date": "2027-02-06",
-   "key": "ulsterhall:symphonic-symphonies",
-   "reason": "Claude: not a gig (0.93)",
-   "stage": "not_music",
-   "title": "Ulster Orchestra: Symphonic Smash Hits",
-   "venue": "Waterfront Hall"
-  },
-  {
    "date": "2027-02-12",
    "key": "ulsterhall:andrew-ryan-honest-capacity-2",
    "reason": "source marks it as non-music",
@@ -2332,6 +2292,14 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Adam Kay",
+   "venue": "Ulster Hall"
+  },
+  {
+   "date": "2027-02-24",
+   "key": "ulsterhall:gary-delaney-gary-on-laughing",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Gary Delaney",
    "venue": "Ulster Hall"
   },
   {
@@ -2405,14 +2373,6 @@
    "stage": "not_music",
    "title": "Ulster Orchestra: Live Film Experience",
    "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-03-07",
-   "key": "ulsterhall:ni-legends",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Live in Conversation: NI Football Legends",
-   "venue": "Ulster Hall"
   },
   {
    "date": "2027-03-07",
@@ -2820,6 +2780,14 @@
    "reason": "source marks it as non-music",
    "stage": "not_music",
    "title": "Cinderella - Schools Performances",
+   "venue": "Waterfront Hall"
+  },
+  {
+   "date": "2027-11-28",
+   "key": "ulsterhall:monty-don",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Monty Don: Growing Up",
    "venue": "Waterfront Hall"
   },
   {

@@ -1,7 +1,6 @@
 {
  "empire": {
   "hidden_ids": [
-   "7805",
    "7578",
    "7612",
    "7750",
@@ -781,41 +780,6 @@
      ]
     ],
     "title": "Mo Gilligan",
-    "venue_name": "Mandela Hall"
-   },
-   "lastmod": "2026-11-11"
-  },
-  "https://www.mandelahall.com/events/national-emo-day-belfast": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-19",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": 15.0,
-    "room": null,
-    "source": "mandelaweb",
-    "source_key": "mandelaweb:national-emo-day-belfast",
-    "source_url": "https://www.mandelahall.com/events/national-emo-day-belfast",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "Mandela Hall",
-      "https://www.mandelahall.com/events/national-emo-day-belfast"
-     ]
-    ],
-    "title": "RIOT! Presents: Paramór",
     "venue_name": "Mandela Hall"
    },
    "lastmod": "2026-11-11"
@@ -1831,38 +1795,7 @@
    "lastmod": "2026-09-30"
   },
   "https://www.voodoobelfast.com/events/hex-appeal": {
-   "event": {
-    "address": null,
-    "age_restriction": null,
-    "attraction_key": null,
-    "backfill": false,
-    "categories": [],
-    "date": "2026-12-19",
-    "doors_time": null,
-    "end_date": null,
-    "free": false,
-    "headliner": null,
-    "is_music_hint": null,
-    "lat": null,
-    "lng": null,
-    "price_max": null,
-    "price_min": null,
-    "room": null,
-    "source": "voodoo",
-    "source_key": "voodoo:hex-appeal",
-    "source_url": "https://www.voodoobelfast.com/events/hex-appeal",
-    "start_time": "19:00",
-    "status": "on_sale",
-    "support": [],
-    "tickets": [
-     [
-      "TicketSource",
-      "https://www.ticketsource.com/hex-appeal/hex-appeal-cabaret/2026-12-19/19:00/t-kdpeega"
-     ]
-    ],
-    "title": "Hex Appeal",
-    "venue_name": "Voodoo"
-   },
+   "event": null,
    "lastmod": "2026-11-26"
   },
   "https://www.voodoobelfast.com/events/hex-club": {

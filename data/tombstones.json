@@ -20,26 +20,6 @@
   "reason": "deleted"
  },
  {
-  "id": "2e0a688e-236a-4e0b-afbc-4ad7d1c0512c",
-  "keys": [
-   "mandela:118000219"
-  ],
-  "fingerprint": "qub-su|2026-12-19|riot national emo day with paramor irelands top paramore tribute",
-  "date": "2026-12-19",
-  "reason": "deleted"
- },
- {
-  "id": "f445b086-48ba-4988-b1b4-a3eb9c5dc833",
-  "keys": [
-   "empire:pleasuredome-80s-90s-christmas-crackers-part2-2-2"
-  ],
-  "fingerprint": "belfast-empire|2026-12-19|pleasuredome 80s 90s christmas crackers",
-  "date": "2026-12-19",
-  "first_seen": "2026-10-26T21:39:04Z",
-  "backfill": false,
-  "reason": "reclassified"
- },
- {
   "id": "2ac83397-cc66-4a5f-be94-4a1c393cf8f9",
   "keys": [
    "empire:pleasuredome-80s"
