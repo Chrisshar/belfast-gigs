@@ -2576,22 +2576,6 @@
   },
   {
    "date": "2027-05-21",
-   "key": "ulsterhall:eric-and-ern",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Eric and Ern",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-05-21",
-   "key": "ulsterhall:eric-and-ern",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Eric and Ern",
-   "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2027-05-21",
    "key": "ulsterhall:the-rite-of-spring",
    "reason": "Claude: not a gig (0.95)",
    "stage": "not_music",
