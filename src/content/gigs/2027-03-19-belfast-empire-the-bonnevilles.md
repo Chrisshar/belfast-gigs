@@ -18,7 +18,7 @@ sources:
   key: "empire:the-bonnevilles"
   url: "https://www.thebelfastempire.com/music-hall/the-bonnevilles/"
 first_seen: "2026-12-04T18:08:24Z"
-updated_at: "2026-12-20T07:08:37Z"
+updated_at: "2026-12-20T12:10:51Z"
 classification:
   is_music: true
   confidence: 0.9
