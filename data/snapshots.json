@@ -13654,6 +13654,10 @@
    {
     "source": "signup.belsonic.com",
     "url": "https://signup.belsonic.com/presale-farmers-bash"
+   },
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/the-farmers-bash-07-08-2027/event/3800658BD5142EBA"
    }
   ],
   "title": "CHSQ 2027 - Farmer's Bash",
@@ -14146,7 +14150,7 @@
     "url": "https://www.blackboxbelfast.com/event/cqaf-theo-croker/"
    }
   ],
-  "title": "Theo Croker",
+  "title": "CQAF: Theo Croker",
   "venue": "black-box"
  },
  "f81fd92b-1b88-42a3-b5e0-335bc5096f36": {

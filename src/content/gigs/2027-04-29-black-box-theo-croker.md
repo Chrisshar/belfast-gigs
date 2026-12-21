@@ -1,6 +1,6 @@
 ---
 id: "f7abee13-fd18-4fbb-98b3-b15f1589b6ee"
-title: "Theo Croker"
+title: "CQAF: Theo Croker"
 headliner: "Theo Croker"
 venue: "black-box"
 date: "2027-04-29"
@@ -22,7 +22,7 @@ sources:
   key: "blackbox:cqaf-theo-croker"
   url: "https://www.blackboxbelfast.com/event/cqaf-theo-croker/"
 first_seen: "2026-12-11T18:08:52Z"
-updated_at: "2026-12-21T15:12:47Z"
+updated_at: "2026-12-21T18:08:42Z"
 classification:
   is_music: true
   confidence: 0.9
