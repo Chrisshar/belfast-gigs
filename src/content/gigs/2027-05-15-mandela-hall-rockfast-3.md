@@ -17,7 +17,7 @@ sources:
   key: "mandelaweb:rockfast-3"
   url: "https://www.mandelahall.com/events/rockfast-3"
 first_seen: "2026-11-04T14:29:37Z"
-updated_at: "2026-12-20T20:34:38Z"
+updated_at: "2026-12-21T07:08:43Z"
 classification:
   is_music: true
   confidence: 0.6

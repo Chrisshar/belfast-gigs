@@ -1,14 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-20",
-   "key": "blackbox:belfast-street-art-walking-tour-172",
-   "reason": "Claude: not a gig (0.98)",
-   "stage": "not_music",
-   "title": "Belfast Street Art Walking Tour",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-21",
    "key": "blackbox:magpie-comedy-a-musical-nativity",
    "reason": "source marks it as non-music",
@@ -2117,14 +2109,6 @@
  ],
  "ohyeah": [
   {
-   "date": "2026-12-20",
-   "key": "ohyeah:201226",
-   "reason": "Claude: not a gig (0.8)",
-   "stage": "not_music",
-   "title": "Jingle Belles: A Cabaret Christmas Spectacular!",
-   "venue": "Oh Yeah Music Centre"
-  },
-  {
    "date": "2027-02-06",
    "key": "ohyeah:060227",
    "reason": "source marks it as non-music",
@@ -2968,14 +2952,6 @@
   }
  ],
  "usc": [
-  {
-   "date": "2026-12-20",
-   "key": "usc:event_paK6TKKEzCaS1uGfdIbkp",
-   "reason": "Claude: not a gig (0.6)",
-   "stage": "not_music",
-   "title": "Smashing Buttons Xmas Selection Box",
-   "venue": "Ulster Sports Club"
-  },
   {
    "date": "2026-12-22",
    "key": "usc:event_Z1coHQjTrldYKWPX569VN",
