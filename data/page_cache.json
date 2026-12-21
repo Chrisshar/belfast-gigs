@@ -1242,6 +1242,45 @@
    },
    "lastmod": "2026-11-11"
   },
+  "https://www.mandelahall.com/events/the-rock-anthems-show-nothing-but-a-good-time": {
+   "event": {
+    "address": null,
+    "age_restriction": null,
+    "attraction_key": null,
+    "backfill": false,
+    "categories": [],
+    "date": "2028-03-04",
+    "doors_time": null,
+    "end_date": null,
+    "free": false,
+    "headliner": null,
+    "is_music_hint": null,
+    "lat": null,
+    "lng": null,
+    "price_max": null,
+    "price_min": 28.0,
+    "room": null,
+    "source": "mandelaweb",
+    "source_key": "mandelaweb:the-rock-anthems-show-nothing-but-a-good-time",
+    "source_url": "https://www.mandelahall.com/events/the-rock-anthems-show-nothing-but-a-good-time",
+    "start_time": "19:00",
+    "status": "on_sale",
+    "support": [],
+    "tickets": [
+     [
+      "Mandela Hall",
+      "https://www.mandelahall.com/events/the-rock-anthems-show-nothing-but-a-good-time"
+     ]
+    ],
+    "title": "The Rock Anthems Show - Nothing but a Good Time",
+    "venue_name": "Mandela Hall"
+   },
+   "lastmod": "2026-12-21"
+  },
+  "https://www.mandelahall.com/events/tim-mcgarry": {
+   "event": null,
+   "lastmod": "2026-12-18"
+  },
   "https://www.mandelahall.com/events/tindersticks": {
    "event": {
     "address": null,
@@ -1333,7 +1372,7 @@
     "source": "mandelaweb",
     "source_key": "mandelaweb:yras-sound-out",
     "source_url": "https://www.mandelahall.com/events/yras-sound-out",
-    "start_time": "18:00",
+    "start_time": "18:30",
     "status": "on_sale",
     "support": [],
     "tickets": [
@@ -1345,7 +1384,7 @@
     "title": "YRAS - Sound Out",
     "venue_name": "Mandela Hall"
    },
-   "lastmod": "2026-12-17"
+   "lastmod": "2026-12-21"
   },
   "https://www.mandelahall.com/events/zebrahead": {
    "event": {

@@ -17,7 +17,7 @@ sources:
   key: "deershead:guinness-blues-cafe-grand-camaros"
   url: "https://www.thedeersheadbelfast.com/whats-on/guinness-blues-cafe-grand-camaros/"
 first_seen: "2026-11-20T15:26:02Z"
-updated_at: "2026-12-21T07:08:43Z"
+updated_at: "2026-12-21T15:12:47Z"
 classification:
   is_music: true
   confidence: 0.9

@@ -1,13 +1,13 @@
 ---
 id: "7f59d594-fc8e-4c51-b514-5635f0655e51"
-title: "PROBLEM PATTERNS"
-headliner: "PROBLEM PATTERNS"
+title: "Problem Patterns"
+headliner: "Problem Patterns"
 venue: "limelight"
 room: "Limelight 2"
 date: "2027-03-06"
 doors_time: "19:00"
 status: "on_sale"
-age_restriction: "/ 18+"
+age_restriction: "18+"
 genres:
 - "Punk/Hardcore"
 - "Rock"
@@ -19,7 +19,7 @@ sources:
   key: "limelight:12090"
   url: "https://www.limelightbelfast.com/"
 first_seen: "2026-12-18T18:08:39Z"
-updated_at: "2026-12-18T18:08:39Z"
+updated_at: "2026-12-21T15:12:47Z"
 classification:
   is_music: true
   confidence: 0.9

@@ -18,7 +18,7 @@ sources:
   key: "empire:the-adventures-4"
   url: "https://www.thebelfastempire.com/music-hall/the-adventures-4/"
 first_seen: "2026-12-09T18:09:04Z"
-updated_at: "2026-12-21T07:08:43Z"
+updated_at: "2026-12-21T15:12:47Z"
 classification:
   is_music: true
   confidence: 0.9

@@ -18,7 +18,7 @@ sources:
   key: "empire:robert-arkins-commitments-2"
   url: "https://www.thebelfastempire.com/music-hall/robert-arkins-commitments-2/"
 first_seen: "2026-11-09T16:15:01Z"
-updated_at: "2026-12-21T07:08:43Z"
+updated_at: "2026-12-21T15:12:47Z"
 classification:
   is_music: true
   confidence: 0.9

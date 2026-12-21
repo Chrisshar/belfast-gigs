@@ -4,7 +4,7 @@ title: "YRAS - Sound Out"
 headliner: "YRAS"
 venue: "mandela-hall"
 date: "2027-02-23"
-start_time: "18:00"
+start_time: "18:30"
 price_min: 39
 status: "on_sale"
 genres:
@@ -17,7 +17,7 @@ sources:
   key: "mandelaweb:yras-sound-out"
   url: "https://www.mandelahall.com/events/yras-sound-out"
 first_seen: "2026-12-17T12:59:16Z"
-updated_at: "2026-12-21T07:08:43Z"
+updated_at: "2026-12-21T15:12:47Z"
 classification:
   is_music: true
   confidence: 0.7

@@ -3974,7 +3974,7 @@
     "url": "https://www.mandelahall.com/events/yras-sound-out"
    }
   ],
-  "start_time": "18:00",
+  "start_time": "18:30",
   "status": "on_sale",
   "support": null,
   "tickets": [
@@ -6196,6 +6196,39 @@
   "title": "Summer Series - The 30+ Club",
   "venue": "custom-house-square"
  },
+ "6e14b79b-b3b1-4eb0-acbd-c32a6eb9751f": {
+  "age_restriction": "18+",
+  "date": "2027-02-27",
+  "doors_time": "22:00",
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Electronic"
+  ],
+  "headliner": "Symmetrik pres. Bangerz 4th Birthday",
+  "needs_review": true,
+  "price_max": null,
+  "price_min": null,
+  "room": "Limelight 1",
+  "sources": [
+   {
+    "key": "limelight:12092",
+    "name": "limelight",
+    "url": "https://www.limelightbelfast.com/"
+   }
+  ],
+  "start_time": null,
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Glistrr",
+    "url": "https://www.glistrr.com/events/e/symmetrik-presents-strictly-bangerz-4th-birthday-3090-143"
+   }
+  ],
+  "title": "Symmetrik pres. Bangerz 4th Birthday",
+  "venue": "limelight"
+ },
  "6e887ebf-1ffa-4c89-9049-0bb4ab093b61": {
   "age_restriction": null,
   "date": "2027-02-12",
@@ -7013,7 +7046,7 @@
   "venue": "limelight"
  },
  "7f59d594-fc8e-4c51-b514-5635f0655e51": {
-  "age_restriction": "/ 18+",
+  "age_restriction": "18+",
   "date": "2027-03-06",
   "doors_time": "19:00",
   "end_date": null,
@@ -7022,7 +7055,7 @@
    "Punk/Hardcore",
    "Rock"
   ],
-  "headliner": "PROBLEM PATTERNS",
+  "headliner": "Problem Patterns",
   "needs_review": null,
   "price_max": null,
   "price_min": null,
@@ -7043,7 +7076,7 @@
     "url": "https://www.universe.com/events/problem-patterns-tickets-0GHFY4?ref=ticketmaster"
    }
   ],
-  "title": "PROBLEM PATTERNS",
+  "title": "Problem Patterns",
   "venue": "limelight"
  },
  "7fab5ca7-01f4-40a2-9d6c-581c064a5511": {
@@ -14113,7 +14146,7 @@
     "url": "https://www.blackboxbelfast.com/event/cqaf-theo-croker/"
    }
   ],
-  "title": "CQAF: Theo Croker",
+  "title": "Theo Croker",
   "venue": "black-box"
  },
  "f81fd92b-1b88-42a3-b5e0-335bc5096f36": {

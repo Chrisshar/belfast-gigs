@@ -972,6 +972,14 @@
    "venue": "Limelight"
   },
   {
+   "date": "2027-01-29",
+   "key": "limelight:12094",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "No Scrubs",
+   "venue": "Limelight"
+  },
+  {
    "date": "2027-01-30",
    "key": "limelight:11869",
    "reason": "source marks it as non-music",
@@ -1173,6 +1181,14 @@
   },
   {
    "date": "2027-02-26",
+   "key": "limelight:12095",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "GLEE NIGHT",
+   "venue": "Limelight"
+  },
+  {
+   "date": "2027-02-26",
    "key": "limelight:12011",
    "reason": "source marks it as non-music",
    "stage": "not_music",
@@ -1186,14 +1202,6 @@
    "stage": "not_music",
    "title": "30+ Club",
    "venue": "Limelight"
-  },
-  {
-   "date": "2027-02-27",
-   "key": "limelight:12092",
-   "reason": "Claude: not a gig (0.9)",
-   "stage": "not_music",
-   "title": "Symmetrik presents Strictly Bangerz 4th Birthday",
-   "venue": "Limelight 1"
   },
   {
    "date": "2027-03-03",
@@ -2094,6 +2102,14 @@
    "stage": "not_music",
    "title": "Ruby Wax",
    "venue": "Mandela Hall"
+  },
+  {
+   "date": "2028-03-04",
+   "key": "mandelaweb:the-rock-anthems-show-nothing-but-a-good-time",
+   "reason": "Claude: not a gig (0.8)",
+   "stage": "not_music",
+   "title": "The Rock Anthems Show - Nothing but a Good Time",
+   "venue": "Mandela Hall"
   }
  ],
  "movingon": [],
@@ -2357,6 +2373,14 @@
    "stage": "not_music",
    "title": "Bach St Matthew Passion",
    "venue": "Ulster Hall"
+  },
+  {
+   "date": "2027-03-10",
+   "key": "ulsterhall:the-sofia-city-ballet",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "The Sofia City Ballet",
+   "venue": "Waterfront Hall"
   },
   {
    "date": "2027-03-10",
