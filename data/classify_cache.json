@@ -2447,6 +2447,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "2f39c1fb0eb9f401": {
+  "confidence": 0.4,
+  "genres": [
+   "Singer-Songwriter"
+  ],
+  "headliner": "Colin Graham",
+  "is_music": true,
+  "last_seen": "2026-12-22",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "2f6b6b6dbe12d793": {
   "confidence": 0.8,
   "genres": [],
@@ -5994,6 +6005,15 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "828e59d068d05128": {
+  "confidence": 0.85,
+  "genres": [],
+  "headliner": "Inside Moves Xmas Party",
+  "is_music": false,
+  "last_seen": "2026-12-22",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "82a8b68f80ec5044": {
   "confidence": 0.85,
   "genres": [
@@ -8403,6 +8423,15 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "b86606f321db2c5e": {
+  "confidence": 0.7,
+  "genres": [],
+  "headliner": "World Culture Day 2027",
+  "is_music": false,
+  "last_seen": "2026-12-22",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "b892b0a542fc4b2d": {
   "confidence": 0.7,
   "genres": [],
@@ -10475,6 +10504,15 @@
   "headliner": "Star Trek Pub Quiz 2026",
   "is_music": false,
   "last_seen": "2026-10-27",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "e69c043d71d9b517": {
+  "confidence": 0.6,
+  "genres": [],
+  "headliner": "Sin City Cabaret",
+  "is_music": false,
+  "last_seen": "2026-12-22",
   "model": "claude-haiku-5-5",
   "support": []
  },

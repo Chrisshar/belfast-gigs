@@ -217,6 +217,14 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-01-23",
+   "key": "blackbox:coven-comedy-club-30",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Coven Comedy Club",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-01-24",
    "key": "blackbox:belfast-street-art-walking-tour-176",
    "reason": "Claude: not a gig (0.95)",
@@ -409,6 +417,14 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-02-20",
+   "key": "blackbox:coven-comedy-club-31",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Coven Comedy Club",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-02-21",
    "key": "blackbox:belfast-street-art-walking-tour-179",
    "reason": "Claude: not a gig (0.98)",
@@ -497,6 +513,14 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-03-20",
+   "key": "blackbox:coven-comedy-club-32",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Coven Comedy Club",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-03-21",
    "key": "blackbox:belfast-street-art-walking-tour-183",
    "reason": "Claude: not a gig (0.98)",
@@ -550,6 +574,14 @@
    "reason": "Claude: not a gig (0.6)",
    "stage": "not_music",
    "title": "Midweek Magic Club",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-04-17",
+   "key": "blackbox:coven-comedy-club-33",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Coven Comedy Club",
    "venue": "Black Box"
   },
   {
@@ -617,6 +649,14 @@
    "venue": "Black Box"
   },
   {
+   "date": "2027-05-15",
+   "key": "blackbox:coven-comedy-club-34",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Coven Comedy Club",
+   "venue": "Black Box"
+  },
+  {
    "date": "2027-05-20",
    "key": "blackbox:roger-osullivan-divil-may-cry",
    "reason": "source marks it as non-music",
@@ -638,6 +678,14 @@
    "reason": "Claude: not a gig (0.6)",
    "stage": "not_music",
    "title": "Midweek Magic Club",
+   "venue": "Black Box"
+  },
+  {
+   "date": "2027-06-12",
+   "key": "blackbox:coven-comedy-club-35",
+   "reason": "source marks it as non-music",
+   "stage": "not_music",
+   "title": "Coven Comedy Club",
    "venue": "Black Box"
   },
   {
@@ -774,6 +822,22 @@
    "reason": "Claude: not a gig (0.97)",
    "stage": "not_music",
    "title": "The Empire Laughs Back Comedy Club",
+   "venue": "The Belfast Empire Music Hall"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "empire:inside-moves-xmas-party",
+   "reason": "Claude: not a gig (0.85)",
+   "stage": "not_music",
+   "title": "Inside Moves Xmas Party",
+   "venue": "The Belfast Empire Music Hall"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "empire:sin-city-cabaret",
+   "reason": "Claude: not a gig (0.6)",
+   "stage": "not_music",
+   "title": "Sin City Cabaret",
    "venue": "The Belfast Empire Music Hall"
   },
   {
@@ -2188,6 +2252,14 @@
    "reason": "Claude: not a gig (0.95)",
    "stage": "not_music",
    "title": "Ulster Orchestra: Barry Douglas & Michael Collins",
+   "venue": "Ulster Hall"
+  },
+  {
+   "date": "2027-01-31",
+   "key": "ulsterhall:world-culture-day-2027",
+   "reason": "Claude: not a gig (0.7)",
+   "stage": "not_music",
+   "title": "World Culture Day 2027",
    "venue": "Ulster Hall"
   },
   {

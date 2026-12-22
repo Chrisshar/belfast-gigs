@@ -7392,6 +7392,39 @@
   "title": "Rod Stewart - The Final Encore",
   "venue": "the-o2-belfast"
  },
+ "83b1d0ee-ed76-4afd-96b7-9f66a74b16a0": {
+  "age_restriction": null,
+  "date": "2027-03-26",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Singer-Songwriter"
+  ],
+  "headliner": "Colin Graham",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 22.5,
+  "room": null,
+  "sources": [
+   {
+    "key": "empire:colin-graham",
+    "name": "empire",
+    "url": "https://www.thebelfastempire.com/music-hall/colin-graham/"
+   }
+  ],
+  "start_time": "20:00",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/colin-graham-belfast-26-03-2027/event/3800658E997A10B3"
+   }
+  ],
+  "title": "Colin Graham",
+  "venue": "belfast-empire"
+ },
  "846c3e3e-74d3-4eda-ab5e-c002fead2ca6": {
   "age_restriction": null,
   "date": "2027-02-26",
@@ -9998,6 +10031,10 @@
    {
     "source": "signup.shine.net",
     "url": "https://signup.shine.net/presale-snot"
+   },
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/snot-07-04-2027/event/3800656A93E90D71"
    }
   ],
   "title": "Snot",
