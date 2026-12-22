@@ -18,7 +18,7 @@ sources:
   key: "mandela:141352589"
   url: "https://www.glistrr.com/events/e/peter-byrne-32-384"
 first_seen: "2026-12-15T18:08:31Z"
-updated_at: "2026-12-21T23:34:15Z"
+updated_at: "2026-12-22T07:08:43Z"
 classification:
   is_music: true
   confidence: 0.9

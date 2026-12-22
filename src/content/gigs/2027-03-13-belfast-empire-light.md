@@ -15,7 +15,7 @@ sources:
   key: "empire:light-2"
   url: "https://www.thebelfastempire.com/music-hall/light-2/"
 first_seen: "2026-11-17T15:58:33Z"
-updated_at: "2026-12-21T23:34:15Z"
+updated_at: "2026-12-22T07:08:43Z"
 classification:
   is_music: true
   confidence: 0.9

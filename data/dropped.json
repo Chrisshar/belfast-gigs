@@ -1,14 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-21",
-   "key": "blackbox:magpie-comedy-a-musical-nativity",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Magpie Comedy: A Musical Nativity",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-22",
    "key": "blackbox:skid-row-christmas",
    "reason": "source marks it as non-music",
