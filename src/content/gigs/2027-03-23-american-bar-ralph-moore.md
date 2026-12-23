@@ -17,7 +17,7 @@ sources:
   key: "citizenticket:dock-street-jazz-club/dock-street-jazz-club-ralph-moore-us"
   url: "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-ralph-moore-us/"
 first_seen: "2026-12-21T07:08:43Z"
-updated_at: "2026-12-23T18:09:02Z"
+updated_at: "2026-12-23T21:56:27Z"
 classification:
   is_music: true
   confidence: 0.93
