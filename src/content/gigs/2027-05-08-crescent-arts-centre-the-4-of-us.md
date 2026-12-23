@@ -17,7 +17,7 @@ sources:
   key: "crescent:the-4-of-us"
   url: "https://www.crescentarts.org/events/music-and-drama/gig/the-4-of-us"
 first_seen: "2026-12-17T18:08:38Z"
-updated_at: "2026-12-23T07:08:41Z"
+updated_at: "2026-12-23T13:45:03Z"
 classification:
   is_music: true
   confidence: 0.9

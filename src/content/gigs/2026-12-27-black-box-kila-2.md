@@ -19,7 +19,7 @@ sources:
   key: "blackbox:kila-christmas-matinee-special"
   url: "https://www.blackboxbelfast.com/event/kila-christmas-matinee-special/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-23T07:08:41Z"
+updated_at: "2026-12-23T13:45:03Z"
 backfill: true
 classification:
   is_music: true
