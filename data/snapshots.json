@@ -2919,40 +2919,6 @@
   "title": "CHRIS STASSY — EMERGE SAT",
   "venue": "titanic-slipways"
  },
- "360bc197-dd26-4a51-9a72-dbeaa90453c5": {
-  "age_restriction": null,
-  "date": "2026-12-22",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Indie/Alternative"
-  ],
-  "headliner": "The Highstool Prophets",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:the-highstool-prophets",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/the-highstool-prophets/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/the-highstool-prophets/"
-   }
-  ],
-  "title": "The Highstool Prophets",
-  "venue": "ulster-hall"
- },
  "367a24bc-74da-445e-b5d7-f19988b858b3": {
   "age_restriction": null,
   "date": "2027-01-22",
@@ -8491,6 +8457,39 @@
   "title": "Melrose Avenue",
   "venue": "limelight"
  },
+ "97c91401-ab86-4fb1-9664-368dcf1ceb19": {
+  "age_restriction": null,
+  "date": "2027-04-18",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Jazz/Blues"
+  ],
+  "headliner": "Pat Bianchi",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 14.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "citizenticket:dock-street-jazz-club/dock-street-jazz-club-pat-bianchi-usa",
+    "name": "citizenticket",
+    "url": "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-pat-bianchi-usa/"
+   }
+  ],
+  "start_time": "20:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Citizen Ticket",
+    "url": "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-pat-bianchi-usa/"
+   }
+  ],
+  "title": "Dock Street Jazz Club: Pat Bianchi (US)",
+  "venue": "american-bar"
+ },
  "97d2ffb0-f7e5-46ed-8021-547cacf86b5d": {
   "age_restriction": null,
   "date": "2027-01-08",
@@ -11032,40 +11031,6 @@
   ],
   "title": "First Fortnight - Therapy Sessions Belfast",
   "venue": "the-duncairn"
- },
- "c15e2462-e354-4f64-aedc-2099574d0e83": {
-  "age_restriction": null,
-  "date": "2026-12-22",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Tribute/Covers"
-  ],
-  "headliner": "Rock N Christmas",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": "Main Auditorium",
-  "sources": [
-   {
-    "key": "ulsterhall:rock-n-christmas",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/rock-n-christmas/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/rock-n-christmas/"
-   }
-  ],
-  "title": "Rock N Christmas",
-  "venue": "waterfront-hall"
  },
  "c2d28e5c-b186-41fd-a613-4af77dbf042b": {
   "age_restriction": null,

@@ -1,14 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-22",
-   "key": "blackbox:skid-row-christmas",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Skid Row Christmas",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-29",
    "key": "blackbox:the-mostly-annual-black-box-review-of-the-year-quiz-2",
    "reason": "Claude: not a gig (0.97)",
@@ -816,14 +808,6 @@
  ],
  "duncairn": [],
  "empire": [
-  {
-   "date": "2026-12-22",
-   "key": "empire:the-empire-laughs-back-comedy-club-13",
-   "reason": "Claude: not a gig (0.97)",
-   "stage": "not_music",
-   "title": "The Empire Laughs Back Comedy Club",
-   "venue": "The Belfast Empire Music Hall"
-  },
   {
    "date": "2026-12-23",
    "key": "empire:inside-moves-xmas-party",
@@ -2984,14 +2968,6 @@
   }
  ],
  "usc": [
-  {
-   "date": "2026-12-22",
-   "key": "usc:event_Z1coHQjTrldYKWPX569VN",
-   "reason": "Claude: not a gig (0.7)",
-   "stage": "not_music",
-   "title": "United Christmas",
-   "venue": "Ulster Sports Club"
-  },
   {
    "date": "2026-12-23",
    "key": "usc:event_sCoUCfF4FEyav5em9ngLI",
