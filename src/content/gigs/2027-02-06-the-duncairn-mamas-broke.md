@@ -5,8 +5,6 @@ headliner: "Mama's Broke"
 venue: "the-duncairn"
 date: "2027-02-06"
 start_time: "19:00"
-price_min: 10
-price_max: 15
 status: "on_sale"
 age_restriction: "18+"
 genres:
@@ -25,7 +23,7 @@ sources:
   key: "movingon:mamas-broke-tour"
   url: "https://www.movingonmusic.com/whats-on/mamas-broke-tour/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-23T13:45:03Z"
+updated_at: "2026-12-23T18:09:02Z"
 backfill: true
 classification:
   is_music: true

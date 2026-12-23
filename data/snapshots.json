@@ -7052,8 +7052,8 @@
   ],
   "headliner": "Mama's Broke",
   "needs_review": null,
-  "price_max": 15.0,
-  "price_min": 10.0,
+  "price_max": null,
+  "price_min": null,
   "room": null,
   "sources": [
    {
@@ -12102,7 +12102,7 @@
    "Rock"
   ],
   "headliner": "The Whistlin Donkeys",
-  "needs_review": null,
+  "needs_review": true,
   "price_max": null,
   "price_min": null,
   "room": null,
