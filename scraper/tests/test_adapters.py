@@ -114,6 +114,35 @@ class TestHarrison:
         ev = harrison.parse_event(item, load_text("harrison", "liney-hamilton-trio.html"))
         assert ev.headliner == "Joe Krown" and ev.room == "Blue Room"
 
+    def test_event_row_layout_and_music_event_jsonld(self):
+        listing_html = """
+        <article class="event-row">
+          <div class="event-date">Sat 2 Jan 2027<span class="event-time">13:00 – 16:00</span></div>
+          <div class="event-info">
+            <h3><a class="event-title" href="/unified-calendar/viennese-new-year">Blue Room Sessions: Ruth McGinley</a></h3>
+            <p>Intimate celebratory concert.</p>
+          </div>
+        </article>
+        """
+        parsed = harrison.parse_listing(listing_html)
+        assert len(parsed) == 1
+        assert parsed[0]["path"] == "/unified-calendar/viennese-new-year"
+        assert parsed[0]["title"] == "Blue Room Sessions: Ruth McGinley"
+        assert parsed[0]["ends_ms"] is not None
+
+        detail_html = """
+        <html><head><script type="application/ld+json">
+        {"@context":"https://schema.org","@type":"MusicEvent","name":"Blue Room Sessions: Ruth McGinley",
+         "startDate":"2027-01-02T13:00:00+00:00","endDate":"2027-01-02T16:00:00+00:00"}
+        </script></head><body>
+        <a href="https://www.eventbrite.co.uk/e/test-tickets-123">Book Tickets</a>
+        </body></html>
+        """
+        ev = harrison.parse_event(parsed[0], detail_html)
+        assert ev is not None
+        assert (ev.date, ev.start_time, ev.headliner, ev.room) == ("2027-01-02", "13:00", "Ruth McGinley", "Blue Room")
+        assert ev.tickets == [("Eventbrite", "https://www.eventbrite.co.uk/e/test-tickets-123")]
+
 
 class TestCitizenTicket:
     def test_sitemap_keeps_only_chosen_organisers(self):
