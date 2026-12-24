@@ -18,7 +18,7 @@ sources:
   key: "mandelaweb:sister-sledge"
   url: "https://www.mandelahall.com/events/sister-sledge"
 first_seen: "2026-12-14T18:08:35Z"
-updated_at: "2026-12-24T07:08:55Z"
+updated_at: "2026-12-24T13:49:58Z"
 classification:
   is_music: true
   confidence: 0.9
