@@ -17,7 +17,7 @@ sources:
   key: "empire:white-horse-guitar-club"
   url: "https://www.thebelfastempire.com/music-hall/white-horse-guitar-club/"
 first_seen: "2026-12-11T18:08:52Z"
-updated_at: "2026-12-24T18:08:31Z"
+updated_at: "2026-12-24T21:58:29Z"
 classification:
   is_music: true
   confidence: 0.9
