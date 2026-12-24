@@ -95,5 +95,16 @@
   "first_seen": "2026-12-16T17:12:22Z",
   "backfill": false,
   "reason": "vanished"
+ },
+ {
+  "id": "d3273d8f-9e43-4cfa-8b74-19fd13af88b0",
+  "keys": [
+   "ulsterhall:the-whistlin-donkeys-2"
+  ],
+  "fingerprint": "ulster-hall|2027-02-13|whistlin donkeys",
+  "date": "2027-02-13",
+  "first_seen": "2026-10-27T10:10:42Z",
+  "backfill": false,
+  "reason": "vanished"
  }
 ]

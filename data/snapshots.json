@@ -12091,40 +12091,6 @@
   "title": "Sky Full of Stars",
   "venue": "ulster-hall"
  },
- "d3273d8f-9e43-4cfa-8b74-19fd13af88b0": {
-  "age_restriction": null,
-  "date": "2027-02-13",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Folk/Trad",
-   "Rock"
-  ],
-  "headliner": "The Whistlin Donkeys",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:the-whistlin-donkeys-2",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/the-whistlin-donkeys-2/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/the-whistlin-donkeys-2/"
-   }
-  ],
-  "title": "The Whistlin Donkeys",
-  "venue": "ulster-hall"
- },
  "d593a0cc-95e8-49dd-bdeb-3c7afe2b4fe0": {
   "age_restriction": "18+",
   "date": "2027-01-23",
