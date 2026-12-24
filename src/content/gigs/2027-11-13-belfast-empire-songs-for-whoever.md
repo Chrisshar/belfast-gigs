@@ -17,7 +17,7 @@ sources:
   key: "empire:songs-for-whoever"
   url: "https://www.thebelfastempire.com/music-hall/songs-for-whoever/"
 first_seen: "2026-12-17T12:59:16Z"
-updated_at: "2026-12-23T21:56:27Z"
+updated_at: "2026-12-24T07:08:55Z"
 classification:
   is_music: true
   confidence: 0.9

@@ -7052,8 +7052,8 @@
   ],
   "headliner": "Mama's Broke",
   "needs_review": null,
-  "price_max": null,
-  "price_min": null,
+  "price_max": 15.0,
+  "price_min": 10.0,
   "room": null,
   "sources": [
    {
@@ -14051,7 +14051,7 @@
     "url": "https://www.blackboxbelfast.com/event/cqaf-theo-croker/"
    }
   ],
-  "title": "CQAF: Theo Croker",
+  "title": "Theo Croker",
   "venue": "black-box"
  },
  "f81fd92b-1b88-42a3-b5e0-335bc5096f36": {

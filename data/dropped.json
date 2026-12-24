@@ -809,14 +809,6 @@
  "duncairn": [],
  "empire": [
   {
-   "date": "2026-12-23",
-   "key": "empire:inside-moves-xmas-party",
-   "reason": "Claude: not a gig (0.85)",
-   "stage": "not_music",
-   "title": "Inside Moves Xmas Party",
-   "venue": "The Belfast Empire Music Hall"
-  },
-  {
    "date": "2026-12-29",
    "key": "empire:sin-city-cabaret",
    "reason": "Claude: not a gig (0.6)",
@@ -883,14 +875,6 @@
  ],
  "harrison": [],
  "limelight": [
-  {
-   "date": "2026-12-23",
-   "key": "limelight:9810",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "UFO",
-   "venue": "Limelight"
-  },
   {
    "date": "2026-12-26",
    "key": "limelight:11783",
@@ -2967,16 +2951,7 @@
    "venue": "Waterfront Hall"
   }
  ],
- "usc": [
-  {
-   "date": "2026-12-23",
-   "key": "usc:event_sCoUCfF4FEyav5em9ngLI",
-   "reason": "Claude: not a gig (0.9)",
-   "stage": "not_music",
-   "title": "Bluepool Presents: Xmas party",
-   "venue": "Ulster Sports Club"
-  }
- ],
+ "usc": [],
  "voodoo": [
   {
    "date": "2027-01-14",
