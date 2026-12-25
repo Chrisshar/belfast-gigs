@@ -18,7 +18,7 @@ sources:
   key: "empire:the-elvis-spectacular"
   url: "https://www.thebelfastempire.com/music-hall/the-elvis-spectacular/"
 first_seen: "2026-12-16T17:12:22Z"
-updated_at: "2026-12-25T07:08:30Z"
+updated_at: "2026-12-25T13:43:13Z"
 classification:
   is_music: true
   confidence: 0.9

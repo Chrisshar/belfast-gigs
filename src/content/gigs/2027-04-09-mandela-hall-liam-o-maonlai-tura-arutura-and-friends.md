@@ -19,7 +19,7 @@ sources:
   key: "mandelaweb:luka-weaving-liam-%C3%B3-maonlai-tura-arutura-friends"
   url: "https://www.mandelahall.com/events/luka-weaving-liam-%C3%B3-maonlai-tura-arutura-friends"
 first_seen: "2026-12-14T18:08:35Z"
-updated_at: "2026-12-25T07:08:30Z"
+updated_at: "2026-12-25T13:43:13Z"
 classification:
   is_music: true
   confidence: 0.75

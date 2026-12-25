@@ -17,7 +17,7 @@ sources:
   key: "blackbox:otl-optimo-espacio"
   url: "https://www.blackboxbelfast.com/event/otl-optimo-espacio/"
 first_seen: "2026-11-04T14:29:37Z"
-updated_at: "2026-12-25T07:08:30Z"
+updated_at: "2026-12-25T13:43:13Z"
 classification:
   is_music: true
   confidence: 0.5
