@@ -17,7 +17,7 @@ sources:
   key: "deershead:guinness-blues-cafe-gareth-hughes-band"
   url: "https://www.thedeersheadbelfast.com/whats-on/guinness-blues-cafe-gareth-hughes-band/"
 first_seen: "2026-11-20T15:26:02Z"
-updated_at: "2026-12-25T18:08:40Z"
+updated_at: "2026-12-25T21:57:22Z"
 classification:
   is_music: true
   confidence: 0.9
