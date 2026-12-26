@@ -18,7 +18,7 @@ sources:
   key: "voodoo:master-of-pulpits"
   url: "https://www.voodoobelfast.com/events/master-of-pulpits"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-25T21:57:22Z"
+updated_at: "2026-12-26T07:08:38Z"
 backfill: true
 classification:
   is_music: true
