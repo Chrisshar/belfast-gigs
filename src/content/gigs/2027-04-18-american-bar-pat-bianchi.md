@@ -17,7 +17,7 @@ sources:
   key: "citizenticket:dock-street-jazz-club/dock-street-jazz-club-pat-bianchi-usa"
   url: "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-pat-bianchi-usa/"
 first_seen: "2026-12-23T07:08:41Z"
-updated_at: "2026-12-26T07:08:38Z"
+updated_at: "2026-12-26T12:58:56Z"
 classification:
   is_music: true
   confidence: 0.95

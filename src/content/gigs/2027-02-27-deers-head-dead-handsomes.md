@@ -17,7 +17,7 @@ sources:
   key: "deershead:guinness-blues-cafe-dead-handsomes"
   url: "https://www.thedeersheadbelfast.com/whats-on/guinness-blues-cafe-dead-handsomes/"
 first_seen: "2026-11-20T15:26:02Z"
-updated_at: "2026-12-26T07:08:38Z"
+updated_at: "2026-12-26T12:58:56Z"
 classification:
   is_music: true
   confidence: 0.9
