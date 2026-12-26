@@ -18,7 +18,7 @@ sources:
   key: "crescent:chris-barron"
   url: "https://www.crescentarts.org/events/music-and-drama/gig/chris-barron"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-12-26T18:08:45Z"
+updated_at: "2026-12-26T20:51:55Z"
 backfill: true
 classification:
   is_music: true
