@@ -10279,39 +10279,6 @@
   "title": "The Celine Experience",
   "venue": "ulster-hall"
  },
- "b66e4d27-9484-4371-965f-8dbc62cd87eb": {
-  "age_restriction": "30+",
-  "date": "2026-12-26",
-  "doors_time": "17:00",
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Pop"
-  ],
-  "headliner": "The 30+ Club",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 2",
-  "sources": [
-   {
-    "key": "limelight:11042",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "tickets.the30plus.club",
-    "url": "https://tickets.the30plus.club/events/the30plusclub/1459580"
-   }
-  ],
-  "title": "The 30+ Club",
-  "venue": "limelight"
- },
  "b715764b-f7b2-4e6c-aae3-3332ab37c74d": {
   "age_restriction": null,
   "date": "2027-05-14",
@@ -13884,32 +13851,6 @@
   ],
   "title": "The Stunning",
   "venue": "belfast-empire"
- },
- "f6fb291c-1d51-4212-85be-e058ea0389e5": {
-  "age_restriction": "/ 18+",
-  "date": "2026-12-26",
-  "doors_time": "22:00",
-  "end_date": null,
-  "free": null,
-  "genres": null,
-  "headliner": "LIMELIGHT BOXING NIGHT",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": "Limelight 2",
-  "sources": [
-   {
-    "key": "limelight:12091",
-    "name": "limelight",
-    "url": "https://www.limelightbelfast.com/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": null,
-  "title": "LIMELIGHT BOXING NIGHT",
-  "venue": "limelight"
  },
  "f7238efd-0e19-41b7-8991-52bdf372b251": {
   "age_restriction": "18+",
