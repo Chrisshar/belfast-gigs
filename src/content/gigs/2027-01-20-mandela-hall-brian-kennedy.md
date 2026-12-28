@@ -18,7 +18,7 @@ sources:
   key: "mandelaweb:brian-kennedy"
   url: "https://www.mandelahall.com/events/brian-kennedy"
 first_seen: "2026-10-26T16:14:13Z"
-updated_at: "2026-12-27T21:26:46Z"
+updated_at: "2026-12-28T07:08:39Z"
 backfill: true
 classification:
   is_music: true

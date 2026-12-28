@@ -4012,40 +4012,6 @@
   "title": "Dirty Dc",
   "venue": "belfast-empire"
  },
- "49a95df0-136a-4dc3-bf31-088a51601b37": {
-  "age_restriction": null,
-  "date": "2026-12-27",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "World",
-   "Folk/Trad"
-  ],
-  "headliner": "Kíla",
-  "needs_review": null,
-  "price_max": 18.0,
-  "price_min": 15.0,
-  "room": null,
-  "sources": [
-   {
-    "key": "blackbox:kila-christmas-matinee-special",
-    "name": "blackbox",
-    "url": "https://www.blackboxbelfast.com/event/kila-christmas-matinee-special/"
-   }
-  ],
-  "start_time": "13:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Black Box",
-    "url": "https://www.blackboxbelfast.com/event/kila-christmas-matinee-special/"
-   }
-  ],
-  "title": "Kíla: Christmas Matinee Special",
-  "venue": "black-box"
- },
  "49afe06c-80f0-4cc3-ae6a-1e7b2f271ff5": {
   "age_restriction": null,
   "date": "2027-03-07",
@@ -7496,40 +7462,6 @@
   "title": "White Horse Guitar Club",
   "venue": "belfast-empire"
  },
- "86960fa1-e9f4-4d76-b117-2bd09c94150a": {
-  "age_restriction": null,
-  "date": "2026-12-27",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Rock",
-   "Tribute/Covers"
-  ],
-  "headliner": "Springsteen Spectacular",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:springsteen-spectacular",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/springsteen-spectacular/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/springsteen-spectacular/"
-   }
-  ],
-  "title": "Springsteen Spectacular",
-  "venue": "ulster-hall"
- },
  "86a2e5aa-6b2f-489a-829d-48f2eb8da913": {
   "age_restriction": null,
   "date": "2027-06-13",
@@ -9442,40 +9374,6 @@
   ],
   "title": "Ned Evett",
   "venue": "crescent-arts-centre"
- },
- "aa834399-8439-4b57-be75-3f7cecc63c1f": {
-  "age_restriction": null,
-  "date": "2026-12-27",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "World",
-   "Folk/Trad"
-  ],
-  "headliner": "Kíla",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": 28.5,
-  "room": null,
-  "sources": [
-   {
-    "key": "blackbox:kila-christmas-concert",
-    "name": "blackbox",
-    "url": "https://www.blackboxbelfast.com/event/kila-christmas-concert/"
-   }
-  ],
-  "start_time": "19:30",
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Black Box",
-    "url": "https://www.blackboxbelfast.com/event/kila-christmas-concert/"
-   }
-  ],
-  "title": "Kíla: Christmas Concert",
-  "venue": "black-box"
  },
  "ab3a9ffb-2e75-4269-abba-48564e6fb09f": {
   "age_restriction": null,

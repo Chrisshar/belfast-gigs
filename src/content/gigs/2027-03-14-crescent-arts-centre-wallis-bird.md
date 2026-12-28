@@ -19,7 +19,7 @@ sources:
   key: "crescent:wallis-bird"
   url: "https://www.crescentarts.org/events/music-and-drama/gig/wallis-bird"
 first_seen: "2026-12-21T07:08:43Z"
-updated_at: "2026-12-27T21:26:46Z"
+updated_at: "2026-12-28T07:08:39Z"
 classification:
   is_music: true
   confidence: 0.97

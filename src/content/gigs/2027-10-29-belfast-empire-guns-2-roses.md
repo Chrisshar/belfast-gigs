@@ -18,7 +18,7 @@ sources:
   key: "empire:the-guns2roses"
   url: "https://www.thebelfastempire.com/music-hall/the-guns2roses/"
 first_seen: "2026-11-03T18:08:44Z"
-updated_at: "2026-12-27T21:26:46Z"
+updated_at: "2026-12-28T07:08:39Z"
 classification:
   is_music: true
   confidence: 0.9

@@ -26,7 +26,7 @@ sources:
   key: "mandelaweb:cowboy-hunters"
   url: "https://www.mandelahall.com/events/cowboy-hunters"
 first_seen: "2026-11-24T17:41:24Z"
-updated_at: "2026-12-27T21:26:46Z"
+updated_at: "2026-12-28T07:08:39Z"
 classification:
   is_music: true
   confidence: 0.9

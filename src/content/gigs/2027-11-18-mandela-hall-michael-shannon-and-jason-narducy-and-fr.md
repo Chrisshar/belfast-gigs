@@ -23,7 +23,7 @@ sources:
   key: "mandela:140248384"
   url: "https://www.glistrr.com/events/e/michael-shannon-jason-narducy-and-friends-perform-r-e-m-s-document-32-381"
 first_seen: "2026-11-24T17:41:24Z"
-updated_at: "2026-12-27T21:26:46Z"
+updated_at: "2026-12-28T07:08:39Z"
 classification:
   is_music: true
   confidence: 0.7

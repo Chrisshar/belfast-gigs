@@ -24,7 +24,7 @@ sources:
   key: "mandela:139058782"
   url: "https://www.glistrr.com/events/e/rock-icons-show-32-378"
 first_seen: "2026-10-28T12:52:21Z"
-updated_at: "2026-12-27T21:26:46Z"
+updated_at: "2026-12-28T07:08:39Z"
 classification:
   is_music: true
   confidence: 0.9
