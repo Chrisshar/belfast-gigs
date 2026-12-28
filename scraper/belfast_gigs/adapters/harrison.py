@@ -1,13 +1,15 @@
-"""The Harrison Chambers of Distinction (Malone Road): the Squarespace /music page plus each event page.
+"""The Harrison Chambers of Distinction (Malone Road): the /music page plus each event page.
 
-The /music page is a summary block of upcoming and recent music events. Each event page carries
-schema.org Event data with the times. Squarespace labels those times "+0000" but they are the local
-clock time (the page shows the same 20:00), so the offset is ignored.
+The /music page lists upcoming music events as `article.event-row` cards (previously a Squarespace
+`.summary-item-record-type-event` summary block). Each event page carries schema.org Event /
+MusicEvent JSON-LD with the times. Times are local clock times, so any "+0000" / "+00:00" offset is
+ignored.
 robots.txt forbids Squarespace's ?format=json and ?format=ical feeds, so this reads HTML only.
 """
 
 from __future__ import annotations
 
+from datetime import datetime, timezone
 import json
 import re
 import time
@@ -23,6 +25,8 @@ VENUE = "The Harrison Chambers of Distinction"
 _TICKETS = re.compile(r"ticketsource|eventbrite|citizenticket|ticketmaster|skiddle|fixr|tickettailor|ticketsolve|seetickets|dice\.fm", re.I)
 _SERIES = re.compile(r"^blue room sessions?\s*[:\-–]\s*", re.I)
 _LOCAL = re.compile(r"^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})")
+_EVENT_DATE = re.compile(r"\b(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})\b")
+_EVENT_TYPES = {"Event", "MusicEvent"}
 
 
 class Harrison(Adapter):
@@ -34,8 +38,7 @@ class Harrison(Adapter):
         events = []
         now_ms = time.time() * 1000
         for item in parse_listing(http.get_text(LISTING)):
-            # Squarespace marks only upcoming events with an end timestamp; the page also lists
-            # recent past ones. Skip those rather than fetch their pages.
+            # Skip past events rather than fetching their detail pages.
             if not item["ends_ms"] or item["ends_ms"] < now_ms:
                 continue
             event = parse_event(item, http.get_text(SITE + item["path"]))
@@ -44,9 +47,45 @@ class Harrison(Adapter):
         return events
 
 
+def _date_end_ms(text: str) -> int | None:
+    m = _EVENT_DATE.search(text)
+    if not m:
+        return None
+    for fmt in ("%d %b %Y", "%d %B %Y"):
+        try:
+            dt = datetime.strptime(m.group(1), fmt).replace(hour=23, minute=59, second=59, tzinfo=timezone.utc)
+            return int(dt.timestamp() * 1000)
+        except ValueError:
+            continue
+    return None
+
+
 def parse_listing(html: str) -> list[dict]:
     items, seen = [], set()
-    for el in parse_html(html).css(".summary-item-record-type-event"):
+    doc = parse_html(html)
+    # Current site layout: <article class="event-row"> cards.
+    for el in doc.css("article.event-row"):
+        links = el.css("a.event-title::attr(href)").getall() or el.css("a::attr(href)").getall()
+        if not links or str(links[0]) in seen:
+            continue
+        seen.add(str(links[0]))
+        title = el.css("a.event-title")
+        excerpt = el.css(".event-info p")
+        date_el = el.css(".event-date")
+        date_text = date_el[0].get_all_text(separator=" ").strip() if date_el else ""
+        items.append(
+            {
+                "path": str(links[0]),
+                "title": title[0].get_all_text(separator=" ").strip() if title else "",
+                "excerpt": excerpt[0].get_all_text(separator=" ").strip() if excerpt else "",
+                "ends_ms": _date_end_ms(date_text),
+            }
+        )
+    if items:
+        return items
+
+    # Legacy Squarespace summary block layout.
+    for el in doc.css(".summary-item-record-type-event"):
         links = el.css(".summary-title a::attr(href)").getall() or el.css("a::attr(href)").getall()
         if not links or str(links[0]) in seen:
             continue
@@ -72,7 +111,10 @@ def _event_jsonld(html: str) -> dict | None:
         except ValueError:
             continue
         for it in data if isinstance(data, list) else data.get("@graph", [data]):
-            if isinstance(it, dict) and it.get("@type") == "Event":
+            if not isinstance(it, dict):
+                continue
+            typ = it.get("@type")
+            if typ in _EVENT_TYPES or (isinstance(typ, list) and any(t in _EVENT_TYPES for t in typ)):
                 return it
     return None
 
