@@ -18,7 +18,7 @@ sources:
   key: "deershead:lawnmower-deth"
   url: "https://www.thedeersheadbelfast.com/whats-on/lawnmower-deth/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2026-12-29T01:04:45Z"
+updated_at: "2026-12-29T07:09:01Z"
 backfill: true
 classification:
   is_music: true
