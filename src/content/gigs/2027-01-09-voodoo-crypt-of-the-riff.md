@@ -18,7 +18,7 @@ sources:
   key: "voodoo:crypt-of-the-riff"
   url: "https://www.voodoobelfast.com/events/crypt-of-the-riff"
 first_seen: "2026-12-01T18:08:31Z"
-updated_at: "2026-12-29T14:58:37Z"
+updated_at: "2026-12-29T18:08:46Z"
 classification:
   is_music: true
   confidence: 0.4

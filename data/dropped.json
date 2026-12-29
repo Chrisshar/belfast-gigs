@@ -2159,14 +2159,6 @@
  ],
  "ulsterhall": [
   {
-   "date": "2026-12-29",
-   "key": "ulsterhall:an-enchanted-betwixtmas",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "An Enchanted Betwixtmas",
-   "venue": "Ulster Hall"
-  },
-  {
    "date": "2027-01-05",
    "key": "ulsterhall:stephen-lynch-2",
    "reason": "source marks it as non-music",
@@ -2336,11 +2328,11 @@
   },
   {
    "date": "2027-03-02",
-   "key": "ulsterhall:madison-cawleythe-maddie-show",
+   "key": "ulsterhall:the-fast-show-2",
    "reason": "source marks it as non-music",
    "stage": "not_music",
-   "title": "Madison Cawley",
-   "venue": "Ulster Hall"
+   "title": "An Evening with the Fast Show",
+   "venue": "Waterfront Hall"
   },
   {
    "date": "2027-03-02",
@@ -2829,54 +2821,6 @@
    "stage": "not_music",
    "title": "Stuart Mitchell's",
    "venue": "Waterfront Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
-  },
-  {
-   "date": "2028-02-13",
-   "key": "ulsterhall:sophie-mccartney-3",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Sophie McCartney",
-   "venue": "Ulster Hall"
   },
   {
    "date": "2028-02-13",

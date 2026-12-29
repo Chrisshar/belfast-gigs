@@ -16,7 +16,7 @@ sources:
   key: "empire:an-afternoon-of-indie"
   url: "https://www.thebelfastempire.com/music-hall/an-afternoon-of-indie/"
 first_seen: "2026-11-06T14:15:06Z"
-updated_at: "2026-12-29T14:58:37Z"
+updated_at: "2026-12-29T18:08:46Z"
 classification:
   is_music: true
   confidence: 0.5
