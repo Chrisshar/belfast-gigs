@@ -1,83 +1,82 @@
 {
  "blackbox": {
-  "consecutive_failures": 1,
-  "last_count": 0,
-  "last_error": "returned no events",
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 212
+  "consecutive_failures": 0,
+  "last_count": 130,
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 213
  },
  "citizenticket": {
   "consecutive_failures": 0,
   "last_count": 4,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 228
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 229
  },
  "crescent": {
   "consecutive_failures": 0,
   "last_count": 12,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 226
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 227
  },
  "deershead": {
   "consecutive_failures": 0,
   "last_count": 11,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 227
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 228
  },
  "duncairn": {
   "consecutive_failures": 0,
   "last_count": 10,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 227
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 228
  },
  "empire": {
   "consecutive_failures": 0,
-  "last_count": 57,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 226
+  "last_count": 58,
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 227
  },
  "harrison": {
-  "consecutive_failures": 62,
+  "consecutive_failures": 63,
   "last_count": 0,
   "last_error": "returned no events",
-  "last_run": "2026-12-29T07:09:01Z",
+  "last_run": "2026-12-29T14:58:37Z",
   "runs_ok": 164
  },
  "limelight": {
   "consecutive_failures": 0,
   "last_count": 259,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 231
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 232
  },
  "mandela": {
   "consecutive_failures": 0,
   "last_count": 12,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 227
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 228
  },
  "mandelaweb": {
   "consecutive_failures": 0,
   "last_count": 39,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 226
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 227
  },
  "movingon": {
   "consecutive_failures": 0,
   "last_count": 4,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 221
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 222
  },
  "o2belfast": {
   "consecutive_failures": 0,
   "last_count": 17,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 230
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 231
  },
  "ohyeah": {
   "consecutive_failures": 0,
   "last_count": 37,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 227
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 228
  },
  "ticketmaster": {
   "consecutive_failures": 0,
@@ -86,19 +85,19 @@
  "ulsterhall": {
   "consecutive_failures": 0,
   "last_count": 170,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 226
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 227
  },
  "usc": {
   "consecutive_failures": 0,
   "last_count": 10,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 226
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 227
  },
  "voodoo": {
   "consecutive_failures": 0,
   "last_count": 14,
-  "last_run": "2026-12-29T07:09:01Z",
-  "runs_ok": 227
+  "last_run": "2026-12-29T14:58:37Z",
+  "runs_ok": 228
  }
 }

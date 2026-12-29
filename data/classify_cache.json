@@ -9274,6 +9274,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "d2721e11e40f349d": {
+  "confidence": 0.4,
+  "genres": [
+   "Rock"
+  ],
+  "headliner": "Sounds of Ni",
+  "is_music": true,
+  "last_seen": "2026-12-29",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "d2b5201e288ca60a": {
   "confidence": 0.5,
   "genres": [

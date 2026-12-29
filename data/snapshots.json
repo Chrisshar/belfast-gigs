@@ -1086,6 +1086,34 @@
   "title": "Passenger",
   "venue": "ulster-hall"
  },
+ "114d7425-23b1-4404-a80a-87a38b18f52f": {
+  "age_restriction": null,
+  "date": "2027-01-02",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Rock"
+  ],
+  "headliner": "Sounds of Ni",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 8.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "empire:sounds-of-ni-4",
+    "name": "empire",
+    "url": "https://www.thebelfastempire.com/music-hall/sounds-of-ni-4/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": null,
+  "title": "Sounds of Ni",
+  "venue": "belfast-empire"
+ },
  "1202907b-a712-431d-b58d-b95a8635e6ad": {
   "age_restriction": null,
   "date": "2027-06-17",
@@ -13856,7 +13884,7 @@
     "url": "https://www.blackboxbelfast.com/event/cqaf-theo-croker/"
    }
   ],
-  "title": "Theo Croker",
+  "title": "CQAF: Theo Croker",
   "venue": "black-box"
  },
  "f81fd92b-1b88-42a3-b5e0-335bc5096f36": {

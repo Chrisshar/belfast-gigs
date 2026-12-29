@@ -17,7 +17,7 @@ sources:
   key: "citizenticket:dock-street-jazz-club/dock-street-jazz-club-ricky-ford-us"
   url: "https://www.citizenticket.com/events/dock-street-jazz-club/dock-street-jazz-club-ricky-ford-us/"
 first_seen: "2026-12-21T07:08:43Z"
-updated_at: "2026-12-29T07:09:01Z"
+updated_at: "2026-12-29T14:58:37Z"
 classification:
   is_music: true
   confidence: 0.93
