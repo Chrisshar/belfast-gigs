@@ -4532,6 +4532,19 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "64058c821b311366": {
+  "confidence": 0.95,
+  "genres": [
+   "Tribute/Covers",
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "Zombie – The Cranberries Experience",
+  "is_music": true,
+  "last_seen": "2026-12-30",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "6463f55f99cd4efa": {
   "confidence": 0.9,
   "genres": [

@@ -8252,6 +8252,41 @@
   "title": "Thunder From Down Under",
   "venue": "limelight"
  },
+ "94ca46d1-b64e-401e-8f80-99c220d71769": {
+  "age_restriction": null,
+  "date": "2027-05-29",
+  "doors_time": null,
+  "end_date": null,
+  "free": null,
+  "genres": [
+   "Tribute/Covers",
+   "Rock",
+   "Indie/Alternative"
+  ],
+  "headliner": "Zombie – The Cranberries Experience",
+  "needs_review": null,
+  "price_max": null,
+  "price_min": 20.0,
+  "room": null,
+  "sources": [
+   {
+    "key": "empire:zombie-the-cranberries-experience",
+    "name": "empire",
+    "url": "https://www.thebelfastempire.com/music-hall/zombie-the-cranberries-experience/"
+   }
+  ],
+  "start_time": "19:30",
+  "status": "on_sale",
+  "support": null,
+  "tickets": [
+   {
+    "source": "Ticketmaster",
+    "url": "https://www.ticketmaster.ie/event/3800659EA0D80C0C"
+   }
+  ],
+  "title": "Zombie – The Cranberries Experience",
+  "venue": "belfast-empire"
+ },
  "961c0b20-f883-4c24-bf47-3b0a1e43a04f": {
   "age_restriction": null,
   "date": "2027-08-28",
