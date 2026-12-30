@@ -1,14 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-29",
-   "key": "blackbox:the-mostly-annual-black-box-review-of-the-year-quiz-2",
-   "reason": "Claude: not a gig (0.97)",
-   "stage": "not_music",
-   "title": "The Mostly Annual Black Box Review of the Year Quiz 2026",
-   "venue": "Black Box"
-  },
-  {
    "date": "2026-12-31",
    "key": "blackbox:new-years-eve-afternoon-comedy-double-bill-12-30pm-show",
    "reason": "Claude: not a gig (0.95)",
@@ -867,14 +859,6 @@
  ],
  "harrison": [],
  "limelight": [
-  {
-   "date": "2026-12-29",
-   "key": "limelight:11747",
-   "reason": "source marks it as non-music",
-   "stage": "not_music",
-   "title": "Bingo Loco Pres. Juke Box Jam",
-   "venue": "Limelight"
-  },
   {
    "date": "2026-12-30",
    "key": "limelight:9810",
