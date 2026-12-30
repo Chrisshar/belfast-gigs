@@ -4413,6 +4413,17 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "60e75654b0f6611e": {
+  "confidence": 0.7,
+  "genres": [
+   "Rock"
+  ],
+  "headliner": "Raised on Rock",
+  "is_music": false,
+  "last_seen": "2026-12-30",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "610955102cd9edde": {
   "confidence": 0.96,
   "genres": [
@@ -8434,6 +8445,15 @@
    "Pop"
   ],
   "headliner": "Jamie Fielding",
+  "is_music": true,
+  "last_seen": "2026-12-30",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
+ "bf2d4e050ac9eacd": {
+  "confidence": 0.4,
+  "genres": [],
+  "headliner": "Sessions From Oblivion",
   "is_music": true,
   "last_seen": "2026-12-30",
   "model": "claude-haiku-5-5",
