@@ -17,7 +17,7 @@ sources:
   key: "empire:raised-on-rock"
   url: "https://www.thebelfastempire.com/music-hall/raised-on-rock/"
 first_seen: "2026-12-30T18:08:39Z"
-updated_at: "2026-12-31T07:08:28Z"
+updated_at: "2026-12-31T14:29:07Z"
 classification:
   is_music: true
   confidence: 0.5

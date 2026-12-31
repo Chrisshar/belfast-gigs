@@ -11849,41 +11849,6 @@
   "title": "OTL: The Henry Girls – Evening Show",
   "venue": "black-box"
  },
- "d270ca94-a5fe-472f-afad-432d0750d7f4": {
-  "age_restriction": null,
-  "date": "2027-03-31",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Tribute/Covers",
-   "Rock",
-   "Pop"
-  ],
-  "headliner": "Sky Full of Stars",
-  "needs_review": true,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:skyfull-of-stars",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/skyfull-of-stars/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/skyfull-of-stars/"
-   }
-  ],
-  "title": "Sky Full of Stars",
-  "venue": "ulster-hall"
- },
  "d3273d8f-9e43-4cfa-8b74-19fd13af88b0": {
   "age_restriction": null,
   "date": "2027-02-13",
