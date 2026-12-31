@@ -3930,6 +3930,18 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
+ "55406ab5b5ba6158": {
+  "confidence": 0.98,
+  "genres": [
+   "Singer-Songwriter",
+   "Pop"
+  ],
+  "headliner": "James Blunt",
+  "is_music": true,
+  "last_seen": "2026-12-31",
+  "model": "claude-haiku-5-5",
+  "support": []
+ },
  "555a0c8a20593667": {
   "confidence": 0.5,
   "genres": [

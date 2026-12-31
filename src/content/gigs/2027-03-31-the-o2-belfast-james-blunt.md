@@ -1,6 +1,6 @@
 ---
 id: "bc88b54c-d9dd-4b63-86d4-328e8482441b"
-title: "James Blunt"
+title: "James Blunt: Airplane Mode Tour"
 headliner: "James Blunt"
 venue: "the-o2-belfast"
 date: "2027-03-31"
@@ -17,10 +17,10 @@ sources:
   key: "o2belfast:310472:2027-03-31"
   url: "https://theo2belfast.com/events/james-blunt-2"
 first_seen: "2026-10-25T17:32:54Z"
-updated_at: "2026-10-26T16:14:13Z"
+updated_at: "2026-12-31T18:09:02Z"
 backfill: true
 classification:
   is_music: true
-  confidence: 0.97
+  confidence: 0.98
   method: "llm"
 ---
