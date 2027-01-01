@@ -20,7 +20,7 @@ sources:
   key: "deershead:the-bones-of-j-r-jones"
   url: "https://www.thedeersheadbelfast.com/whats-on/the-bones-of-j-r-jones/"
 first_seen: "2026-10-26T13:13:29Z"
-updated_at: "2027-01-01T07:08:46Z"
+updated_at: "2027-01-01T14:55:45Z"
 backfill: true
 classification:
   is_music: true

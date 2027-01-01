@@ -18,7 +18,7 @@ sources:
   key: "blackbox:cqaf-lynks"
   url: "https://www.blackboxbelfast.com/event/cqaf-lynks/"
 first_seen: "2026-12-08T18:08:41Z"
-updated_at: "2026-12-31T22:39:42Z"
+updated_at: "2027-01-01T14:55:45Z"
 classification:
   is_music: true
   confidence: 0.9

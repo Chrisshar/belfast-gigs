@@ -20,7 +20,7 @@ sources:
   key: "blackbox:the-blues-odyssey-special-guests"
   url: "https://www.blackboxbelfast.com/event/the-blues-odyssey-special-guests/"
 first_seen: "2026-12-05T07:08:32Z"
-updated_at: "2026-12-31T22:39:42Z"
+updated_at: "2027-01-01T14:55:45Z"
 classification:
   is_music: true
   confidence: 0.9
