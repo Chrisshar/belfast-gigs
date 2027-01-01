@@ -16,5 +16,11 @@
   "cost_usd": 0.014234,
   "input_tokens": 70014,
   "output_tokens": 14471
+ },
+ "2027-01": {
+  "calls": 0,
+  "cost_usd": 0.0,
+  "input_tokens": 0,
+  "output_tokens": 0
  }
 }

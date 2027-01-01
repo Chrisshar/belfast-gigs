@@ -1,22 +1,6 @@
 {
  "blackbox": [
   {
-   "date": "2026-12-31",
-   "key": "blackbox:new-years-eve-afternoon-comedy-double-bill-12-30pm-show",
-   "reason": "Claude: not a gig (0.95)",
-   "stage": "not_music",
-   "title": "New Year’s Eve Afternoon Comedy Double Bill (12.30PM SHOW)",
-   "venue": "Black Box"
-  },
-  {
-   "date": "2026-12-31",
-   "key": "blackbox:new-years-eve-afternoon-comedy-double-bill-3-30pm-show",
-   "reason": "Claude: not a gig (0.95)",
-   "stage": "not_music",
-   "title": "New Year’s Eve Afternoon Comedy Double Bill (3.30PM SHOW)",
-   "venue": "Black Box"
-  },
-  {
    "date": "2027-01-02",
    "key": "blackbox:best-of-3-saturday-comedy-5",
    "reason": "source marks it as non-music",
