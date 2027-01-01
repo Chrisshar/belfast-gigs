@@ -86,16 +86,5 @@
   "first_seen": "2026-12-16T17:12:22Z",
   "backfill": false,
   "reason": "vanished"
- },
- {
-  "id": "d270ca94-a5fe-472f-afad-432d0750d7f4",
-  "keys": [
-   "ulsterhall:skyfull-of-stars"
-  ],
-  "fingerprint": "ulster-hall|2027-03-31|sky full of stars",
-  "date": "2027-03-31",
-  "first_seen": "2026-10-26T13:13:29Z",
-  "backfill": true,
-  "reason": "vanished"
  }
 ]

@@ -19,7 +19,7 @@ sources:
   key: "empire:zombie-the-cranberries-experience"
   url: "https://www.thebelfastempire.com/music-hall/zombie-the-cranberries-experience/"
 first_seen: "2026-12-30T22:46:38Z"
-updated_at: "2027-01-01T18:08:38Z"
+updated_at: "2027-01-01T22:44:20Z"
 classification:
   is_music: true
   confidence: 0.95

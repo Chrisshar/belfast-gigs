@@ -17,7 +17,7 @@ sources:
   key: "blackbox:otl-the-henry-girls-evening-show"
   url: "https://www.blackboxbelfast.com/event/otl-the-henry-girls-evening-show/"
 first_seen: "2026-12-09T18:09:04Z"
-updated_at: "2027-01-01T18:08:38Z"
+updated_at: "2027-01-01T22:44:20Z"
 classification:
   is_music: true
   confidence: 0.9
