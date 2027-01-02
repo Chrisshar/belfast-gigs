@@ -3744,39 +3744,6 @@
   "title": "Chris de Burgh",
   "venue": "waterfront-hall"
  },
- "42e60c1d-d1b5-436c-bad2-95aada2d771a": {
-  "age_restriction": null,
-  "date": "2027-01-01",
-  "doors_time": null,
-  "end_date": null,
-  "free": null,
-  "genres": [
-   "Country/Americana"
-  ],
-  "headliner": "Nashville Live",
-  "needs_review": null,
-  "price_max": null,
-  "price_min": null,
-  "room": null,
-  "sources": [
-   {
-    "key": "ulsterhall:nashville-live-3",
-    "name": "ulsterhall",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/nashville-live-3/"
-   }
-  ],
-  "start_time": null,
-  "status": "on_sale",
-  "support": null,
-  "tickets": [
-   {
-    "source": "Box office",
-    "url": "https://www.ulsterhall.co.uk/what-s-on/nashville-live-3/"
-   }
-  ],
-  "title": "Nashville Live",
-  "venue": "ulster-hall"
- },
  "43ac109e-f32c-4737-869c-9e37ca92df05": {
   "age_restriction": null,
   "date": "2027-03-19",

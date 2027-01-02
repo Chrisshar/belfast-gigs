@@ -6,7 +6,7 @@
   ],
   "headliner": "Chesney Hawkes",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -92,7 +92,7 @@
   ],
   "headliner": "OTL: The Henry Girls",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -103,7 +103,7 @@
   ],
   "headliner": "Volume Control Presents: Gig Indie Winter",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -112,7 +112,7 @@
   "genres": [],
   "headliner": "Midweek Magic Club",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -124,7 +124,7 @@
   ],
   "headliner": "Hot Chocolate",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -160,7 +160,7 @@
   ],
   "headliner": "Ulster Orchestra",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -183,7 +183,7 @@
   ],
   "headliner": "The Three Amigos",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -195,7 +195,7 @@
   ],
   "headliner": "Black Stone Cherry",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -219,7 +219,7 @@
   ],
   "headliner": "Lynne Hanson",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -255,7 +255,7 @@
   "genres": [],
   "headliner": "OTL: ‘Glorious Monsters’ In Conversation: Martina Devlin & Paul McVeigh",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -279,7 +279,7 @@
   ],
   "headliner": "The Tarantinos",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -288,7 +288,7 @@
   "genres": [],
   "headliner": "Mel Giedroyc in conversation",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -349,7 +349,7 @@
   ],
   "headliner": "Madra Salach",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Gorta"
@@ -363,7 +363,7 @@
   ],
   "headliner": "Shania Twain",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -391,17 +391,6 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
- "07a73565230c1d88": {
-  "confidence": 0.85,
-  "genres": [
-   "Jazz/Blues"
-  ],
-  "headliner": "Linley Hamilton Trio",
-  "is_music": true,
-  "last_seen": "2026-11-02",
-  "model": "claude-haiku-5-5",
-  "support": []
- },
  "07ac53f998daee41": {
   "confidence": 0.8,
   "genres": [
@@ -419,7 +408,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -443,7 +432,7 @@
   ],
   "headliner": "A Neil Young Afternoon",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "The Stray Gaiters"
@@ -471,7 +460,7 @@
   ],
   "headliner": "Glory Days: Bruce Springsteen Tribute",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -506,7 +495,7 @@
   ],
   "headliner": "Sister Sledge",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -517,7 +506,7 @@
   ],
   "headliner": "The Dubliners",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -528,7 +517,7 @@
   ],
   "headliner": "Chris Kent",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -540,7 +529,7 @@
   ],
   "headliner": "Kimmie Rhodes with Gabriel Rhodes",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -551,7 +540,7 @@
   ],
   "headliner": "Peace Proms",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -576,7 +565,7 @@
   ],
   "headliner": "The Last Internationale",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -585,7 +574,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -609,7 +598,7 @@
   ],
   "headliner": "Sunn O )))",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -620,7 +609,7 @@
   ],
   "headliner": "Grand Camaros",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -632,7 +621,7 @@
   ],
   "headliner": "Six Feet Under",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -644,7 +633,7 @@
   ],
   "headliner": "Nic Cage Against The Machine",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -664,7 +653,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -688,7 +677,7 @@
   ],
   "headliner": "Ciarán",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -700,7 +689,7 @@
   ],
   "headliner": "The Adventures",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -712,7 +701,7 @@
   ],
   "headliner": "Basht.",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -737,7 +726,7 @@
   ],
   "headliner": "Imelda May",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -760,7 +749,7 @@
   ],
   "headliner": "The BIG Indie Tribute Festival",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -787,7 +776,7 @@
   ],
   "headliner": "Johns’ Boys Welsh Male Voice Choir",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -799,7 +788,7 @@
   ],
   "headliner": "Special Consensus",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -810,7 +799,7 @@
   ],
   "headliner": "Black Waters Redemption",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -822,7 +811,7 @@
   ],
   "headliner": "Josh Ritter",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -885,7 +874,7 @@
   ],
   "headliner": "Chris Barron (Spin Doctors)",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -896,7 +885,7 @@
   ],
   "headliner": "Pearl Scam",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -933,7 +922,7 @@
   "genres": [],
   "headliner": "The Empire Laughs Back Comedy Club",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -981,7 +970,7 @@
   ],
   "headliner": "Alexandra Kay",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -993,7 +982,7 @@
   ],
   "headliner": "South Arcade",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1014,7 +1003,7 @@
   ],
   "headliner": "Legends of the 60's Show",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1039,7 +1028,7 @@
   ],
   "headliner": "AJJ",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1060,7 +1049,7 @@
   ],
   "headliner": "Jeffrey Martin",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1120,7 +1109,7 @@
   ],
   "headliner": "Rumours of Fleetwood Mac",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1132,7 +1121,7 @@
   ],
   "headliner": "The Whiskey Brothers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1145,7 +1134,7 @@
   ],
   "headliner": "Ladyhawke",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1156,7 +1145,7 @@
   ],
   "headliner": "Opera for Lunch",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1167,7 +1156,7 @@
   ],
   "headliner": "BBC Radio 3 Concert:",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1203,7 +1192,7 @@
   ],
   "headliner": "Peace Proms",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1238,7 +1227,7 @@
   ],
   "headliner": "Motorwrecked",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1250,7 +1239,7 @@
   ],
   "headliner": "Kameron Marlowe",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1270,7 +1259,7 @@
   ],
   "headliner": "Lansdowne",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1282,7 +1271,7 @@
   ],
   "headliner": "Jamie Fielding",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1314,7 +1303,7 @@
   ],
   "headliner": "Onóir",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1326,7 +1315,7 @@
   ],
   "headliner": "She Rock",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1350,7 +1339,7 @@
   ],
   "headliner": "Lindisfarne",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1373,7 +1362,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1409,7 +1398,7 @@
   ],
   "headliner": "B.Y.O.B - Tribute to System of a Down",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "UNTIL 9"
@@ -1482,7 +1471,7 @@
   ],
   "headliner": "OTL: Andy White: ‘Rave on Andy White’ at 40 (Full Band Show)",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1544,7 +1533,7 @@
   ],
   "headliner": "The Snuts",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1557,7 +1546,7 @@
   ],
   "headliner": "Stiff Little Fingers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "The Boomtown Rats",
@@ -1573,7 +1562,7 @@
   ],
   "headliner": "Basement",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Fleshwater",
@@ -1587,7 +1576,7 @@
   ],
   "headliner": "Ulster Orchestra",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1646,7 +1635,7 @@
   ],
   "headliner": "Orbital",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1655,7 +1644,7 @@
   "genres": [],
   "headliner": "Midweek Magic Club",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1676,7 +1665,7 @@
   "genres": [],
   "headliner": "OH DEER! COMEDY CLUB – Ronan Boyle",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1687,7 +1676,7 @@
   ],
   "headliner": "Jean Toussaint",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1710,7 +1699,7 @@
   ],
   "headliner": "Ulster Orchestra: Beauty & Brilliance",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1721,7 +1710,7 @@
   ],
   "headliner": "KOJAQUE",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1759,7 +1748,7 @@
   ],
   "headliner": "Late Night Thoughts",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1786,7 +1775,7 @@
   ],
   "headliner": "Conor Mclain",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1798,7 +1787,7 @@
   ],
   "headliner": "The Human League: Dusk 'Til Dawn",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Marc Almond",
@@ -1813,7 +1802,7 @@
   ],
   "headliner": "The Blues Odyssey",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Special Guests"
@@ -1851,7 +1840,7 @@
   ],
   "headliner": "The ELO Show",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1914,7 +1903,7 @@
   ],
   "headliner": "Celtic Soul",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1965,7 +1954,7 @@
   ],
   "headliner": "Beatles Complete",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -1977,7 +1966,7 @@
   ],
   "headliner": "Stripknot",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2013,7 +2002,7 @@
   ],
   "headliner": "Scott Bennett",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2025,7 +2014,7 @@
   ],
   "headliner": "Ned Evett",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2058,7 +2047,7 @@
   ],
   "headliner": "The Showhawk Duo",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2069,7 +2058,7 @@
   ],
   "headliner": "Good Health Good Wealth",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2081,7 +2070,7 @@
   ],
   "headliner": "Mack Fleetwood",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2102,7 +2091,7 @@
   ],
   "headliner": "Sounds of the 60s Live",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2114,7 +2103,7 @@
   ],
   "headliner": "Nathan Carter",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2164,7 +2153,7 @@
   ],
   "headliner": "Brian Finnegan - Yama",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2188,7 +2177,7 @@
   ],
   "headliner": "Brian Kennedy",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2200,7 +2189,7 @@
   ],
   "headliner": "DMA's",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "The Guest List"
@@ -2228,7 +2217,7 @@
   ],
   "headliner": "Mick Flannery",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2239,7 +2228,7 @@
   ],
   "headliner": "New Step",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2250,7 +2239,7 @@
   ],
   "headliner": "Delta Goodrem",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2261,7 +2250,7 @@
   ],
   "headliner": "Speedkings",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2273,7 +2262,7 @@
   ],
   "headliner": "Martin Stephenson & The Daintees",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2285,7 +2274,7 @@
   ],
   "headliner": "High Kings",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2297,7 +2286,7 @@
   ],
   "headliner": "Dutch Mustard",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2309,7 +2298,7 @@
   ],
   "headliner": "Problem Patterns",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2331,16 +2320,7 @@
   ],
   "headliner": "Colin Graham",
   "is_music": true,
-  "last_seen": "2027-01-01",
-  "model": "claude-haiku-5-5",
-  "support": []
- },
- "2f6b6b6dbe12d793": {
-  "confidence": 0.8,
-  "genres": [],
-  "headliner": "Matt Lang",
-  "is_music": false,
-  "last_seen": "2026-11-02",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2349,7 +2329,7 @@
   "genres": [],
   "headliner": "The Empire Laughs Back Comedy Club",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2361,7 +2341,7 @@
   ],
   "headliner": "When Ireland Rocked",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2373,7 +2353,7 @@
   ],
   "headliner": "Take It To The Limit",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2385,7 +2365,7 @@
   ],
   "headliner": "The Bootleg Beatles Live!",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2397,7 +2377,7 @@
   ],
   "headliner": "Lindisfarne",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2415,7 +2395,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2427,7 +2407,7 @@
   ],
   "headliner": "The Boondocks",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2459,7 +2439,7 @@
   ],
   "headliner": "Lawnmower Deth",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2494,7 +2474,7 @@
   ],
   "headliner": "Jacek Stachursky",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2506,7 +2486,7 @@
   ],
   "headliner": "Dermot Kennedy",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2541,7 +2521,7 @@
   ],
   "headliner": "70’s Day Party",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2552,7 +2532,7 @@
   ],
   "headliner": "Ulster Orchestra: The Rite Of Spring",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2584,7 +2564,7 @@
   ],
   "headliner": "Bat Out of Hell 50th Anniversary Concert",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2596,7 +2576,7 @@
   ],
   "headliner": "Remembering Joe Dolan",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2609,20 +2589,6 @@
   "model": "claude-haiku-5-5",
   "support": []
  },
- "35bbf975c45b5fe4": {
-  "confidence": 0.97,
-  "genres": [
-   "Rock",
-   "Pop"
-  ],
-  "headliner": "The Script",
-  "is_music": true,
-  "last_seen": "2026-11-02",
-  "model": "claude-haiku-5-5",
-  "support": [
-   "James Morrison"
-  ]
- },
  "35cdfd4f7c3c4d0c": {
   "confidence": 0.8,
   "genres": [
@@ -2631,7 +2597,7 @@
   ],
   "headliner": "House of Fun",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2643,7 +2609,7 @@
   ],
   "headliner": "Paul Smith",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2656,7 +2622,7 @@
   ],
   "headliner": "Linkin Cork!",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2665,7 +2631,7 @@
   "genres": [],
   "headliner": "Midweek Magic Club",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2677,7 +2643,7 @@
   ],
   "headliner": "Kings of Lyon & The UK Strokes",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2716,7 +2682,7 @@
   ],
   "headliner": "The Elvis Spectacular",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2728,7 +2694,7 @@
   ],
   "headliner": "The Celine Experience",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2776,7 +2742,7 @@
   ],
   "headliner": "Defying Gravity",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2823,7 +2789,7 @@
   ],
   "headliner": "The First Slip",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2835,7 +2801,7 @@
   ],
   "headliner": "Rushified Presents: The Music of Rush",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2846,7 +2812,7 @@
   ],
   "headliner": "Chris Kent",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2868,7 +2834,7 @@
   ],
   "headliner": "Ulster Orchestra",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2880,7 +2846,7 @@
   ],
   "headliner": "Goldie Lookin Chain",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -2984,7 +2950,7 @@
   ],
   "headliner": "Tommy Fleming",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3016,7 +2982,7 @@
   ],
   "headliner": "Brad Paisley",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3027,7 +2993,7 @@
   ],
   "headliner": "Dead Handsomes",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3039,7 +3005,7 @@
   ],
   "headliner": "Ariel Posen",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3063,7 +3029,7 @@
   ],
   "headliner": "Cardinal Black",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3087,7 +3053,7 @@
   ],
   "headliner": "Whole Lotta Zepp",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3110,7 +3076,7 @@
   ],
   "headliner": "Hardy",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3122,7 +3088,7 @@
   ],
   "headliner": "Dire Straits Experience",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3134,7 +3100,7 @@
   ],
   "headliner": "Super Furry Animals",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3145,7 +3111,7 @@
   ],
   "headliner": "Out to Lunch with Ulster Orchestra",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3156,7 +3122,7 @@
   ],
   "headliner": "Rock for Alzheimer's 2027",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3169,7 +3135,7 @@
   ],
   "headliner": "Hayseed Dixie",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3178,7 +3144,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3218,7 +3184,7 @@
   ],
   "headliner": "White Horse Guitar Club",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3230,7 +3196,7 @@
   ],
   "headliner": "Thunder Rolls",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3292,7 +3258,7 @@
   ],
   "headliner": "Paahto & The Bull",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3316,7 +3282,7 @@
   ],
   "headliner": "Sombr",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Suki Waterhouse"
@@ -3372,7 +3338,7 @@
   ],
   "headliner": "Rhiannon Giddens",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3383,7 +3349,7 @@
   ],
   "headliner": "Youth Open Mic",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3415,7 +3381,7 @@
   ],
   "headliner": "The Voodoo Sessions 028",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3463,7 +3429,7 @@
   ],
   "headliner": "Kacey Musgraves",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3474,7 +3440,7 @@
   ],
   "headliner": "Absolute Amy",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3485,7 +3451,7 @@
   ],
   "headliner": "The Sabres of Paradise",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3553,7 +3519,7 @@
   ],
   "headliner": "DUKE DUMONT",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Kerri Chandler"
@@ -3564,7 +3530,7 @@
   "genres": [],
   "headliner": "Ruby Wax",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3588,7 +3554,7 @@
   ],
   "headliner": "Scouting For Girls",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3613,7 +3579,7 @@
   ],
   "headliner": "Gareth Hughes Band",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3647,7 +3613,7 @@
   ],
   "headliner": "Liam ó Maonlai, Tura Arutura & Friends",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3670,7 +3636,7 @@
   ],
   "headliner": "TELETECH x SHINE - ANDREW CAIRNS [ALL NIGHT LONG]",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3693,7 +3659,7 @@
   ],
   "headliner": "Rockfast 3",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3717,7 +3683,7 @@
   ],
   "headliner": "Kirsteen Harvey",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3726,7 +3692,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3746,7 +3712,7 @@
   "genres": [],
   "headliner": "John Barrowman",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3770,7 +3736,7 @@
   ],
   "headliner": "Treaty Oak Revival",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3805,7 +3771,7 @@
   ],
   "headliner": "The Arco String Quartet perform Classic Pink Floyd",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3826,7 +3792,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3835,7 +3801,7 @@
   "genres": [],
   "headliner": "Susan Calman",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3859,7 +3825,7 @@
   ],
   "headliner": "The Brudi Brothers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3894,7 +3860,7 @@
   ],
   "headliner": "Gradam Ceoil - 5 Year Anniversary Concert",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3906,7 +3872,7 @@
   ],
   "headliner": "James Blunt",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3918,7 +3884,7 @@
   ],
   "headliner": "Let The Music Play",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3954,7 +3920,7 @@
   ],
   "headliner": "Rammlied",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3966,7 +3932,7 @@
   ],
   "headliner": "The Delines",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -3979,7 +3945,7 @@
   ],
   "headliner": "The Paul Weller Experience",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4003,7 +3969,7 @@
   ],
   "headliner": "Mama's Broke",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4054,7 +4020,7 @@
   ],
   "headliner": "Madra Salach",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4066,7 +4032,7 @@
   ],
   "headliner": "Chris Andreucci & The Longneck Losers: A Night From Nashville",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4091,7 +4057,7 @@
   ],
   "headliner": "Dirty Dc",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4114,7 +4080,7 @@
   ],
   "headliner": "Theo Croker",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4140,7 +4106,7 @@
   ],
   "headliner": "10cc",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4179,7 +4145,7 @@
   ],
   "headliner": "Unpeople",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4202,7 +4168,7 @@
   ],
   "headliner": "Big Ass Truck",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "PINTGLASS",
@@ -4217,7 +4183,7 @@
   ],
   "headliner": "SOAK",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4253,7 +4219,7 @@
   ],
   "headliner": "Assumption Grammar School Annual Concert",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4284,7 +4250,7 @@
   ],
   "headliner": "The 4 Of Us",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4307,7 +4273,7 @@
   ],
   "headliner": "The Greatest 80s Show",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4316,7 +4282,7 @@
   "genres": [],
   "headliner": "Choose Your Own Evolution with Jules Howard",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4352,7 +4318,7 @@
   ],
   "headliner": "Slipknowt",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4388,7 +4354,7 @@
   ],
   "headliner": "Raised on Rock",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4400,7 +4366,7 @@
   ],
   "headliner": "Catfishing The Bottlemen",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4423,7 +4389,7 @@
   ],
   "headliner": "Ulster Orchestra: Giant Spirits",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4449,7 +4415,7 @@
   ],
   "headliner": "The Mersey Beatles",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4461,7 +4427,7 @@
   ],
   "headliner": "Gavin James",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4496,7 +4462,7 @@
   ],
   "headliner": "An Afternoon of Indie",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4509,7 +4475,7 @@
   ],
   "headliner": "Zombie – The Cranberries Experience",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4521,7 +4487,7 @@
   ],
   "headliner": "Oh Yeah Music Centre & Out To Lunch present: 40 Years of Franks Wild Years",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4557,7 +4523,7 @@
   ],
   "headliner": "Editors",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4577,7 +4543,7 @@
   ],
   "headliner": "Ding Dong! Merrily on High",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4589,7 +4555,7 @@
   ],
   "headliner": "CQAF: Lynks",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4624,7 +4590,7 @@
   ],
   "headliner": "St. Lundi",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4660,7 +4626,7 @@
   ],
   "headliner": "Don McLean",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4685,7 +4651,7 @@
   ],
   "headliner": "Chasing Abbey",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4697,7 +4663,7 @@
   ],
   "headliner": "Deacon Blue",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4708,7 +4674,7 @@
   ],
   "headliner": "Paul Potts",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4731,7 +4697,7 @@
   ],
   "headliner": "Apes Of The State",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Pigeon Pit"
@@ -4745,7 +4711,7 @@
   ],
   "headliner": "Miabella",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4757,7 +4723,7 @@
   ],
   "headliner": "ANÚNA",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4784,7 +4750,7 @@
   ],
   "headliner": "The Bon Jovi Experience",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4795,7 +4761,7 @@
   ],
   "headliner": "Take That",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4807,7 +4773,7 @@
   ],
   "headliner": "Lambrini Girls",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4843,7 +4809,7 @@
   ],
   "headliner": "Robocobra Quartet",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4855,7 +4821,7 @@
   ],
   "headliner": "Acoustic Picnic",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4867,7 +4833,7 @@
   ],
   "headliner": "Peggy Lee – That Lady is a Tramp",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4879,7 +4845,7 @@
   ],
   "headliner": "Rick Sheppard and His Drifters",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4891,7 +4857,7 @@
   ],
   "headliner": "Smokie",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4953,7 +4919,7 @@
   ],
   "headliner": "Michael Shannon & Jason Narducy & Friends",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4965,7 +4931,7 @@
   ],
   "headliner": "Morgan Seatree",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "TWOFACED",
@@ -4982,7 +4948,7 @@
   ],
   "headliner": "The Devout: Depeche Mode Tribute",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -4994,7 +4960,7 @@
   ],
   "headliner": "Newton Faulkner",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5003,7 +4969,7 @@
   "genres": [],
   "headliner": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed Up Zombies",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5032,7 +4998,7 @@
   ],
   "headliner": "The Altered Hours",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5068,7 +5034,7 @@
   ],
   "headliner": "Gilla Band",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5077,7 +5043,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5124,7 +5090,7 @@
   ],
   "headliner": "Henge",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5136,7 +5102,7 @@
   ],
   "headliner": "Recomposed by Max Richter: Vivaldi, The Four Seasons",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5148,7 +5114,7 @@
   ],
   "headliner": "The Bonnevilles",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5171,7 +5137,7 @@
   ],
   "headliner": "Kingfishr",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5192,7 +5158,7 @@
   ],
   "headliner": "Limehouse Lizzy",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5204,7 +5170,7 @@
   ],
   "headliner": "Wednesday",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5216,7 +5182,7 @@
   ],
   "headliner": "Elaha Soroor",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Kefaya"
@@ -5230,7 +5196,7 @@
   ],
   "headliner": "The Whistlin Donkeys",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5252,7 +5218,7 @@
   ],
   "headliner": "Elvana",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5264,7 +5230,7 @@
   ],
   "headliner": "Gun Ghaol",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5275,7 +5241,7 @@
   ],
   "headliner": "Ulster Orchestra: Wild Echoes",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5286,7 +5252,7 @@
   ],
   "headliner": "Optimo (Espacio)",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5295,7 +5261,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5306,7 +5272,7 @@
   ],
   "headliner": "Decius Live",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5318,7 +5284,7 @@
   ],
   "headliner": "Spaceacre",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5363,7 +5329,7 @@
   ],
   "headliner": "Emilio Santoro as Elvis",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5375,7 +5341,7 @@
   ],
   "headliner": "The Ultimate Nirvana Tribute",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5413,7 +5379,7 @@
   ],
   "headliner": "Neil Cowley Trio",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5437,7 +5403,7 @@
   ],
   "headliner": "Andrew Strong",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5448,7 +5414,7 @@
   ],
   "headliner": "Bleech 9:3",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5471,7 +5437,7 @@
   ],
   "headliner": "Ulster Orchestra",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5507,7 +5473,7 @@
   ],
   "headliner": "Cowboy Hunters",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5518,7 +5484,7 @@
   ],
   "headliner": "Dirty Honey",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5541,7 +5507,7 @@
   ],
   "headliner": "SOFY",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5564,7 +5530,7 @@
   ],
   "headliner": "Warrington-Runcorn New Town Development Plan",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5577,7 +5543,7 @@
   ],
   "headliner": "Nubiyan Twist",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5598,7 +5564,7 @@
   ],
   "headliner": "Amble",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5634,7 +5600,7 @@
   ],
   "headliner": "Callum Beattie",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5643,7 +5609,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5655,7 +5621,7 @@
   ],
   "headliner": "Muireann Bradley",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5675,7 +5641,7 @@
   ],
   "headliner": "The Belfast Jazz Swing Orchestra",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5758,7 +5724,7 @@
   ],
   "headliner": "Chloe Slater",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5779,7 +5745,7 @@
   ],
   "headliner": "Guns Reloaded",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5791,7 +5757,7 @@
   ],
   "headliner": "The Eminem Experience",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5845,7 +5811,7 @@
   ],
   "headliner": "Thunder From Down Under",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5869,7 +5835,7 @@
   ],
   "headliner": "R.E.M. by Stipe",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5910,7 +5876,7 @@
   ],
   "headliner": "Sky Full of Stars",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5922,7 +5888,7 @@
   ],
   "headliner": "Ryan Sheridan",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5945,7 +5911,7 @@
   ],
   "headliner": "The Sade Experience",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5954,7 +5920,7 @@
   "genres": [],
   "headliner": "Digging up Dirt: Forensic Science, the Natural World & True Crime",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5966,7 +5932,7 @@
   ],
   "headliner": "Allie Sherlock",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -5991,7 +5957,7 @@
   ],
   "headliner": "PRONG",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6026,7 +5992,7 @@
   ],
   "headliner": "The John Martyn Project",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6038,7 +6004,7 @@
   ],
   "headliner": "Slash",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Myles Kennedy",
@@ -6077,7 +6043,7 @@
   ],
   "headliner": "String Ninjas Live: 10th Anniversary Show",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6107,7 +6073,7 @@
   ],
   "headliner": "The Adventures",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6119,7 +6085,7 @@
   ],
   "headliner": "Y2K",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6131,7 +6097,7 @@
   ],
   "headliner": "MALEVOLENCE",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "GUILTTRIP",
@@ -6146,7 +6112,7 @@
   ],
   "headliner": "The John Mayall Project",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6157,7 +6123,7 @@
   ],
   "headliner": "BBC Radio 3 Concert",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6169,7 +6135,7 @@
   ],
   "headliner": "Contention",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6190,7 +6156,7 @@
   "genres": [],
   "headliner": "Midweek Magic Club",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6202,7 +6168,7 @@
   ],
   "headliner": "Texas",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Del Amitri"
@@ -6252,7 +6218,7 @@
   ],
   "headliner": "The White Buffalo",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6275,7 +6241,7 @@
   ],
   "headliner": "Niall McCabe",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6287,7 +6253,7 @@
   ],
   "headliner": "ICE AGE",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6298,7 +6264,7 @@
   ],
   "headliner": "The Jazz Room",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6310,7 +6276,7 @@
   ],
   "headliner": "Kaiser Chiefs",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "The Twang",
@@ -6322,7 +6288,7 @@
   "genres": [],
   "headliner": "Traces",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6331,7 +6297,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6340,7 +6306,7 @@
   "genres": [],
   "headliner": "Susie Dent – Word Perfect",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6363,7 +6329,7 @@
   ],
   "headliner": "Ralph Moore (US)",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6375,7 +6341,7 @@
   ],
   "headliner": "ADMT",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6430,7 +6396,7 @@
   ],
   "headliner": "Curtis Stigers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6501,7 +6467,7 @@
   ],
   "headliner": "Rock Icons Show",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6537,7 +6503,7 @@
   ],
   "headliner": "Melrose Avenue",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Arankai",
@@ -6552,7 +6518,7 @@
   ],
   "headliner": "The Smashing Pumpkins",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6565,7 +6531,7 @@
   ],
   "headliner": "Tindersticks",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6577,7 +6543,7 @@
   ],
   "headliner": "Guns 2 Roses",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6589,7 +6555,7 @@
   ],
   "headliner": "The Chicago Blues Brothers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6613,7 +6579,7 @@
   ],
   "headliner": "SAXON",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6625,7 +6591,7 @@
   ],
   "headliner": "Snot",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Silly Goose"
@@ -6636,7 +6602,7 @@
   "genres": [],
   "headliner": "Bach St Matthew Passion",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6645,7 +6611,7 @@
   "genres": [],
   "headliner": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed Up Zombies",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6657,7 +6623,7 @@
   ],
   "headliner": "Iceage",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6714,7 +6680,7 @@
   ],
   "headliner": "The Macc Lads",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6726,7 +6692,7 @@
   ],
   "headliner": "Megadeth",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Black Label Society",
@@ -6753,7 +6719,7 @@
   ],
   "headliner": "Carsie Blanton",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6765,7 +6731,7 @@
   ],
   "headliner": "The Yacht Rock Show",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6790,7 +6756,7 @@
   ],
   "headliner": "McGoldrick, McCusker & Doyle",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6802,7 +6768,7 @@
   ],
   "headliner": "Beyond the Music: U2 REIMAGINED",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6828,7 +6794,7 @@
   ],
   "headliner": "Shaer, Moss & Warnock",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6840,7 +6806,7 @@
   ],
   "headliner": "Amble",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6874,7 +6840,7 @@
   ],
   "headliner": "Steps: 30 Live",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "B*Witched",
@@ -6889,7 +6855,7 @@
   ],
   "headliner": "Fionn Regan",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6924,7 +6890,7 @@
   ],
   "headliner": "Britallica: Britney Spears Metal Tribute",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6960,7 +6926,7 @@
   ],
   "headliner": "Dubliner The Legend of Luke Kelly Story",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -6995,7 +6961,7 @@
   ],
   "headliner": "Scottish Fish",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7007,7 +6973,7 @@
   ],
   "headliner": "THE BONES OF J.R. JONES",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "CONCHUR WHITE"
@@ -7041,7 +7007,7 @@
   ],
   "headliner": "Ricky Ford (US)",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7138,7 +7104,7 @@
   ],
   "headliner": "Kate Nash",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7172,7 +7138,7 @@
   ],
   "headliner": "Mama’s Broke",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7206,7 +7172,7 @@
   ],
   "headliner": "Choir! Choir! Choir!",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7219,7 +7185,7 @@
   ],
   "headliner": "Springsteen Off Broadway",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7240,7 +7206,7 @@
   ],
   "headliner": "The Chats",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7252,7 +7218,7 @@
   ],
   "headliner": "The Rare Occasions",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7276,7 +7242,7 @@
   ],
   "headliner": "GAZEFEST",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7287,7 +7253,7 @@
   ],
   "headliner": "Alex Warren",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7311,7 +7277,7 @@
   ],
   "headliner": "Big Country",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7323,7 +7289,7 @@
   ],
   "headliner": "KEO",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7334,7 +7300,7 @@
   ],
   "headliner": "Curtisy",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7379,19 +7345,7 @@
   ],
   "headliner": "Crowded House",
   "is_music": true,
-  "last_seen": "2027-01-01",
-  "model": "claude-haiku-5-5",
-  "support": []
- },
- "a9d4b2518933807f": {
-  "confidence": 0.95,
-  "genres": [
-   "Singer-Songwriter",
-   "Pop"
-  ],
-  "headliner": "Jack Savoretti",
-  "is_music": true,
-  "last_seen": "2026-11-02",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7415,7 +7369,7 @@
   ],
   "headliner": "The Doors Alive",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7451,7 +7405,7 @@
   ],
   "headliner": "Mark Kingswood Live - An Intimate Evening",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7474,7 +7428,7 @@
   ],
   "headliner": "Discharge",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7509,7 +7463,7 @@
   ],
   "headliner": "The Parachute Testers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7533,7 +7487,7 @@
   ],
   "headliner": "The Mission",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7545,7 +7499,7 @@
   ],
   "headliner": "Paul Brady",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7569,7 +7523,7 @@
   ],
   "headliner": "Ahh...Freak Out!",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7614,7 +7568,7 @@
   ],
   "headliner": "Feckin' Raging",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7626,7 +7580,7 @@
   ],
   "headliner": "Static - X",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Soil"
@@ -7651,7 +7605,7 @@
   ],
   "headliner": "Bruce Dickinson",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7662,7 +7616,7 @@
   ],
   "headliner": "Amble",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Dylan Gossett"
@@ -7702,7 +7656,7 @@
   ],
   "headliner": "Saints, Circa, Jetvaine",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7737,7 +7691,7 @@
   ],
   "headliner": "YRAS",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7758,7 +7712,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7770,7 +7724,7 @@
   ],
   "headliner": "The Rock Anthems Show - Nothing but a Good Time",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7782,7 +7736,7 @@
   ],
   "headliner": "Clutch",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7795,7 +7749,7 @@
   ],
   "headliner": "Josh Ritter",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7820,7 +7774,7 @@
   ],
   "headliner": "CHRIS STASSY",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "L.P. Rhythm",
@@ -7868,7 +7822,7 @@
   ],
   "headliner": "DECIUS LIVE",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "DAVID HOLMES"
@@ -7919,7 +7873,7 @@
   ],
   "headliner": "Ria Rua",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7939,7 +7893,7 @@
   ],
   "headliner": "Ulster Orchestra",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7951,7 +7905,7 @@
   ],
   "headliner": "Noah Gunderson",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7963,7 +7917,7 @@
   ],
   "headliner": "Marquee Square Heroes: A Tribute To The Music of Fish-era Marillion",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7976,7 +7930,7 @@
   ],
   "headliner": "Wallis Bird",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7987,7 +7941,7 @@
   ],
   "headliner": "Songs for Whoever",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -7999,7 +7953,7 @@
   ],
   "headliner": "Cherryholt",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8010,7 +7964,7 @@
   ],
   "headliner": "Ulster Orchestra",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8030,7 +7984,7 @@
   "genres": [],
   "headliner": "World Culture Day 2027",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8063,7 +8017,7 @@
   ],
   "headliner": "Motion Sickness Festival",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8075,7 +8029,7 @@
   ],
   "headliner": "Red Hot Chilli Pipers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8125,7 +8079,7 @@
   ],
   "headliner": "Glasvegas",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8148,7 +8102,7 @@
   ],
   "headliner": "Hothouse Flowers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8184,7 +8138,7 @@
   ],
   "headliner": "In The Air Tonight",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8196,7 +8150,7 @@
   ],
   "headliner": "The Corrs",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8219,7 +8173,7 @@
   ],
   "headliner": "Ulster Orchestra: Diamonds Are Forever",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8255,7 +8209,7 @@
   ],
   "headliner": "Sam Barber",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8277,7 +8231,7 @@
   ],
   "headliner": "The Next Big Thing Belfast",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8289,7 +8243,7 @@
   ],
   "headliner": "The Fratellis",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Trampolene"
@@ -8302,7 +8256,7 @@
   ],
   "headliner": "Out to Lunch with Ulster Orchestra",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8314,7 +8268,7 @@
   ],
   "headliner": "Signs of The Swarm",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Ten56",
@@ -8331,7 +8285,7 @@
   ],
   "headliner": "Elvis Spectacular",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8343,7 +8297,7 @@
   ],
   "headliner": "Jamie Fielding",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8352,7 +8306,7 @@
   "genres": [],
   "headliner": "Sessions From Oblivion",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8364,7 +8318,7 @@
   ],
   "headliner": "Bess Atwell",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8376,7 +8330,7 @@
   ],
   "headliner": "Erasured",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8388,7 +8342,7 @@
   ],
   "headliner": "Swiftogeddon – The Reputation Special",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8409,7 +8363,7 @@
   ],
   "headliner": "For the Love of Shane MacGowan",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8433,7 +8387,7 @@
   ],
   "headliner": "Lighthouse Family",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8454,7 +8408,7 @@
   ],
   "headliner": "Ashley Cooke",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Niamh McCrystal"
@@ -8521,7 +8475,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8544,7 +8498,7 @@
   "genres": [],
   "headliner": "Ahir Shah",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8564,7 +8518,7 @@
   "genres": [],
   "headliner": "The Empire Laughs Back Comedy Club",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8576,7 +8530,7 @@
   ],
   "headliner": "Rod Stewart",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Howard Jones"
@@ -8589,7 +8543,7 @@
   ],
   "headliner": "Ulster Orchestra",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8601,7 +8555,7 @@
   ],
   "headliner": "Sharon Shannon",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Mary Coughlan",
@@ -8624,7 +8578,7 @@
   ],
   "headliner": "The Causeway Shantymen",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8635,7 +8589,7 @@
   ],
   "headliner": "Ulster Orchestra: Forest Murmurs",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8660,7 +8614,7 @@
   ],
   "headliner": "Rodrigo y Gabriela",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8672,7 +8626,7 @@
   ],
   "headliner": "Oasis Supernova",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8706,7 +8660,7 @@
   ],
   "headliner": "Two Door Cinema Club",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8737,7 +8691,7 @@
   "genres": [],
   "headliner": "Midweek Magic Club",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8749,7 +8703,7 @@
   ],
   "headliner": "OTL: The Arco String Quartet perform Classic Pink Floyd",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8760,7 +8714,7 @@
   ],
   "headliner": "Rock’n’roll Alldayer",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8795,7 +8749,7 @@
   ],
   "headliner": "Tempest",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8829,7 +8783,7 @@
   ],
   "headliner": "The First Slip",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8840,7 +8794,7 @@
   ],
   "headliner": "The 30+ Club",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8852,7 +8806,7 @@
   ],
   "headliner": "Dead on a Sunday",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8864,7 +8818,7 @@
   ],
   "headliner": "Rodrigo y Gabriela",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8899,7 +8853,7 @@
   ],
   "headliner": "Hothouse Flowers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8908,7 +8862,7 @@
   "genres": [],
   "headliner": "Midweek Magic Club",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8920,7 +8874,7 @@
   ],
   "headliner": "THE R&B ORCHESTRA",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8932,7 +8886,7 @@
   ],
   "headliner": "MORETALLICA",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8956,7 +8910,7 @@
   ],
   "headliner": "The Brian Jonestown Massacre",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8979,7 +8933,7 @@
   ],
   "headliner": "An Intimate Evening With First Aid Kit",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -8991,7 +8945,7 @@
   ],
   "headliner": "Hannah Grace",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9003,7 +8957,7 @@
   ],
   "headliner": "David Graham",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9014,7 +8968,7 @@
   ],
   "headliner": "Gustaffson",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9026,7 +8980,7 @@
   ],
   "headliner": "Drew Baldridge",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9067,7 +9021,7 @@
   ],
   "headliner": "Sounds of Ni",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9079,7 +9033,7 @@
   ],
   "headliner": "IMAR",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9104,7 +9058,7 @@
   ],
   "headliner": "Björn Again",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9151,7 +9105,7 @@
   ],
   "headliner": "Courtnay Reddy As Avril Lavigne",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9172,7 +9126,7 @@
   ],
   "headliner": "The Illegals - Tribute to Eagles & Fleetwood Mac",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9193,7 +9147,7 @@
   ],
   "headliner": "Slomosa",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9204,7 +9158,7 @@
   ],
   "headliner": "High Fade",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9227,7 +9181,7 @@
   ],
   "headliner": "First Fortnight - Therapy Sessions Belfast",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9239,7 +9193,7 @@
   ],
   "headliner": "Marky Ramone's Blitzkrieg",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9251,7 +9205,7 @@
   ],
   "headliner": "Master of Pulpits",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9283,7 +9237,7 @@
   ],
   "headliner": "Peter Byrne",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9306,7 +9260,7 @@
   ],
   "headliner": "Man in the Mirror",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9330,7 +9284,7 @@
   ],
   "headliner": "Light",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9354,7 +9308,7 @@
   ],
   "headliner": "COWBOY HUNTERS",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "GANS"
@@ -9401,7 +9355,7 @@
   ],
   "headliner": "Rock Icons Show",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9412,7 +9366,7 @@
   ],
   "headliner": "Theo Croker",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9423,7 +9377,7 @@
   ],
   "headliner": "Qween",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "The Dublin Gospel Choir"
@@ -9437,7 +9391,7 @@
   ],
   "headliner": "Oh Yeah Music Centre & Out To Lunch present: 40 Years of Franks Wild Years",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9448,7 +9402,7 @@
   ],
   "headliner": "Symmetrik pres. Bangerz 4th Birthday",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9459,7 +9413,7 @@
   ],
   "headliner": "Olly Murs",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9472,7 +9426,7 @@
   ],
   "headliner": "Mary Gauthier",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9484,7 +9438,7 @@
   ],
   "headliner": "The Mumford and Sons Story - Awake My Soul",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9496,7 +9450,7 @@
   ],
   "headliner": "Anthony Gomes",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9508,7 +9462,7 @@
   ],
   "headliner": "Kila & Brass",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9532,7 +9486,7 @@
   ],
   "headliner": "Stone Foundation",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9544,7 +9498,7 @@
   ],
   "headliner": "Alestorm",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9556,7 +9510,7 @@
   ],
   "headliner": "Black Box Open Mic",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9579,7 +9533,7 @@
   ],
   "headliner": "The Stunning",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9603,7 +9557,7 @@
   ],
   "headliner": "Blaze Bayley",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9625,7 +9579,7 @@
   ],
   "headliner": "Deer Tick",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9636,7 +9590,7 @@
   ],
   "headliner": "The Game",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9648,7 +9602,7 @@
   ],
   "headliner": "Haken",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "IHLO",
@@ -9664,7 +9618,7 @@
   ],
   "headliner": "Farmer's Bash",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "The Tumbling Paddies",
@@ -9761,7 +9715,7 @@
   ],
   "headliner": "NE-YO",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9773,7 +9727,7 @@
   ],
   "headliner": "Brett Young",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9811,7 +9765,7 @@
   ],
   "headliner": "Winter in the Sun: Cardinals",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Theatre",
@@ -9826,7 +9780,7 @@
   ],
   "headliner": "Rock Day Party",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9849,7 +9803,7 @@
   ],
   "headliner": "Darren Kiely",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9860,7 +9814,7 @@
   ],
   "headliner": "The Jazz Room",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9895,7 +9849,7 @@
   ],
   "headliner": "Lush! Classical",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9907,7 +9861,7 @@
   ],
   "headliner": "The Oozes",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "GABA Oolong",
@@ -9942,18 +9896,7 @@
   "genres": [],
   "headliner": "Mo Gilligan",
   "is_music": false,
-  "last_seen": "2027-01-01",
-  "model": "claude-haiku-5-5",
-  "support": []
- },
- "e642515bfd2f80d8": {
-  "confidence": 0.85,
-  "genres": [
-   "Singer-Songwriter"
-  ],
-  "headliner": "Susy Good: Album Launch",
-  "is_music": true,
-  "last_seen": "2026-11-02",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9964,7 +9907,7 @@
   ],
   "headliner": "The Jazz Room",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -9976,7 +9919,7 @@
   ],
   "headliner": "Tenx9",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Thran"
@@ -9990,7 +9933,7 @@
   ],
   "headliner": "The Music of Prefab Sprout performed by Martin McAloon",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10023,7 +9966,7 @@
   ],
   "headliner": "Tyler Braden",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Chanel Yates"
@@ -10036,7 +9979,7 @@
   ],
   "headliner": "André Rieu",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10048,7 +9991,7 @@
   ],
   "headliner": "ADÉLA",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10084,7 +10027,7 @@
   ],
   "headliner": "Foster and Allen",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10107,7 +10050,7 @@
   ],
   "headliner": "Wednesday",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10119,7 +10062,7 @@
   ],
   "headliner": "Special Consensus",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10130,7 +10073,7 @@
   ],
   "headliner": "Opera for Lunch (and tea)",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10152,7 +10095,7 @@
   ],
   "headliner": "Jim “the King” Brown",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10161,7 +10104,7 @@
   "genres": [],
   "headliner": "Waterfront Hall 30th Anniversary Variety Show",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10185,7 +10128,7 @@
   ],
   "headliner": "Gerry Mcavoy’s Band of Friends",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10196,7 +10139,7 @@
   ],
   "headliner": "Near The Noise First Birthday",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10234,7 +10177,7 @@
   ],
   "headliner": "Stick In The Wheel",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10243,7 +10186,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10255,7 +10198,7 @@
   ],
   "headliner": "The Vintage Explosion",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10266,7 +10209,7 @@
   ],
   "headliner": "Steps",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "B*Witched",
@@ -10280,7 +10223,7 @@
   ],
   "headliner": "Stuart Mitchell & Friends",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10289,7 +10232,7 @@
   "genres": [],
   "headliner": "Choose Your Own Evolution with Jules Howard",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10298,7 +10241,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10310,7 +10253,7 @@
   ],
   "headliner": "Morgan Jay",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10361,7 +10304,7 @@
   ],
   "headliner": "These Charming Men",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10421,7 +10364,7 @@
   ],
   "headliner": "The Chop Sueys",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Hard Bizkit"
@@ -10435,7 +10378,7 @@
   ],
   "headliner": "Crypt of the Riff",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10447,7 +10390,7 @@
   ],
   "headliner": "Robert Arkins Commitments",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10456,7 +10399,7 @@
   "genres": [],
   "headliner": "Not Alone: How Social Support Shapes Recovery",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10467,7 +10410,7 @@
   ],
   "headliner": "The 9075",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10476,7 +10419,7 @@
   "genres": [],
   "headliner": "Belfast Street Art Walking Tour",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10513,7 +10456,7 @@
   ],
   "headliner": "Bad Moon Rising",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10524,7 +10467,7 @@
   ],
   "headliner": "Morgana",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10536,7 +10479,7 @@
   ],
   "headliner": "The Menzingers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "The Flatliners"
@@ -10561,7 +10504,7 @@
   ],
   "headliner": "Holly Humberstone",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Chloe Qisha"
@@ -10584,7 +10527,7 @@
   "genres": [],
   "headliner": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed Up Zombies",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10632,7 +10575,7 @@
   ],
   "headliner": "Susan O'Neill",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10643,7 +10586,7 @@
   ],
   "headliner": "March of the Mods",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10667,7 +10610,7 @@
   ],
   "headliner": "Chris de Burgh",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10679,7 +10622,7 @@
   ],
   "headliner": "Paul Heaton",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": [
    "Rianne Downey",
@@ -10716,7 +10659,7 @@
   ],
   "headliner": "Pat Bianchi",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10728,7 +10671,7 @@
   ],
   "headliner": "Dead Pioneers",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10740,7 +10683,7 @@
   ],
   "headliner": "Heaven Can Wait",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10763,7 +10706,7 @@
   ],
   "headliner": "Passenger",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10775,7 +10718,7 @@
   ],
   "headliner": "The Music of Aretha Franklin",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10786,7 +10729,7 @@
   ],
   "headliner": "S Club",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10797,7 +10740,7 @@
   ],
   "headliner": "The Jazz Room",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10817,7 +10760,7 @@
   ],
   "headliner": "OTL: The Henry Girls – Evening Show",
   "is_music": true,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },
@@ -10828,7 +10771,7 @@
   ],
   "headliner": "Punk Rock Factory",
   "is_music": false,
-  "last_seen": "2027-01-01",
+  "last_seen": "2027-01-02",
   "model": "claude-haiku-5-5",
   "support": []
  },

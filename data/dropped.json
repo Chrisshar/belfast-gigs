@@ -2375,14 +2375,6 @@
    "venue": "Waterfront Hall"
   },
   {
-   "date": "2027-03-16",
-   "key": "ulsterhall:clare-sands-ulster-orchestra",
-   "reason": "Claude: not a gig (0.9)",
-   "stage": "not_music",
-   "title": "Clare Sands & Ulster Orchestra",
-   "venue": "Ulster Hall"
-  },
-  {
    "date": "2027-03-26",
    "key": "ulsterhall:the-dream-of-gerontius",
    "reason": "Claude: not a gig (0.93)",
